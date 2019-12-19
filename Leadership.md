@@ -1,1 +1,2 @@
-Leadership
+### 함께 성장하기
+[피드백은 선물이다.](https://www.hankyung.com/thepen/article/103040)
