@@ -4,4 +4,5 @@ Everything related to Code Review
 
 ### Domain-specific Code Review
 
-### What is clean Code
+### What is Clean Code?
+Book - [Clean Code - Handbook of Agile Software Craftsmanship ](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf)
