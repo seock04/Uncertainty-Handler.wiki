@@ -1,12 +1,8 @@
-How to become a leader who is a good public speaker
+### Pathway
+[Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
 
-My Toastmaster activity history
-
+### Club history
 Gumi Smartcity Toastmasters Club
 - 
 Samsung One Toastmasters Club
 - 
-
-
-
-
