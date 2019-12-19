@@ -10,3 +10,6 @@
 
 2. Productivity
 <br>[스트레스는 낮추고 성과는 높이는 목표 설정 방법 ](https://blog.naver.com/businessinsight/221741691646)
+
+3. Agile
+<br>[퍼실리테이터를 응원합니다](https://brunch.co.kr/@giewookkoo/118)
