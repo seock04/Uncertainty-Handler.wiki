@@ -1,10 +1,10 @@
-# Software Engineer 
-* [work experiences](https://github.com/seock04/Uncertainty-Handler/wiki/Work-Experiences)
+# SW Engineer 
+* [Work experiences](https://github.com/seock04/Uncertainty-Handler/wiki/Work-Experiences)
 * [Code Review](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review)
 * [Data Structure & Algorithm](https://github.com/seock04/Uncertainty-Handler/wiki/Data-Structure-and-Algorithm)
 * [System Design](https://github.com/seock04/Uncertainty-Handler/wiki/System-Design)
 
-# Human Skill
-* [Leadership](https://github.com/seock04/Uncertainty-Handler/wiki/Leadership)
+# Leadership
+* [Leadership in general](https://github.com/seock04/Uncertainty-Handler/wiki/Leadership)
 * [Toastmasters](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmaster)
 * [Agile and Corporate Culture](https://github.com/seock04/Uncertainty-Handler/wiki/Agile-and-Corporate-culture)
