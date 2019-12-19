@@ -8,4 +8,4 @@
 Book - [Clean Code - Handbook of Agile Software Craftsmanship ](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf)
 
 ### Code Review Committee Activity
-- this will include what I did as member of code review committee at Samsung
+- this will include what I did as a member of code review committee at Samsung
