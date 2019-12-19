@@ -3,7 +3,7 @@
 <br>[수형적 조직구조 자율과 신뢰의 문화 슈퍼셀](https://hrbulletin.net/casestudy/%EA%B8%B0%EC%97%85%EC%82%AC%EB%A1%80-%EC%88%98%ED%8F%89%EC%A0%81%EC%9D%B8-%EC%A1%B0%EC%A7%81%EA%B5%AC%EC%A1%B0-%EC%9E%90%EC%9C%A8%EA%B3%BC-%EC%8B%A0%EB%A2%B0%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%88%98/)
 <br>[항공 참사에서 배우는, 리더의 의사결정 비결 ](http://www.innovator.or.kr/2019/12/blog-post_14.html#.XfSDsZa4Dtw.facebook)
 
-
+<br>[스트레스는 낮추고 성과 ](https://blog.naver.com/businessinsight/221741691646)
 # International 
 1. Agile
 <br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)
