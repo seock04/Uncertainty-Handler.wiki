@@ -21,9 +21,10 @@
 	* Big O Time & Space complexity
 
 # References
-https://en.wikipedia.org/wiki/Sorting_algorithm
-https://en.wikipedia.org/wiki/Search_algorithm
-https://en.wikipedia.org/wiki/Data_structure
-https://www.tutorialspoint.com/cplusplus-program-to-implement-priority-queue
-https://www.hackerearth.com/practice/notes/heaps-and-priority-queues/
-https://www.techiedelight.com/cpp-implementation-trie-data-structure/
+<br> [Sorting_algorithm](https://en.wikipedia.org/wiki/Sorting_algorithm)
+<br> [Search_algorithm](https://en.wikipedia.org/wiki/Search_algorithm)
+<br> [Data_structure](https://en.wikipedia.org/wiki/Data_structure)
+## Priority Queue
+<br> https://www.tutorialspoint.com/cplusplus-program-to-implement-priority-queue<br>
+<br> https://www.hackerearth.com/practice/notes/heaps-and-priority-queues/<br>
+<br> https://www.techiedelight.com/cpp-implementation-trie-data-structure/<br>
