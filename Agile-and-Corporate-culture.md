@@ -11,7 +11,7 @@
 <br>[항공 참사에서 배우는, 리더의 의사결정 비결 ](http://www.innovator.or.kr/2019/12/blog-post_14.html#.XfSDsZa4Dtw.facebook)<2019-12-19>
 
 2. Productivity
-<br>[스트레스는 낮추고 성과는 높이는 목표 설정 방법 ](https://blog.naver.com/businessinsight/221741691646)
+<br>[스트레스는 낮추고 성과는 높이는 목표 설정 방법 ](https://blog.naver.com/businessinsight/221741691646)<2019-12-19>
 
 3. Agile
 <br>[넷플릭스가 연간 계획을 수립하지 않는 이유](https://ppss.kr/archives/208271)<2019-12-20>
