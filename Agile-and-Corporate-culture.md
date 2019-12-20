@@ -7,9 +7,11 @@
 1. Corporate Culture
 <br>[수형적 조직구조 자율과 신뢰의 문화 슈퍼셀](https://hrbulletin.net/casestudy/%EA%B8%B0%EC%97%85%EC%82%AC%EB%A1%80-%EC%88%98%ED%8F%89%EC%A0%81%EC%9D%B8-%EC%A1%B0%EC%A7%81%EA%B5%AC%EC%A1%B0-%EC%9E%90%EC%9C%A8%EA%B3%BC-%EC%8B%A0%EB%A2%B0%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%88%98/)
 <br>[항공 참사에서 배우는, 리더의 의사결정 비결 ](http://www.innovator.or.kr/2019/12/blog-post_14.html#.XfSDsZa4Dtw.facebook)
-
+<br>[인사평가의 또 다른 의미](https://ppss.kr/archives/208271)
+<br>[]() 
 2. Productivity
 <br>[스트레스는 낮추고 성과는 높이는 목표 설정 방법 ](https://blog.naver.com/businessinsight/221741691646)
 
 3. Agile
 <br>[퍼실리테이터를 응원합니다](https://brunch.co.kr/@giewookkoo/118)
+<br>[넷플릭스가 연간 계획을 수립하지 않는 이유](https://ppss.kr/archives/208271)
