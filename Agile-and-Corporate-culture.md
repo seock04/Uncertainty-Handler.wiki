@@ -1,5 +1,9 @@
 # International 
 1. Agile
+
+<br>[화장실만 바꾼다고 '픽사'처럼 토이스토리를 만드나요?](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221746459228&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=&from=&userTopListOpen=true&userTopListCount=10&userTopListManageOpen=false&userTopListCurrentPage=2)<2019-12-30>
+> "hoseock: " 모범사례라고 하는 '것' 을 그대로 따라 할 게 아니라, 그 조직이 어떤 과정을 거쳐서 그 '것'을 실천 하게 되었는가 하는 과정을 봐야 하며, 그 과정에서 사람들이 어떻게 대처 했는가를 이해하고, 내 조직에는 어떻게 적용 가능 할 지를 고민 하는게 필요하다
+
 <br>[From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
 <br>[What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
 <br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
@@ -10,7 +14,7 @@
 <br>[조직 ‘혁신’을 위해서는 ‘취약성’이 필요하다](https://ppss.kr/archives/209307) <2019-12-30>
 
 <br>[고독에서 벗어나고 싶은 리더를 위한 지침서](https://ppss.kr/archives/209219) <2019-12-30>
-<br> "Hoseock: " 조직의 분위기를 나의 허물과 팀원들의 허물을 보여주고 인정하고, 서로 성장을 위해 고민해주고 도와주는 조직이 필요한건 아닐까?
+> "Hoseock: " 조직의 분위기를 나의 허물과 팀원들의 허물을 보여주고 인정하고, 서로 성장을 위해 고민해주고 도와주는 조직이 필요한건 아닐까?
 
 > 취약함을 있는 그대로 인정한다는 것은, 리더와 조직 구성원들 사이의 진정성을 강화한다는 의미였다. 진정성의 핵심에는 리더의 자존감이 있다. 자존감이 높은 리더는 조직 구성원들과 진정성 있는 건강한 관계를 유지할 수 있다.
 
@@ -19,7 +23,7 @@
 
 <br>[EBS 다큐 프라임 우리 We 3부, "우리는 왜 우리가 되지 못하는가" 01 ](https://www.youtube.com/watch?v=I_aSN8CBzCE&feature=youtu.be)<2019-12-30>
 <br>[인사평가의 또 다른 의미](https://ppss.kr/archives/208271)<2019-12-20>
-<br>  "Hoseock: " 조직에서 개인의 업적을 기억해 주는것.. 개인적으로는 가능하면 좋을 것 같다. 나를 기억해 주는 회사 .. 가고싶지 않을까?
+> "Hoseock: " 조직에서 개인의 업적을 기억해 주는것.. 개인적으로는 가능하면 좋을 것 같다. 나를 기억해 주는 회사 .. 가고싶지 않을까?
 <br>[수형적 조직구조 자율과 신뢰의 문화 슈퍼셀](https://hrbulletin.net/casestudy/%EA%B8%B0%EC%97%85%EC%82%AC%EB%A1%80-%EC%88%98%ED%8F%89%EC%A0%81%EC%9D%B8-%EC%A1%B0%EC%A7%81%EA%B5%AC%EC%A1%B0-%EC%9E%90%EC%9C%A8%EA%B3%BC-%EC%8B%A0%EB%A2%B0%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%88%98/)<2019-12-19>
 <br>[항공 참사에서 배우는, 리더의 의사결정 비결 ](http://www.innovator.or.kr/2019/12/blog-post_14.html#.XfSDsZa4Dtw.facebook)<2019-12-19>
 
