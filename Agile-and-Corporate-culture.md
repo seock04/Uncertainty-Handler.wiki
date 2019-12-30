@@ -1,8 +1,6 @@
 # International 
 1. Agile
-
-<br>[화장실만 바꾼다고 '픽사'처럼 토이스토리를 만드나요?](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221746459228&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=&from=&userTopListOpen=true&userTopListCount=10&userTopListManageOpen=false&userTopListCurrentPage=2)<2019-12-30>
-> "hoseock: " 모범사례라고 하는 '것' 을 그대로 따라 할 게 아니라, 그 조직이 어떤 과정을 거쳐서 그 '것'을 실천 하게 되었는가 하는 과정을 봐야 하며, 그 과정에서 사람들이 어떻게 대처 했는가를 이해하고, 내 조직에는 어떻게 적용 가능 할 지를 고민 하는게 필요하다
+> "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
 <br>[From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
 <br>[What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
@@ -12,6 +10,10 @@
 # Korean
 1. Corporate Culture
 > "Hoseock: " 그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
+
+<br>[정보를 공유하는 리더, 소유하는 리더](https://brunch.co.kr/@oder/3) <2019-12-30>
+> "Hoseock: " 조직원의 민감한 개인정보 같은건 제외, 나머지는 최대한 조직 내에 잘 흘러 다닐 수 있게 하는게 하자
+
 
 <br>[조직 ‘혁신’을 위해서는 ‘취약성’이 필요하다](https://ppss.kr/archives/209307) <2019-12-30>
 <br>[고독에서 벗어나고 싶은 리더를 위한 지침서](https://ppss.kr/archives/209219) <2019-12-30>
@@ -33,5 +35,8 @@
 <br>[스트레스는 낮추고 성과는 높이는 목표 설정 방법 ](https://blog.naver.com/businessinsight/221741691646)<2019-12-19>
 
 3. Agile
+<br>[화장실만 바꾼다고 '픽사'처럼 토이스토리를 만드나요?](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221746459228&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=&from=&userTopListOpen=true&userTopListCount=10&userTopListManageOpen=false&userTopListCurrentPage=2)<2019-12-30>
+> "hoseock: " 모범사례라고 하는 '것' 을 그대로 따라 할 게 아니라, 그 조직이 어떤 과정을 거쳐서 그 '것'을 실천 하게 되었는가 하는 과정을 봐야 하며, 그 과정에서 사람들이 어떻게 대처 했는가를 이해하고, 내 조직에는 어떻게 적용 가능 할 지를 고민 하는게 필요하다
+
 <br>[넷플릭스가 연간 계획을 수립하지 않는 이유](https://ppss.kr/archives/208271)<2019-12-20>
 <br>[퍼실리테이터를 응원합니다](https://brunch.co.kr/@giewookkoo/118)<2019-12-19>
