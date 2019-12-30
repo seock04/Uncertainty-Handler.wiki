@@ -9,7 +9,7 @@
 1. Corporate Culture
 <br>[EBS 다큐 프라임 우리 We 3부, "우리는 왜 우리가 되지 못하는가" 01 ](https://www.youtube.com/watch?v=I_aSN8CBzCE&feature=youtu.be)<2019-12-30>
 <br>[인사평가의 또 다른 의미](https://ppss.kr/archives/208271)<2019-12-20>
-<br>  :"호석" 조직에서 개인의 업적을 기억해 주는것.. 개인적으로는 가능하면 좋을 것 같다. 나를 기억해 주는 회사 .. 가고싶지 않을까?
+<br>  "Hoseock: " 조직에서 개인의 업적을 기억해 주는것.. 개인적으로는 가능하면 좋을 것 같다. 나를 기억해 주는 회사 .. 가고싶지 않을까?
 <br>[수형적 조직구조 자율과 신뢰의 문화 슈퍼셀](https://hrbulletin.net/casestudy/%EA%B8%B0%EC%97%85%EC%82%AC%EB%A1%80-%EC%88%98%ED%8F%89%EC%A0%81%EC%9D%B8-%EC%A1%B0%EC%A7%81%EA%B5%AC%EC%A1%B0-%EC%9E%90%EC%9C%A8%EA%B3%BC-%EC%8B%A0%EB%A2%B0%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%88%98/)<2019-12-19>
 <br>[항공 참사에서 배우는, 리더의 의사결정 비결 ](http://www.innovator.or.kr/2019/12/blog-post_14.html#.XfSDsZa4Dtw.facebook)<2019-12-19>
 
