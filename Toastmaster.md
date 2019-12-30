@@ -19,5 +19,5 @@
 * Competent Leadership Bronze
 * * The Successful Club Series
 * * The Leadership Excellence Series
-* * * Speech Craft
+* * Speech Craft
 
