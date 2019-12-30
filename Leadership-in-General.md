@@ -7,13 +7,8 @@
 
 ## Trusting Team building
 
-
-## Reference
-- [Simon Sinek YouTube Chanel](https://www.youtube.com/user/SimonSinek/featured)
-
-
 ## Others
-
+<br>[Simon Sinek YouTube Chanel](https://www.youtube.com/user/SimonSinek/featured)
 
 # Korean
 ## 스스로 성장하기
