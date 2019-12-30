@@ -2,6 +2,10 @@
 1. Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
+
+<br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
+> "Hoseock: " Korean subtitle (한국 자막)
+
 <br>[From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
 <br>[What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
 <br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
