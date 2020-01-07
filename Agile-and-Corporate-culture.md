@@ -2,7 +2,6 @@
 1. Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
-
 <br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
 > "Hoseock: " Korean subtitle (한국 자막)
 
@@ -14,6 +13,9 @@
 # Korean
 1. Corporate Culture
 > "Hoseock: " 그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
+
+<br>[제프 베조스가 인수한 "워싱턴포스트", 디지털 구독자 9천만 명 넘은 비결?](https://blog.naver.com/businessinsight/221751417577) <2020-01-07>
+> "Hoseock: " 내용이 진짜라면, Legacy Media를 성공적으로 새로운 플랫폼으로 변화 시킨 성공 사례가 되는것 같다.
 
 <br>[정보를 공유하는 리더, 소유하는 리더](https://brunch.co.kr/@oder/3) <2019-12-30>
 > "Hoseock: " 조직원의 민감한 개인정보 같은건 제외, 나머지는 최대한 조직 내에 잘 흘러 다닐 수 있게 하는게 하자
