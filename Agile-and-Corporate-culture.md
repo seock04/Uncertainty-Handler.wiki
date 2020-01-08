@@ -2,6 +2,22 @@
 1. Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
+
+<br>[가장 효과적인 조직문화 혁신 방안, 변화관리자 활동](https://blog.naver.com/summerxmas/221751548416)<2020.01.08>
+> "Hoseock: " 2020년 나는 내가 현재 있는 조직 내에서 변화관리자가 되어 보고자 한다. 하반기에는 후기를 한번 써보도록 해야겠다. 
+
+> 변화관리자들이 조직문화의 좋은 집단가정을 만들어가는 일상의 상호작용을 일으키는 근본적인 역할을 수행하기 위해서는 다양한 활동 속에서 무엇보다도 변화관리자 스스로가 우리 조직의 목적과 가치에 대한 확신을 가지는 것이 중요하다. 
+> 변화관리자 본인이 조직의 목적과 가치에 대한 긍정적인 인식과 믿음이 없는 상태에서 조직문화의 좋은 집단가정을 만들어가는 일상의 상호작용을 만들어 갈 수는 없다. 이러한 관점에서 변화관리자 자신들이 먼저 조직의 목적과 가치에 대한 긍정적인 인식과 공감할 수 있도록 하는 경험이 모든 변화관리자 활동을 통해 이루어질 수 있도록 해야 한다. 
+> 변화관리자 활동의 모든 과정은 변화관리자 본인들이 스스로의 노력으로 조직을 위해 또한 최소한 주변의 동료들을 위해 무엇인가 가치 있는 변화를 만들어냈다는 것을 경험할 수 있도록 설계되고 운영되어야 한다. 조직문화 
+
+
+
+
+
+
+
+
+
 <br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
 > "Hoseock: " Korean subtitle (한국 자막)
 
