@@ -1,3 +1,7 @@
+# Lectures
+[Understanding Big O](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/Understanding%20BigO.md)
+
+
 # Data Structures
 	* linked list
 	* Trees, Tries & graph
