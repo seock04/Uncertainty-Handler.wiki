@@ -6,9 +6,9 @@
 ### Education Session that I lead
 
 <br> Leading Samsung One Toastmasters Club Education Plan
-- Presenter
-* Selecting Topic	- hoseock - 2019 Nov. 19
-* Get to the point - hoseock - 2020 Jan, 21st
+* Presenter
+* * Selecting Topic	- hoseock - 2019 Nov. 19
+* * Get to the point - hoseock - 2020 Jan, 21st
 
 
 <br> Leading Speech Craft (2019 07 04 ~ 2019 07 25)
