@@ -1,5 +1,8 @@
 # International 
-1. Agile
+1. Corporate Culture
+<br>[How the best manager identify and develop talent](https://hbr.org/2020/01/how-the-best-managers-identify-and-develop-talent)<2020.01.21>
+
+2. Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
 <br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
