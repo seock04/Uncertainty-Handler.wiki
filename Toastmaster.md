@@ -2,14 +2,18 @@
 - [Effective Coaching Scripts](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
 
 ## My Toastmaster Journey
+
 ### Education Session that I lead
 
-Samsung One Toastmasters Education Session Plan			
-No.	Objectives	                Presenter	Date
-1	Selecting Topic	                hoseock	        2019 Nov. 19
-2	Orginize your speech	        Manmohan	2019 Dec 10th
-3	Get to the point	        hoseock	        2020 Jan, 21st
-4	How to progress the Pathway	Kyungtae	2020 Jan, 21st
+<br> Leading Samsung One Toastmasters Club Education Plan
+- Presenter
+* Selecting Topic	- hoseock - 2019 Nov. 19
+* Get to the point - hoseock - 2020 Jan, 21st
+
+
+<br> Leading Speech Craft (2019 07 04 ~ 2019 07 25)
+- co host & Education Presenter
+
 
 
 ### Before Pathway, I have finished ACG and ALB as below
