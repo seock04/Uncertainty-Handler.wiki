@@ -1,1 +1,4 @@
-This page explains simply what I did and I will do in my professional career
+# Summary of my work 
+1) LinkedIn: https://www.linkedin.com/in/hoseock-choi/
+
+# My Resume
