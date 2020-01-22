@@ -12,6 +12,8 @@
 <br>[What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
 <br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
 
+3. Productivity
+<br>[The 100-Percent Rule: The Simple Advice That Changed My Life](https://greatist.com/live/productivity-tips-the-100-percent-rule#1)<2020-01-22>
 
 # Korean
 1. Corporate Culture
