@@ -10,4 +10,4 @@
 - [개발자의 글쓰기, 김철수](https://drive.google.com/file/d/1ELeCi_1UzCEkj-UDSLM44h9HcgGiDQrb/view?fbclid=IwAR0TxXIe84ZixJgP22lzIdHyIt3BUomrahroTcxWfCgGWZ6V2DvpQAlRXKw)
 
 ### [Code Review Committee Activity](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee)
-- this will include what I did as a member of code review committee at Samsung
+- [Apply CircleCI as Continuous Integration tool to my project](https://github.com/seock04/Uncertainty-Handler/wiki/CircleCI---Continuous-Integration-tools)
