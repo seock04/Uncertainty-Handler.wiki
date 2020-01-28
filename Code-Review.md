@@ -1,7 +1,7 @@
 # Everything related to Code Review
 
 ### Clean Code specific 
-* [Software Performance - Big O]()
+* [Software Performance - Big O](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/Understanding%20BigO.md)
 * Scalable Coding
 * Secured Coding
 * Language-Specific Good Coding Practice 
