@@ -1,6 +1,14 @@
 # Everything related to Code Review
 
 ### Clean Code specific 
+* [Software Performance - Big O]()
+* Scalable Coding
+* Secured Coding
+* Language Specific
+ * C/C++
+ * Java
+ * C# 
+
 
 ### Domain specific 
 
