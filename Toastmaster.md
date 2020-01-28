@@ -1,8 +1,5 @@
 # My Toastmaster Journey
 
-## Pathway
-- [Effective Coaching Scripts](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
-
 ## Education Session that I lead
 
 <br> Leading Samsung One Toastmasters Club Education Plan
@@ -15,8 +12,11 @@
 * co host & Education Presenter
 
 
+## Pathway
+- [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
 
 ## Before Pathway, I have finished ACG and ALB as below
+
 ### Competent Communicator 
 * Advanced Competent Communicator Bronze
   * Public Relation
