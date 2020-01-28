@@ -4,7 +4,7 @@
 * [Software Performance - Big O]()
 * Scalable Coding
 * Secured Coding
-* Language Specific
+* Language-Specific Good Coding Practice 
   * C/C++
   * Java
   * C# 
