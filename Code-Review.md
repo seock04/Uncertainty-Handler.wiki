@@ -18,10 +18,10 @@
 
 ### What is Clean Code?
 - [Clean Code - Handbook of Agile Software Craftsmanship ](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf)
-### 개발자의 글쓰기
+### Writing of Engineer
 - [개발자의 글쓰기, 김철수](https://drive.google.com/file/d/1ELeCi_1UzCEkj-UDSLM44h9HcgGiDQrb/view?fbclid=IwAR0TxXIe84ZixJgP22lzIdHyIt3BUomrahroTcxWfCgGWZ6V2DvpQAlRXKw)
 
-### 개발자의 말하기
+### Public Speaking of Engineer
 * [Toastmasters](https://www.toastmasters.org/)
   * [What I did as Toastmasters](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmaster)
 
