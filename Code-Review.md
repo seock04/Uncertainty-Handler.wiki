@@ -10,7 +10,11 @@
   * C# 
 
 
-### Domain specific 
+### Domain-specific 
+* Server Communication Module (Daemon or Service Application without User Interface)
+* User Interactive Client on Device Module 
+* SDK Module (Providing API to the other application)
+
 
 ### What is Clean Code?
 - [Clean Code - Handbook of Agile Software Craftsmanship ](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf)
