@@ -5,9 +5,9 @@
 * Scalable Coding
 * Secured Coding
 * Language Specific
- * C/C++
- * Java
- * C# 
+  * C/C++
+  * Java
+  * C# 
 
 
 ### Domain specific 
