@@ -11,6 +11,8 @@
 <br> Leading Speech Craft (2019 07 04 ~ 2019 07 25)
 * co host & Education Presenter
 
+## References
+<br> [Get to the point](https://www.toastmasters.org/magazine/magazine-issues/2017/dec2017/get-to-the-point)
 
 ## Pathway
 - [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
