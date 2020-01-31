@@ -27,6 +27,8 @@
 
 ## Productivity
 
+<br>[How to Multitask Effectively as a Multipotentialite](https://puttylike.com/how-to-multitask/)<2020-01-22>
+
 <br>[The 100-Percent Rule: The Simple Advice That Changed My Life](https://greatist.com/live/productivity-tips-the-100-percent-rule#1)<2020-01-22>
 
 # Korean
