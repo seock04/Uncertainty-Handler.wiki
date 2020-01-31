@@ -6,9 +6,9 @@
 2. Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
-<br>[How to Decide Which Tasks to Delegate](How to Decide Which Tasks to Delegate)<2020-01-31>
+
+<br>[How to Decide Which Tasks to Delegate](https://hbr.org/2017/07/how-to-decide-which-tasks-to-delegate)<2020-01-31>
 > "Hoseock: " Even if you are not sure who to delegate to, or even how, start by capturing the what
- 
 
 <br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
 > "Hoseock: " Korean subtitle (한국 자막)
