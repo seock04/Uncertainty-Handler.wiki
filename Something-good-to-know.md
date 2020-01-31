@@ -1,9 +1,9 @@
-## International
-<br>[How to Multitask Effectively as a Multipotentialite](https://puttylike.com/how-to-multitask/)<2020-01-22>
-
-
 ## References
+* [개발 배우기가 정말 어려운 이유](https://brunch.co.kr/@jypthemiracle/14)<2020-01-31>
+
 * [Science Lecture of Richard Fynman](https://www.microsoft.com/en-us/research/project/tuva-richard-feynman/#!6-probability-and-uncertainty)
+
+
 
 
 ## IT Trend News
