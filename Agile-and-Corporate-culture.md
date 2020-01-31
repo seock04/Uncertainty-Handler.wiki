@@ -1,12 +1,12 @@
 # International 
-1. Corporate Culture
+## Corporate Culture
 
 <br>[YouTube: "how to make a cultural transformation"](https://youtu.be/N9d0NqSztWA)<2020-01-31> 
 > "Hoseock: " focus on early adopters only! not to all, This is the most impressive speech regarding the cultural transformation
 
 <br>[How the best manager identify and develop talent](https://hbr.org/2020/01/how-the-best-managers-identify-and-develop-talent)<2020.01.21>
 
-2. Agile
+## Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
 
@@ -25,12 +25,12 @@
 
 <br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
 
-3. Productivity
+## Productivity
 
 <br>[The 100-Percent Rule: The Simple Advice That Changed My Life](https://greatist.com/live/productivity-tips-the-100-percent-rule#1)<2020-01-22>
 
 # Korean
-1. Corporate Culture
+## Corporate Culture
 > "Hoseock: " 그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
 
 
@@ -86,10 +86,13 @@
 <br>[수형적 조직구조 자율과 신뢰의 문화 슈퍼셀](https://hrbulletin.net/casestudy/%EA%B8%B0%EC%97%85%EC%82%AC%EB%A1%80-%EC%88%98%ED%8F%89%EC%A0%81%EC%9D%B8-%EC%A1%B0%EC%A7%81%EA%B5%AC%EC%A1%B0-%EC%9E%90%EC%9C%A8%EA%B3%BC-%EC%8B%A0%EB%A2%B0%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%88%98/)<2019-12-19>
 <br>[항공 참사에서 배우는, 리더의 의사결정 비결 ](http://www.innovator.or.kr/2019/12/blog-post_14.html#.XfSDsZa4Dtw.facebook)<2019-12-19>
 
-2. Productivity
+## Productivity
 <br>[스트레스는 낮추고 성과는 높이는 목표 설정 방법 ](https://blog.naver.com/businessinsight/221741691646)<2019-12-19>
 
-3. Agile
+## Agile
+
+<br>[미친 생산력을 이끌어내는 성과 도구 OKR](https://brunch.co.kr/@taeherself/215)<2020-01-31>
+
 <br>[화장실만 바꾼다고 '픽사'처럼 토이스토리를 만드나요?](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221746459228&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=&from=&userTopListOpen=true&userTopListCount=10&userTopListManageOpen=false&userTopListCurrentPage=2)<2019-12-30>
 > "hoseock: " 모범사례라고 하는 '것' 을 그대로 따라 할 게 아니라, 그 조직이 어떤 과정을 거쳐서 그 '것'을 실천 하게 되었는가 하는 과정을 봐야 하며, 그 과정에서 사람들이 어떻게 대처 했는가를 이해하고, 내 조직에는 어떻게 적용 가능 할 지를 고민 하는게 필요하다
 
