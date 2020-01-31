@@ -6,6 +6,10 @@
 2. Agile
 > "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
 
+<br>[How to Decide Which Tasks to Delegate](How to Decide Which Tasks to Delegate)<2020-01-31>
+> "Hoseock: " Even if you are not sure who to delegate to, or even how, start by capturing the what
+ 
+
 <br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
 > "Hoseock: " Korean subtitle (한국 자막)
 <br>[From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
@@ -20,6 +24,9 @@
 1. Corporate Culture
 > "Hoseock: " 그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
 
+
+<br>[리더는 직원들에게 어떤 일을 시켜야 할까?](https://infuture.kr/1724)<2020.01.31>
+> "Hoseock: " 이 글에 따르면, 리더가 비전 설정, 전략 수립, 의사결정, 성과관리 등과 같은 고차원적인 업무에 집중 하는 것이 직원들에게 일을 시키기 위한 목적 중 하나라고 한다. 내가 팀원 일 때도 그렇게 생각을 했고, 지금도 그 생각엔 변함이 없다. 하지만, 막상 내가 리더로 있을 때, 우리 팀원이 그렇게 생각해 줄 수 있게 하려면 어떻게 해야하나 하는 의문은 남는다. 왜냐면.. 그냥 저 인간은 힘든건 다 팀원 시키네.. 라고 생각할 수도 있으니까.. 이런걸 제대로 하기 위해서라도 팀 내에 Trust를 형성 하는게 얼마나 중요한지 알게 되는 부분이다.
 
 <br>[상사에 조언은 확실할 때 구체적으로](https://blog.naver.com/businessinsight/221366413406)<2020.01.21>
 > "Hoseock: " 상사에게 효과적인 피드백을 하기위한 5단계 체크리스트 (좀 더 상세한 건 원문 확인)
