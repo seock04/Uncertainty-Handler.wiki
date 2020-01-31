@@ -1,6 +1,8 @@
 # International 
 1. Corporate Culture
 
+<br>[how to make a cultural transformation](https://youtu.be/N9d0NqSztWA)<2020-01-31> 
+
 <br>[How the best manager identify and develop talent](https://hbr.org/2020/01/how-the-best-managers-identify-and-develop-talent)<2020.01.21>
 
 2. Agile
