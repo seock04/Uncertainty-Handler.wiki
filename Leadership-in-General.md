@@ -2,10 +2,8 @@
 ## How to grow to be better me
 
 
-## How to growing together
+## How to growing together(Trusting Team building)
 
-
-## Trusting Team building
 
 ## Others
 <br>[Simon Sinek YouTube Chanel](https://www.youtube.com/user/SimonSinek/featured)
@@ -17,9 +15,6 @@
 > "Hoseock: " 인생에서의 선택은 51:49이다. 정말이다.. 100:0 의 선택을 하는 경우는 없는 것 같다. 심지어는 결혼도.. 그렇다. 캬윽~ㅎ
 > 그러니 너무 기뻐 하지도 너무 슬퍼하지도 말자, 지금의 선택이 51 이 이상이 될 수 있도록 노력하자 ^^
 
-<br>[팀장님에게 개인적인 문제를 털어 놓는게 좋을까?](https://infuture.kr/1722?category=267319)<2020-01-22>
-> "Hoseock: " 이 글의 마지막에 있는 글귀가 맞는 것 같다. 업무 외적인 개인적인 문제를 말 할 수는 있지만, 그럴 경우 리더에게 감정을 마구 털어 놓을 것이 아니라, 업무와 관련해 도움을 요청할 때 처럼 "문제 해결"의 관점에서 조언을 구하는 태도를 가지는 게 좋다. 
-
 <br>["자존심 조금 내려놓고…때론 마음이 이끄는 대로 움직이세요"](https://www.mk.co.kr/news/business/view/2019/12/1083674/?fbclid=IwAR3qzHMx_MT1MWuaCbkldvA8h0JwXx2V6lCGhcmIs48sylz_fq7_Eu30xr4) <2019-12-30>
 > "Hoseock: " 가끔은 아무런 계획을 하지 않고 흘러가는 것도 좋다
 
@@ -28,18 +23,21 @@
 > `계획 없는 시간`을 위한 시간을 따로 마련한다. <br>우리는 일어나서 그날에 본인이 어떤 기분일지 알 수 없다. 따라서 당일 기분에 따라 하고 싶은 일을 하는 시간을 따로 마련해 놓는다. 상태에 맞춰 호수 길을 따라 자전거를 타러 가거나 새로운 사람과 이야기하며 영감을 얻을 수 있다. 이렇게 `계획 없는 시간`을 따로 마련하는 것은 매우 큰 도움이 된다. 
 
 ## 함께 성장하기
-<br>[전략적으로 뻔뻔하게 일을 시켜라](https://infuture.kr/1713)<2020.01.21>
-> "Hoseock: " 함께 성장하고 함게 일을 하기 위해, 리더는 가끔 팀원이 싫어하는 일도 요청해야 한다. 그럴 때는 이 방법을 참고해 보자.
-
-<br>[피드백은 선물이다](https://www.hankyung.com/thepen/article/103040) <2019-12-19>
-
-## 믿을 수 있는 사람들과 함께 하기
 
 <br>[팀장이 되었다면 자기소개부터: 팀빌딩의 4단계](https://blog.naver.com/businessinsight/221781514125)<2020-01-31>
 > "Hoseock: " pet peeve!!! 아주 중요한 단어 한 가지 알게됨.. 리더라면.. 멤버에게 관심을 가지자.
 
 <br>["팀을 옮기고 싶습니다" 갑자기 찾아온 직원을 어떻게 해야 할까?](https://blog.naver.com/businessinsight/221781496791)<2020-01-31>
 > "Hoseock: " 저성과자, 고성과자에 따른 직무 순환 방법을 알수 있다.
+
+<br>[팀장님에게 개인적인 문제를 털어 놓는게 좋을까?](https://infuture.kr/1722?category=267319)<2020-01-22>
+> "Hoseock: " 이 글의 마지막에 있는 글귀가 맞는 것 같다. 업무 외적인 개인적인 문제를 말 할 수는 있지만, 그럴 경우 리더에게 감정을 마구 털어 놓을 것이 아니라, 업무와 관련해 도움을 요청할 때 처럼 "문제 해결"의 관점에서 조언을 구하는 태도를 가지는 게 좋다. 
+
+<br>[전략적으로 뻔뻔하게 일을 시켜라](https://infuture.kr/1713)<2020.01.21>
+> "Hoseock: " 함께 성장하고 함게 일을 하기 위해, 리더는 가끔 팀원이 싫어하는 일도 요청해야 한다. 그럴 때는 이 방법을 참고해 보자.
+
+<br>[피드백은 선물이다](https://www.hankyung.com/thepen/article/103040) <2019-12-19>
+
 
 ## 여러가지
 <br>[한번의 잘못을 만회하기 위해서는 네 번의 좋은 일이 필요하다.](https://blog.naver.com/businessinsight/221775520892)<2020.01.22>
