@@ -1,7 +1,2 @@
-# Developer's activity 
-* Making Ground Rule for each part 
-
-# Knowledge enhancement
-* Developer's writing
-* Developer's speaking
-* Software Craftsmanship
+# Making Ground Rule for each part 
+# POC Code Review bot
