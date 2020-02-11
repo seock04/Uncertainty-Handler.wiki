@@ -35,6 +35,11 @@
 ## Corporate Culture
 > "Hoseock: " 그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
 
+
+<br>[팀원을 일과 하나되게 만드는 제대로 된 피드백 3단계|인터비즈](https://blog.naver.com/businessinsight/221798730157)<2020-02-11>
+> "Hoseock: " ***(별 셋)
+> <br> 과정 중심의 칭찬과 피드백을 하라~!
+
 <br>[구글 직원이 상사를 평가하는 11가지 항목](https://post.naver.com/viewer/postView.nhn?volumeNo=27303491&memberNo=25773060&vType=VERTICAL)<2020-02-10>
 > "Hoseock: " *****(별 다섯)
 > <br> 이걸 머리속에 넣고 있으면 팀 내 리더가 어떤 걸 중요시 해야 하는지 알 수 있을 것 같다.
