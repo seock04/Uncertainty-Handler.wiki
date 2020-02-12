@@ -32,3 +32,6 @@
 - [Online Survey regarding Code Review - VD Service SW Lab](https://github.com/seock04/Uncertainty-Handler/wiki/Online-Survey-regarding-Code-Review---Service-SW-Lab)
 - [Apply CircleCI as Continuous Integration tool to my project](https://github.com/seock04/Uncertainty-Handler/wiki/CircleCI---Continuous-Integration-tools)
 - [Committee Activity I do](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee-Activity-2020-that-I-want-to-do)
+
+### References
+* [xUnit test Patterns](http://xunitpatterns.com/)
