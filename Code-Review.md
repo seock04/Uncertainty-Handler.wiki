@@ -1,5 +1,8 @@
 # Everything related to Code Review
 
+### How to do Code Review
+* [Google](https://google.github.io/eng-practices/review/reviewer/)
+
 ### Clean Code specific 
 * [Software Performance - Big O](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/Understanding%20BigO.md)
 * Scalable Coding
