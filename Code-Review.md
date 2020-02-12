@@ -35,3 +35,9 @@
 
 ### References
 * [xUnit test Patterns](http://xunitpatterns.com/)
+
+### Vocaburary
+* Test Double
+* Fixture (Minimal/Standard/Fresh/Shared)
+* Transient
+* SUT(System Under Test)
