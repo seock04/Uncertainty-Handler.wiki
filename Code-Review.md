@@ -6,7 +6,7 @@
 ## Clean Code specific 
 * Clean Code general
 * Refactoring
-* TDD(Test Driven Development)
+* [TDD(Test Driven Development)](https://github.com/seock04/Uncertainty-Handler/wiki/TDD(Test-Driven-Development))
 * [Software Performance - Big O](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/Understanding%20BigO.md)
 * Scalable Coding
 * Secured Coding
@@ -35,21 +35,3 @@
 - [Online Survey regarding Code Review - VD Service SW Lab](https://github.com/seock04/Uncertainty-Handler/wiki/Online-Survey-regarding-Code-Review---Service-SW-Lab)
 - [Apply CircleCI as Continuous Integration tool to my project](https://github.com/seock04/Uncertainty-Handler/wiki/CircleCI---Continuous-Integration-tools)
 - [Committee Activity I do](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee-Activity-2020-that-I-want-to-do)
-
-## References
-* [xUnit test Patterns](http://xunitpatterns.com/)
-
-## TDD Terminology
-* Test Double
-* Fixture (Minimal/Standard/Fresh/Shared)
-* Transient
-* SUT(System Under Test)
-* Setup -> Exercise -> Verify -> Teardown
-* Test Stub/Spy/Mock
-* Dependency Injection
-* Humble Object
-* DOC(Depend on Component)
-* Verify(state/behavior)
-* Obscure Test  
-  * Eager Test
-  * Mystery Guest
