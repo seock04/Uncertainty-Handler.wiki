@@ -42,3 +42,4 @@
 * Transient
 * SUT(System Under Test)
 * Setup -> Exercise -> Verify -> Teardown
+* Test Stub/Spy/Mock
