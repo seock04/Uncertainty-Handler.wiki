@@ -1,9 +1,12 @@
 # Everything related to Code Review
 
-### How to do Code Review
+## How to do Code Review
 * [Google](https://google.github.io/eng-practices/review/reviewer/)
 
-### Clean Code specific 
+## Clean Code specific 
+* Clean Code general
+* Refactoring
+* TDD(Test Driven Development)
 * [Software Performance - Big O](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/Understanding%20BigO.md)
 * Scalable Coding
 * Secured Coding
@@ -13,7 +16,7 @@
   * C# 
 
 
-### Domain-specific 
+## Domain-specific 
 * Server Communication Module (Daemon or Service Application without User Interface)
 * User Interactive Client on Device Module 
 * SDK Module (Providing API to the other application)
@@ -28,16 +31,15 @@
 * [Toastmasters](https://www.toastmasters.org/)
   * [What I did as Toastmasters](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmaster)
 
-### [Code Review Committee Activity](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee)
+## [Code Review Committee Activity](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee)
 - [Online Survey regarding Code Review - VD Service SW Lab](https://github.com/seock04/Uncertainty-Handler/wiki/Online-Survey-regarding-Code-Review---Service-SW-Lab)
 - [Apply CircleCI as Continuous Integration tool to my project](https://github.com/seock04/Uncertainty-Handler/wiki/CircleCI---Continuous-Integration-tools)
 - [Committee Activity I do](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee-Activity-2020-that-I-want-to-do)
 
-### References
+## References
 * [xUnit test Patterns](http://xunitpatterns.com/)
 
-### TDD Terminology
-
+## TDD Terminology
 * Test Double
 * Fixture (Minimal/Standard/Fresh/Shared)
 * Transient
