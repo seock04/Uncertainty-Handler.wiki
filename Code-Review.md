@@ -36,10 +36,15 @@
 ### References
 * [xUnit test Patterns](http://xunitpatterns.com/)
 
-### Terminology
+### TDD Terminology
+
 * Test Double
 * Fixture (Minimal/Standard/Fresh/Shared)
 * Transient
 * SUT(System Under Test)
 * Setup -> Exercise -> Verify -> Teardown
 * Test Stub/Spy/Mock
+* Dependency Injection
+* Humble Object
+* DOC(Depend on Component)
+* Verify(state/behavior)
