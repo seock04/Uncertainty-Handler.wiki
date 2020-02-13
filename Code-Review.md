@@ -48,3 +48,6 @@
 * Humble Object
 * DOC(Depend on Component)
 * Verify(state/behavior)
+* Obscure Test  
+  * Eager Test
+  * Mystery Guest
