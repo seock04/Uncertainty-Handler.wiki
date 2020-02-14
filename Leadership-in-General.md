@@ -2,7 +2,7 @@
 ## How to grow to be better me
 
 
-## How to growing together(Trusting Team building)
+## How to grow together(Build a trusting team)
 
 
 ## Others
