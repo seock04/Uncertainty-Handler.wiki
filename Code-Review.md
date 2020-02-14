@@ -1,6 +1,6 @@
 # Everything related to Code Review
 
-## For the better Code Review (what I need to understand for it)
+## [For the better Code Review](https://github.com/seock04/Uncertainty-Handler/wiki/Best-Reviewer-Training)
 * Communication & Culture
 * Concept of Agile
 * Clean Code
