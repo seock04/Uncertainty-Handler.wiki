@@ -44,6 +44,6 @@
 ## Refactoring
 
 ## References
-## How to do Code Review
+### How to do Code Review
 * [Google](https://google.github.io/eng-practices/review/reviewer/)
 
