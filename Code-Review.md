@@ -24,7 +24,7 @@
 - [Committee Activity I do](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Review-Committee-Activity-2020-that-I-want-to-do)
 
 ## Concept of Agile
-
+* [Agile and Corporate culture - mixed language](https://github.com/seock04/Uncertainty-Handler/wiki/Agile-and-Corporate-culture)
 
 ## Clean Code
 * What is Clean Code?
