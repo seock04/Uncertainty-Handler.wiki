@@ -1,5 +1,13 @@
 # Everything related to Code Review
 
+## For the better Code Review (what I need to understand for it)
+* Communication & Culture
+* Concept of Agile
+* Clean Code
+* Test Driven Development 
+* Refactoring
+
+
 ## How to do Code Review
 * [Google](https://google.github.io/eng-practices/review/reviewer/)
 
