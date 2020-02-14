@@ -31,5 +31,5 @@
 * Because it's the one most important thing that lasts in the end.
 
 # References
-GRIT
-Role of Technical Leader
+* GRIT
+* Role of Technical Leader
