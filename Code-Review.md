@@ -4,9 +4,9 @@
 * [Google](https://google.github.io/eng-practices/review/reviewer/)
 
 ## Clean Code specific 
-* Clean Code general
+* Clean Code in general
 * Refactoring
-* [TDD(Test Driven Development)](https://github.com/seock04/Uncertainty-Handler/wiki/TDD(Test-Driven-Development))
+* [TDD - Test Driven Development](https://github.com/seock04/Uncertainty-Handler/wiki/TDD(Test-Driven-Development))
 * [Software Performance - Big O](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/Understanding%20BigO.md)
 * Scalable Coding
 * Secured Coding
@@ -28,6 +28,8 @@
 - [개발자의 글쓰기, 김철수](https://drive.google.com/file/d/1ELeCi_1UzCEkj-UDSLM44h9HcgGiDQrb/view?fbclid=IwAR0TxXIe84ZixJgP22lzIdHyIt3BUomrahroTcxWfCgGWZ6V2DvpQAlRXKw)
 
 ### Developer's speaking
+* [Engineer's Communication](https://github.com/seock04/Uncertainty-Handler/wiki/Engineer's-Communication)
+
 * [Toastmasters](https://www.toastmasters.org/)
   * [What I did as Toastmasters](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmaster)
 
