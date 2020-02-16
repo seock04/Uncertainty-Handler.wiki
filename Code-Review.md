@@ -41,7 +41,7 @@
 
 ## [TDD - Test Driven Development](https://github.com/seock04/Uncertainty-Handler/wiki/TDD(Test-Driven-Development)) 
 
-## Refactoring
+## [Refactoring](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Refactoring)
 
 ## References
 ### How to do Code Review
