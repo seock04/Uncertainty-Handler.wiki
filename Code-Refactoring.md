@@ -7,8 +7,9 @@
 * Data Clumps
 
 ## Object-Orientation Abusers
-* 
-
+* Replace Conditional with Polymorphism
+* Null Object
+* Refused Bequest
 
 
 
