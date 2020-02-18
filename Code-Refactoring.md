@@ -16,5 +16,5 @@ I introduce only a few case of Code smells, if you are interested in details of 
 
 
 # References
-[Refactoring Guru](https://refactoring.guru/refactoring)
-[Refactoring excersize](https://github.sec.samsung.net/BestReviewer-Course-2002/Refactoring_Technique/commits/refactoring)
+<br>[Refactoring Guru](https://refactoring.guru/refactoring)
+<br>[Refactoring exercise](https://github.sec.samsung.net/BestReviewer-Course-2002/Refactoring_Technique/commits/refactoring)
