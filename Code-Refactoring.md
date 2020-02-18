@@ -1,4 +1,4 @@
-I introduce only a few case of Code smells
+I introduce only a few case of Code smells, if you are interested in details of techniques that are used for code refactoring, please visit the [Refactoring Guru](https://refactoring.guru/refactoring) 
 
 ## Code Smells
 ### Bloaters
