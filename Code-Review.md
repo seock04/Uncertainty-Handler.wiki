@@ -44,7 +44,9 @@
 ## [Refactoring](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Refactoring)
 
 ## References
+* [4 Steps to Persuade a Product Owner to Prioritize Refactoring](https://www.mountaingoatsoftware.com/blog/4-steps-to-persuade-a-product-owner-to-prioritize-refactoring)
+
 ### How to do Code Review
 * [Google](https://google.github.io/eng-practices/review/reviewer/)
-* [4 Steps to Persuade a Product Owner to Prioritize Refactoring](https://www.mountaingoatsoftware.com/blog/4-steps-to-persuade-a-product-owner-to-prioritize-refactoring)
+
 
