@@ -119,7 +119,7 @@
 <br>[[LeSS#1] 왜 레스(LeSS)인가?](https://selfothercontext.com/2020/02/18/why-less/)<2020-02-25>
 <br>[[LeSS#2] 레스(LeSS)의 규칙](https://selfothercontext.com/2020/02/24/less-rules/)<2020-02-25>
 > "Hoseock: " 대규모 애자일 팀 프레임웍 소개
-> 삼성 내에서 애자일 레터를 처음 시작한 조승빈 아저씨의 블로그 
+> <br> 삼성 내에서 애자일 레터를 처음 시작한 조승빈 아저씨의 블로그 
 
 
 <br>[미친 생산력을 이끌어내는 성과 도구 OKR](https://brunch.co.kr/@taeherself/215)<2020-01-31>
