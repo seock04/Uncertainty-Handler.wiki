@@ -1,5 +1,4 @@
-# Agile
-> "Hoseock: " What leader should do in order to lead an organization where people feel happier and want to stay in
+>##  What leader should do in order to lead an organization where people feel happier and want to stay in
 
 
 <br>[[LeSS#1] 왜 레스(LeSS)인가?](https://selfothercontext.com/2020/02/18/why-less/)<2020-02-25>
