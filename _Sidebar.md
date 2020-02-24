@@ -9,6 +9,9 @@
 * [Leadership in general](https://github.com/seock04/Uncertainty-Handler/wiki/Leadership-in-General)
 * [Toastmasters](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmaster)
 * [Agile and Corporate Culture](https://github.com/seock04/Uncertainty-Handler/wiki/Agile-and-Corporate-culture)
+* [Agile Story]()
+* [Corporate Culture]()
+
 
 #ETC
 * [Something good to know](https://github.com/seock04/Uncertainty-Handler/wiki/Something-good-to-know)
