@@ -14,7 +14,7 @@
 - [개발자의 글쓰기, 김철수](https://drive.google.com/file/d/1ELeCi_1UzCEkj-UDSLM44h9HcgGiDQrb/view?fbclid=IwAR0TxXIe84ZixJgP22lzIdHyIt3BUomrahroTcxWfCgGWZ6V2DvpQAlRXKw)
 
 ### Developer's speaking
-* [Engineer's Communication](https://github.com/seock04/Uncertainty-Handler/wiki/Engineer's-Communication)
+* [Software Engineer's Communication](https://github.com/seock04/Uncertainty-Handler/wiki/Software-Engineer's-Communication)
 
 * [Toastmasters](https://www.toastmasters.org/)
   * [What I did as Toastmasters](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmaster)
