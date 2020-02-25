@@ -6,6 +6,7 @@
 * Clean Code
 * Test Driven Development 
 * Refactoring
+* Secured Coding
 
 ## Communication & Culture
 
