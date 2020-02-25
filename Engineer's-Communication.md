@@ -1,7 +1,13 @@
 # General
 
 # Why Communication?
-* Why not yet
+Do you need me to explain why communication skill is important to the Engineer? well if you are a Software engineer, some of you may think you work alone. Just completing the task is the one big thing that are important. However, what you can do alone is very small that in the long run, you will need to communicate with others to understand the requirement, objective, possibility, risk and so on.
+
+Although It becomes fundamental to do any kind of working activity in the organization, we barely learn and practice effective communications. 
+
+Here we want to talk about why communication skill is something that we need to understand and how we can practice to improve it.
+
+Don't worry if you think you are not clever to learn something difficult, because you only need [GRIT](https://hoseockchoi.wordpress.com/2019/08/23/courage-to-say-not-yet/#more-1010) to learn it. Nothing more than that.
 
 
 # Pair programming & Code Review and...
