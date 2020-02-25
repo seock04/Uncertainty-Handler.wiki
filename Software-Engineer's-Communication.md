@@ -27,8 +27,9 @@ I can not say, pair coding is the ultimate weapon that can be used to solve all 
 
 ## "Important but not urgent" rule
 
-## Ground rule
 ## Consensus in team
+## Ground rule
+
 
 
 # Communication technique
