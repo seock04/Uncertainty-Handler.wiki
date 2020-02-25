@@ -1,15 +1,4 @@
-# International
-## How to grow to be better me
-
-
-## How to grow together(Build a trusting team)
-
-
-## Others
-<br>[Simon Sinek YouTube Chanel](https://www.youtube.com/user/SimonSinek/featured)
-
-# Korean
-## 스스로 성장하기
+## 스스로 성장하기(How to grow to be better me)
 
 <br>[퇴사하고 나서 깨달은 것 3가지](https://ppss.kr/archives/209054)<2020-01-31>
 > "Hoseock: " 인생에서의 선택은 51:49이다. 정말이다.. 100:0 의 선택을 하는 경우는 없는 것 같다. 심지어는 결혼도.. 그렇다. 캬윽~ㅎ
@@ -22,7 +11,12 @@
 
 > `계획 없는 시간`을 위한 시간을 따로 마련한다. <br>우리는 일어나서 그날에 본인이 어떤 기분일지 알 수 없다. 따라서 당일 기분에 따라 하고 싶은 일을 하는 시간을 따로 마련해 놓는다. 상태에 맞춰 호수 길을 따라 자전거를 타러 가거나 새로운 사람과 이야기하며 영감을 얻을 수 있다. 이렇게 `계획 없는 시간`을 따로 마련하는 것은 매우 큰 도움이 된다. 
 
-## 함께 성장하기(신뢰하는 팀 만들기)
+## 함께 성장하기(신뢰하는 팀 만들기)( How to grow together(Build a trusting team))
+
+<br>[직원들에게 '피드백’하지 마라. '조언'하라](https://infuture.kr/m/1734)<2020-02-25>
+> "Hoseock: " ***(별셋)
+> <br> 피드백이라는 용어에 거부감이 있을 수 있으니, 조언이란 용어를 써보라. 좀 더 구체적이고 발전적인 피드백을 받을 수 있다.
+
 
 <br>[너 내 동료가 되라](https://brunch.co.kr/@vigorous21/706)<2020-02-10>
 > "Hoseock: " *** (별셋)
@@ -58,3 +52,4 @@
 
 <br>[초짜 CEO가 저지르는 리더쉽 실수](http://www.innovator.or.kr/2019/12/ceo.html) <2019-12-30>
 > "Hoseock: " 꼭 CEO가 아니더라도 그룹의 리더인 사람이면 알면 좋은 내용인 듯
+
