@@ -12,6 +12,18 @@ Don't worry if you think you are not clever to learn something difficult, becaus
 
 # Pair programming & Code Review and...
 
+When it comes to the activity of software engineer, pair programming and code review is one of the hot topics.
+People say that, with the code review, they can find the potential defect which can reduce the cost of software product sustainability and improve the quality of it. 
+
+And if we do pair programming, we can write the code and review it at the same time(??). How good it is!!
+
+Well, it's half true and half wrong, you may do these two at the same time, but in order to have a pair, you need at least two people.
+
+But, when you are in a situation where two modules are meeting each other, in other words, implementing the interface or boundary of the module, it is certainly a very effective technique to use. 
+
+And not only in a situation like above, but it's also good for the people who joined recently. Imagine, that you joined this team yesterday but received a task to implement. If you are alone, you need to study the code which you think directly related to the feature that you need to implement and write the code in a very narrow view on the problem. However, if you have a pair to work together, you can act as a driver and he acts as a navigator to tell you from the broad perspective with the knowledge and the experience related to that feature.
+
+I can not say, pair coding is the ultimate weapon that can be used to solve all the problems, but if you use this technique in the right situation, I am sure you can improve the productivity of your team.
 
 ## "Important but not urgent" rule
 
