@@ -1,6 +1,13 @@
 >##  그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
 >##  What a leader should do in order to lead an organization where people feel happier and want to stay in
 
+
+<br>[엘론에게 직접 말하시라](http://www.ttimes.co.kr/view.html?no=2020021918327783376&ref=face)<2020-02-25>
+> "Hoseock: " ***(별 셋)
+> <br> 회사의 개성이 엿보이는 내용이다. 좋고 나쁨을 떠나서 그들만의 조직문화를 가지고 있다는 사실이 부럽다.
+
+<br>[Tesla Anti-Handbook Handbook](https://www.scribd.com/document/446927426/Tesla-Anti-Handbook-Handbook)<2020-02-25>
+
 <br>[새로운 기업문화 분석기법](http://www.hbrkorea.com/magazine/article/view/7_1/page/1/article_no/1487)<2020-02-25>
 > "Hoseock: " ***(별 셋)
 > <br> 기업이 개개인의 문화적 다양성은 장려하되 직원들 간에는 이견 없이 회사의 규범이나 가치관을 따르도록 하는 데 성공한다면, 효율성과 혁신 중 하나를 선택하거나 포기해야 하는 딜레마를 해결할 수 있음을 보여줬다.
