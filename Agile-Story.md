@@ -1,3 +1,5 @@
+<br>[애자일은 도구가 아니다](https://brunch.co.kr/@tsp/41)<2020-02-25>
+> "Hoseock: " agile manifesto에 대한 좀 더 알기 쉬운 설명
 
 <br>[[LeSS#1] 왜 레스(LeSS)인가?](https://selfothercontext.com/2020/02/18/why-less/)<2020-02-25>
 <br>[[LeSS#2] 레스(LeSS)의 규칙](https://selfothercontext.com/2020/02/24/less-rules/)<2020-02-25>
