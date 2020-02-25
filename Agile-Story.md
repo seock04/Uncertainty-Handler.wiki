@@ -18,7 +18,11 @@
 > "hoseock: " 모범사례라고 하는 '것' 을 그대로 따라 할 게 아니라, 그 조직이 어떤 과정을 거쳐서 그 '것'을 실천 하게 되었는가 하는 과정을 봐야 하며, 그 과정에서 사람들이 어떻게 대처 했는가를 이해하고, 내 조직에는 어떻게 적용 가능 할 지를 고민 하는게 필요하다
 
 <br>[From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
+
 <br>[넷플릭스가 연간 계획을 수립하지 않는 이유](https://ppss.kr/archives/208271)<2019-12-20>
+
 <br>[What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
+
 <br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
+
 <br>[퍼실리테이터를 응원합니다](https://brunch.co.kr/@giewookkoo/118)<2019-12-19>
