@@ -26,7 +26,7 @@
 
 ## Concept of Agile
 * [Agile Story](https://github.com/seock04/Uncertainty-Handler/wiki/Agile-Story)
-* [Corporate Culture](https://github.com/seock04/Uncertainty-Handler/wiki/Coroprate-Culture)
+* [Corporate Culture](https://github.com/seock04/Uncertainty-Handler/wiki/Corporate-Culture)
 
 ## Clean Code
 * What is Clean Code?
