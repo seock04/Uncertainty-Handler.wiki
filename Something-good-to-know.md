@@ -9,6 +9,7 @@
 > "Hoseock: " 결국은 이런 신 기술들이 서로 서로를 활용하면서 섞이기 시작할 때 비로소 4차 산업혁명이라고 할 만한 변화가 나오지 않을까..
 
 ## Good Books to learn agile
+* [레이 달리오의 금융 위기 템플릿 다가올 금융 위기를 대비하는 원칙](http://www.yes24.com/Product/Goods/87117230)
 * [비즈니스 프레임워크 도감](http://www.yes24.com/Product/Goods/86645084)
 * [네이키드 애자일](http://www.yes24.com/Product/Goods/83544770)
 * [두려움 없는 조직(The Fearless Organization)](http://www.yes24.com/Product/Goods/79633189)
