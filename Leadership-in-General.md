@@ -1,10 +1,12 @@
 ## 스스로 성장하기(How to grow to be better me)
 
-<br>[퇴사하고 나서 깨달은 것 3가지](https://ppss.kr/archives/209054)<2020-01-31>
+* [예비 리더들을 위한 리더입문서](https://ppss.kr/archives/212994)<2020-03-04>
+
+* [퇴사하고 나서 깨달은 것 3가지](https://ppss.kr/archives/209054)<2020-01-31>
 > "Hoseock: " 인생에서의 선택은 51:49이다. 정말이다.. 100:0 의 선택을 하는 경우는 없는 것 같다. 심지어는 결혼도.. 그렇다. 캬윽~ㅎ
 > 그러니 너무 기뻐 하지도 너무 슬퍼하지도 말자, 지금의 선택이 51 이 이상이 될 수 있도록 노력하자 ^^
 
-<br>["자존심 조금 내려놓고…때론 마음이 이끄는 대로 움직이세요"](https://www.mk.co.kr/news/business/view/2019/12/1083674/?fbclid=IwAR3qzHMx_MT1MWuaCbkldvA8h0JwXx2V6lCGhcmIs48sylz_fq7_Eu30xr4) <2019-12-30>
+* ["자존심 조금 내려놓고…때론 마음이 이끄는 대로 움직이세요"](https://www.mk.co.kr/news/business/view/2019/12/1083674/?fbclid=IwAR3qzHMx_MT1MWuaCbkldvA8h0JwXx2V6lCGhcmIs48sylz_fq7_Eu30xr4) <2019-12-30>
 > "Hoseock: " 가끔은 아무런 계획을 하지 않고 흘러가는 것도 좋다
 
 >후회 없는 삶을 살기 위해 당신이 개인적으로 하는 일이 있다면?
