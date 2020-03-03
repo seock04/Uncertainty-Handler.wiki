@@ -1,4 +1,7 @@
 ## References
+* [개발자 비급(祕笈) – 1. 연봉은 실력의 결과가 아니다](http://channy.creation.net/blog/1186)<2020-03-03>
+>"Hoseock: " 이직을 바라보는 관점이 단순 연봉상승이 아니라 보다 다양한 관점에서 바라볼 수 있어야 한다는 이야기.. 
+
 * [개발 배우기가 정말 어려운 이유](https://brunch.co.kr/@jypthemiracle/14)<2020-01-31>
 
 * [Science Lecture of Richard Fynman](https://www.microsoft.com/en-us/research/project/tuva-richard-feynman/#!6-probability-and-uncertainty)
