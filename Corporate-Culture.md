@@ -1,6 +1,9 @@
 >##  그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
 >##  What a leader should do in order to lead an organization where people feel happier and want to stay in
 
+<br>[실험이 일상인 조직문화 만들려면?](https://www.hbrkorea.com/article/view/atype/ma/article_no/1513/page/1/category_id/2_1)<2020-03-11>
+> "Hoseock: " *****(별 다섯)
+> <br> 호기심을 키우고, 데이터가 의견보다 우선하고, 누구나 테스트를 해볼 수 있고, 도덕성을 잃지 않는 환경을 조성하라. 경영진은 새로운 리더십 모델을 받아들여라. 해결책은, 옳다는 사실이 입증된 실험결과는 받아들이고 따르는 것이다. 실험으로 확인해 볼 수 없는 것에 대한 의사결정 외에는 예외를 거의 둬서는 안 된다
 
 <br>[엘론에게 직접 말하시라](http://www.ttimes.co.kr/view.html?no=2020021918327783376&ref=face)<2020-02-25>
 > "Hoseock: " ***(별 셋)
