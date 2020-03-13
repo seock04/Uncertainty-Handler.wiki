@@ -1,45 +1,7 @@
 ## [스스로 성장하기(How to grow to be better me)](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-grow-to-be-better-me)
 
 
-## 함께 성장하기-신뢰하는 팀 만들기( How to grow together-Build a trusting team)
-
-* [디지털 전환을 위한 인재 파이프라인 개발하기](http://www.hbrkorea.com/magazine/article/view/2_1/page/1/article_no/1479)<2020-02-25>
-> "Hoseock: " ***(별셋)
-> **신뢰받는 조직을 만들기 위한 그라운드 룰에 대한 좋은 설명**
-> * 자격증이 아닌 잠재력을 찾는다.
-> * 기술력 못지않게 소프트 스킬도 중시한다.
-> * 개인이 아닌 팀을 생각한다.
-> * 팀원의 성장을 장려한다.
-
-
-
-* [소통 많이 하면 좋은팀? 성과내는 팀 만드는 진짜 비결](https://blog.naver.com/businessinsight/221814110807)<2020-02-25>
-> "Hoseock: " ***(별셋)
-> <br> 목표 설정의 법칙 - 행동 중심의 목표 설정, 성과 중심의 목표 설정, 의미 중심의 목표 설정... 과거에는 이해하기 쉽고 실행하기 쉬운 행동 중심의 목표 설정이었다가, 성과 중심의 목표 설정으로 이어져 왔다. 그렇지만 현재는 OKR 처럼 의미 중심의 목표 중심으로 이동해 가고 있다. 모든 것은 context에 맞게 생각 해야하는 것이다. 무조건 이런 방법 혹은 무조건 저런 방법은 정답이 아니다.
-
-<br>[직원들에게 '피드백’하지 마라. '조언'하라](https://infuture.kr/m/1734)<2020-02-25>
-> "Hoseock: " ***(별셋)
-> <br> 피드백이라는 용어에 거부감이 있을 수 있으니, 조언이란 용어를 써보라. 좀 더 구체적이고 발전적인 피드백을 받을 수 있다.
-
-
-* [너 내 동료가 되라](https://brunch.co.kr/@vigorous21/706)<2020-02-10>
-> "Hoseock: " *** (별셋)
-> <br> 동료가 될 사람이 알고 들어온 경우는 없을거다.. 함께 성장하기 위해서는 진짜 동료가 필요하다!!
-
-* [팀장이 되었다면 자기소개부터: 팀빌딩의 4단계](https://blog.naver.com/businessinsight/221781514125)<2020-01-31>
-> "Hoseock: " pet peeve!!! 아주 중요한 단어 한 가지 알게됨.. 리더라면.. 멤버에게 관심을 가지자.
-
-* ["팀을 옮기고 싶습니다" 갑자기 찾아온 직원을 어떻게 해야 할까?](https://blog.naver.com/businessinsight/221781496791)<2020-01-31>
-> "Hoseock: " 저성과자, 고성과자에 따른 직무 순환 방법을 알수 있다.
-
-* [팀장님에게 개인적인 문제를 털어 놓는게 좋을까?](https://infuture.kr/1722?category=267319)<2020-01-22>
-> "Hoseock: " 이 글의 마지막에 있는 글귀가 맞는 것 같다. 업무 외적인 개인적인 문제를 말 할 수는 있지만, 그럴 경우 리더에게 감정을 마구 털어 놓을 것이 아니라, 업무와 관련해 도움을 요청할 때 처럼 "문제 해결"의 관점에서 조언을 구하는 태도를 가지는 게 좋다. 
-
-* [전략적으로 뻔뻔하게 일을 시켜라](https://infuture.kr/1713)<2020.01.21>
-> "Hoseock: " 함께 성장하고 함게 일을 하기 위해, 리더는 가끔 팀원이 싫어하는 일도 요청해야 한다. 그럴 때는 이 방법을 참고해 보자.
-
-<br>[피드백은 선물이다](https://www.hankyung.com/thepen/article/103040) <2019-12-19>
-
+## [함께 성장하기-신뢰하는 팀 만들기( How to grow together-Build a trusting team)](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-grow-together-----Building-a-trusting-team)
 
 ## 여러가지
 * [한번의 잘못을 만회하기 위해서는 네 번의 좋은 일이 필요하다.](https://blog.naver.com/businessinsight/221775520892)<2020.01.22>
