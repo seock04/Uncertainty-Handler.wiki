@@ -2,3 +2,10 @@
 
 * [카카오커머스가 평가제도를 폐지한 이유는?](https://m.post.naver.com/viewer/postView.nhn?volumeNo=27610722)<2020-03-13>
 > "Hoseock: " 평가와 보상을 분리하니 피드백의 진정성이 높아졌다? 
+
+* [구글 직원이 상사를 평가하는 11가지 항목](https://post.naver.com/viewer/postView.nhn?volumeNo=27303491&memberNo=25773060&vType=VERTICAL)<2020-02-10>
+> "Hoseock: " *****(별 다섯)
+> <br> 이걸 머리속에 넣고 있으면 팀 내 리더가 어떤 걸 중요시 해야 하는지 알 수 있을 것 같다.
+
+* [다면평가 결과에 숨죽여 방황하고 있습니까 - 1부](https://hrbulletin.net/leadership/%EB%8B%A4%EB%A9%B4%ED%8F%89%EA%B0%80-%EA%B2%B0%EA%B3%BC%EC%97%90-%EC%88%A8%EC%A3%BD%EC%97%AC-%EB%B0%A9%ED%99%A9%ED%95%98%EA%B3%A0-%EC%9E%88%EC%8A%B5%EB%8B%88%EA%B9%8C-1%EB%B6%80/)<2020-02-03>
+> "Hoseock: " 진짜, 평가 하는건 좋은데 어떻게 활용해라 던지.. 이런 내용의 가이드가 좀 더 구체적으로 있는게 필요한 것 같다. 안그러면 안 하니만 못한 경우가 생길 수 있을 듯..
