@@ -2,7 +2,7 @@
 > "Hoseock: " 성장하는 내가 되기 위한 좋은 이야기
 
 
-## [함께 성장하기-신뢰하는 팀 만들기](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-grow-together-by-building-a-trusting-team)
+## [함께 성장하기-신뢰하는 팀 만들기(How to grow together by building a trusting team)](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-grow-together-by-building-a-trusting-team)
 > "Hoseock: " 성장하는 내가 성장하는 조직을 만드는 방법에 대한 이야기
 
 
