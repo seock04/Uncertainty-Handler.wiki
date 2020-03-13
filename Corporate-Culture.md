@@ -4,6 +4,11 @@
 ### [Performance Evaluation](https://github.com/seock04/Uncertainty-Handler/wiki/Performance-evaluation)
 > **"Hoseock: " 평가와 보상과 관련된 조직의 제도 이야기**
 
+
+### [Effective Cooperation](https://github.com/seock04/Uncertainty-Handler/wiki/Effective-Cooperation)
+> **"Hoseock: " 어떻게 함께 일을 잘 할 수 있을까에 대한 이야기**
+
+=====================================================================================================
 <br>[사내 팀끼리 사고파는 실험 나선 자포스](https://1boon.kakao.com/ttimes/ttimes_2003030615)<2020-03-13>
 > "Hoseock: " 각 팀은 자신의 기술과 서비스를 외부 고객에 팔기도 하고, 내부 다른 팀에 팔기도 하면서 매출을 올린다.
 > 참신한 생각인것 같다. 현재 내가 하고 있는 팀의 경우 이런 시스템 하에서도 충분히 경쟁력이 있을 수 있는 듯 하다. 그런데 회사 내의 모든 조직이 이렇게 될 수도 있을까? 그건 잘 모르겠다.
