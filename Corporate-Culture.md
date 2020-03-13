@@ -1,5 +1,8 @@
->##  그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
->##  What a leader should do in order to lead an organization where people feel happier and want to stay in
+##  그 속에서 사람들이 좀 더 행복하고 계속 함께 하고 싶어 하는 조직을 만들기 위해 어떻게 해야 할까?
+##  What a leader should do in order to lead an organization where people feel happier and want to stay in
+
+### [Performance Evaluation](https://github.com/seock04/Uncertainty-Handler/wiki/Performance-evaluation)
+> **"Hoseock: " 평가와 보상과 관련된 조직의 제도 이야기**
 
 <br>[OKR 도입이 실패하는 이유](https://ppss.kr/archives/212902)<2020-03-11>
 > "Hoseock: " ***(별 셋)
@@ -28,18 +31,12 @@
 > "Hoseock: " ***(별 셋)
 > <br> 과정 중심의 칭찬과 피드백을 하라~!
 
-<br>[구글 직원이 상사를 평가하는 11가지 항목](https://post.naver.com/viewer/postView.nhn?volumeNo=27303491&memberNo=25773060&vType=VERTICAL)<2020-02-10>
-> "Hoseock: " *****(별 다섯)
-> <br> 이걸 머리속에 넣고 있으면 팀 내 리더가 어떤 걸 중요시 해야 하는지 알 수 있을 것 같다.
-
 <br>["조언해달라" 라는 말로 회의를 시작해 보라 평범했던 직원의 잠재력이 터진다.](https://dbr.donga.com/article/view/1201/article_no/9044)<2020-02-03>
 > "Hoseock: " ***** (별 다섯)  
 > "잘 이해되나?" "궁금한건 없나?" 보다 "내가 말한 내용이 다 명확하지 않을 수 있을 것 같은데, 혹시 내가 발표한 내용 중 내용이 이상하거나 흐름이 안 맞거나 한 그런게 있을까요?  처럼 말 하는게 훨씬 더 피드백을 잘 받을 수 있다고 한다.
 > 사람들에게 본인은 조직 내에서 영향력이 있다고 느끼게 하고 싶으면 "조언을 구하라"
 > 내용이 길어서 다 읽어 보기 어려울 순 있지만 그래도 소통이 활발한 조직문화를 만들고 싶은 사람이라면 반드시 읽어봐야 할 리포트다.
 
-<br>[다면평가 결과에 숨죽여 방황하고 있습니까 - 1부](https://hrbulletin.net/leadership/%EB%8B%A4%EB%A9%B4%ED%8F%89%EA%B0%80-%EA%B2%B0%EA%B3%BC%EC%97%90-%EC%88%A8%EC%A3%BD%EC%97%AC-%EB%B0%A9%ED%99%A9%ED%95%98%EA%B3%A0-%EC%9E%88%EC%8A%B5%EB%8B%88%EA%B9%8C-1%EB%B6%80/)<2020-02-03>
-> "Hoseock: " 진짜, 평가 하는건 좋은데 어떻게 활용해라 던지.. 이런 내용의 가이드가 좀 더 구체적으로 있는게 필요한 것 같다. 안그러면 안 하니만 못한 경우가 생길 수 있을 듯..
 
 <br>[리더는 직원들에게 어떤 일을 시켜야 할까?](https://infuture.kr/1724)<2020.01.31>
 > "Hoseock: " 이 글에 따르면, 리더가 비전 설정, 전략 수립, 의사결정, 성과관리 등과 같은 고차원적인 업무에 집중 하는 것이 직원들에게 일을 시키기 위한 목적 중 하나라고 한다. 내가 팀원 일 때도 그렇게 생각을 했고, 지금도 그 생각엔 변함이 없다. 하지만, 막상 내가 리더로 있을 때, 우리 팀원이 그렇게 생각해 줄 수 있게 하려면 어떻게 해야하나 하는 의문은 남는다. 왜냐면.. 그냥 저 인간은 힘든건 다 팀원 시키네.. 라고 생각할 수도 있으니까.. 이런걸 제대로 하기 위해서라도 팀 내에 Trust를 형성 하는게 얼마나 중요한지 알게 되는 부분이다.
