@@ -14,6 +14,7 @@
 
 
 #ETC
+* [Focus on Change](https://github.com/seock04/Uncertainty-Handler/wiki/Focus-on-Change)
 * [Something good to know](https://github.com/seock04/Uncertainty-Handler/wiki/Something-good-to-know)
 
 # Me
