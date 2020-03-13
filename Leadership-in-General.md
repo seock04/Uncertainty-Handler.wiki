@@ -1,7 +1,10 @@
 ## [스스로 성장하기(How to grow to be better me)](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-grow-to-be-better-me)
+> "Hoseock: " 성장하는 내가 되기 위한 좋은 이야기
 
 
 ## [함께 성장하기-신뢰하는 팀 만들기( How to grow together-Build a trusting team)](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-grow-together-----Building-a-trusting-team)
+> "Hoseock: " 성장하는 내가 성장하는 조직을 만드는 방법에 대한 이야기
+
 
 ## 여러가지
 * [한번의 잘못을 만회하기 위해서는 네 번의 좋은 일이 필요하다.](https://blog.naver.com/businessinsight/221775520892)<2020.01.22>
