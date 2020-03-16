@@ -2,6 +2,10 @@
 * Retail Meltdown
 * VUCA -변동성(Volatile)·불확실성(Uncertainty)·복잡성(Complexity)·모호성(Ambiguity)
 
+## About Assessment
+* temporal comparison: 과거의 자신과 비교
+* social comparison: 다른 사람과 비교
+
 
 
 
