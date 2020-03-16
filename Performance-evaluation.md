@@ -1,5 +1,9 @@
 ## This page has stories about the performance evaluation
 
+*[직원들을 올바르게 '상대평가' 하는 방법](https://infuture.kr/1736)<2020-03-16>
+> "Hoseock: " 기본적인 평가 기준은 "과거의 나" 이며, 이이 대한 비교 및 평가가 우선 되는 경우에만 사람들이 공정하다고 느낀다고 한다.
+
+
 * [카카오커머스가 평가제도를 폐지한 이유는?](https://m.post.naver.com/viewer/postView.nhn?volumeNo=27610722)<2020-03-13>
 > "Hoseock: " 평가와 보상을 분리하니 피드백의 진정성이 높아졌다? 
 
