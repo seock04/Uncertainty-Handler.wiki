@@ -1,8 +1,8 @@
 # Topic to discuss
 * [Union blames Coupang for delivery worker’s death](http://koreajoongangdaily.joins.com/news/article/article.aspx?aid=3075014) <2020-03-17>
 > Questions
-  * Please describe the situation of online shopping in this Country
-  * Why the Coupang delivery man died during his work? and what's the problem with this accident?
+ * * Please describe the situation of online shopping in this Country
+ * * Why the Coupang delivery man died during his work? and what's the problem with this accident?
   * What is the concept of "Untact Industry"?
   * Can you imagine any industry that may grow after this aftermath of covid19?
   * Let's talk about Coupang as a company that was in the spotlight during this pandemic event what's happening with it?
