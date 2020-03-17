@@ -12,6 +12,8 @@
 * [Corporate Culture](https://github.com/seock04/Uncertainty-Handler/wiki/Corporate-Culture)
 * [Productivity](https://github.com/seock04/Uncertainty-Handler/wiki/Productivity)
 
+# Communication
+* [Discussion on Issues](https://github.com/seock04/Uncertainty-Handler/wiki/Discussion-on-Issues)
 
 #ETC
 * [Focus on Change](https://github.com/seock04/Uncertainty-Handler/wiki/Focus-on-Change)
