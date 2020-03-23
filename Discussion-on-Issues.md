@@ -2,11 +2,18 @@
 * [2020 Trend Analysis - Mighty Mice](https://post.naver.com/viewer/postView.nhn?volumeNo=26799277&memberNo=547531)<2020-03-23>
 
 
-* [Convenience as premium]()<2020-03-23>
+* [Convenience as premium](https://github.com/seock04/Uncertainty-Handler/wiki/Convenience-as-premium)<2020-03-23>
   * Questions
     * What's the Meaning of Convenience as Premium?
-    * Do you agree that this can be the trend for now?
-
+    * Do you agree that this can be the trend for now or in the future?
+    * What is the product that you like the most among this kind of product?
+    * Why people consider convenience as an important thing in life?
+    * What makes this kind of new trend? and who leads this kind of new trend?
+    * Is there anything that Samsung Can do to lead this trend? any product that Samsung can make? or you can make it?
+    * What is the thing that you hate to do the most among the chores? and how do you overcome to do it?
+    * When it is combined to the year infectious disease like covid19, what can be the further change from now?
+    * Do you believe that there is a tech trend every year? and how do you think this sort of thing are categorized?
+    * What's the new trendy product or service that you want to have regardless of feasibility? 
 
 
 * [Union blames Coupang for delivery worker’s death](http://koreajoongangdaily.joins.com/news/article/article.aspx?aid=3075014) <2020-03-17>
