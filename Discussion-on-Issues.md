@@ -1,7 +1,5 @@
-# Topic to discuss
-* [2020 Trend Analysis - Mighty Mice](https://post.naver.com/viewer/postView.nhn?volumeNo=26799277&memberNo=547531)<2020-03-23>
 
-
+## Discussion Topic 
 * [Convenience as premium](https://github.com/seock04/Uncertainty-Handler/wiki/Convenience-as-premium)<2020-03-23>
   * Questions
     * What's the Meaning of Convenience as Premium?
@@ -28,3 +26,5 @@
   * What's needed to understand for the people like us to be prepared? for this kind of economic fall down?
   * yesterday, all EU has declared that all the countries from europian union lockdown from out of Europe, what will be the impact of this notice?
 
+# References
+* [2020 Trend Analysis - Mighty Mice](https://post.naver.com/viewer/postView.nhn?volumeNo=26799277&memberNo=547531)<2020-03-23>
