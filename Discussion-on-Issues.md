@@ -1,4 +1,14 @@
 # Topic to discuss
+* [2020 Trend Analysis - Mighty Mice](https://post.naver.com/viewer/postView.nhn?volumeNo=26799277&memberNo=547531)<2020-03-23>
+
+
+* [Convenience as premium]()<2020-03-23>
+  * Questions
+    * What's the Meaning of Convenience as Premium?
+    * Do you agree that this can be the trend for now?
+
+
+
 * [Union blames Coupang for delivery worker’s death](http://koreajoongangdaily.joins.com/news/article/article.aspx?aid=3075014) <2020-03-17>
 * Questions
   * Please describe the situation of the online market nowadays
