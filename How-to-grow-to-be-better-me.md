@@ -1,3 +1,7 @@
+* [Six Guidelines for Saying No to a Stakeholder](https://www.mountaingoatsoftware.com/blog/six-guidelines-for-saying-no-to-a-stakeholder)<2020-03-23>
+> "Hoseock: " say no with only one reason!, and show your Appreciation and Empathy to your customer when you say no!
+
+
 * [회사에서 인정받는 언어 생활](https://brunch.co.kr/@lunarshore/364)<2020-03-13>
 > "Hoseock: " 가장 중요한건 듣기, 그 다음은 잘 말하기. 잘 말하는 방법에 대한 좋은 이야기
 
