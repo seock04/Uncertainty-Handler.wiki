@@ -19,7 +19,7 @@
 
 ## Pathway
 * [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
-  * Level3 - Focus on The Positive - "The Next"
+  * [Level3 - Focus on The Positive - "The Next"](https://www.evernote.com/l/ASLQXGYMqBlMX5HV0uH95_vYJH9dQ9fqoN8/)
     * [Evaluation Sheet](https://toastmasters.csod.com/content/toastmasters/publications/567/tm100110/resources/8304E%20Evaluation%20Resource.pdf)
 
     
