@@ -1,5 +1,14 @@
 
 ## Discussion Topic 
+* [Persona](https://en.wikipedia.org/wiki/Persona)
+  * [Multi-Persona Messaging App](https://jonathanbree.com/project/flip-messaging-app/index.html)
+  * Questions
+    * What is the meaning of persona?
+    * What is the meaning of Multi-Persona? How people are using it now?
+    * How do you feel about the Multi-persona messaging app? will it be useful?
+    * How many persona do you have? and why?
+    * What's your main persona?    * 
+
 * [Convenience as premium](https://github.com/seock04/Uncertainty-Handler/wiki/Convenience-as-premium)<2020-03-23>
   * Questions
     * What's the Meaning of Convenience as Premium?
