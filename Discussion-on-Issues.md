@@ -1,5 +1,17 @@
 
 ## Discussion Topic 
+* [Three Quotations](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/Three%20Quotations%20100%20to%2098.docx)
+  * Quotations
+    * I love you the more in that I believe you had liked me for my own sake and for nothing else.  John Keats
+    * But man is not made for defeat. A man can be destroyed but not defeated. Ernest Hemingway
+    * When you reach the end of your rope, tie a knot in it and hang on. Franklin D. Roosevelt
+  * Questions
+    * What’s your favorite quote? Please share your story.
+    * Please share a story about the unconditional love (or quote number 100).
+    * Please share a story about the determination of not giving up (or quote number 99).
+    * What would be your knot in a complex or difficult situation? Or you can talk about the quote number 98.
+    * If you still have time, you can do the same on the next 3 quotes.
+
 * [Persona](https://en.wikipedia.org/wiki/Persona)
   * [Multi-Persona Messaging App](https://jonathanbree.com/project/flip-messaging-app/index.html)
   * Questions
