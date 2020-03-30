@@ -6,8 +6,13 @@
     * What is the meaning of persona?
     * What is the meaning of Multi-Persona? How people are using it now?
     * How do you feel about the Multi-persona messaging app? will it be useful?
+    * What's the benefit of having multi-persona?
     * How many persona do you have? and why?
-    * What's your main persona?    * 
+    * What's your main persona? and why do you think it's your main persona?
+    * Is there any service that you think it may be good to support multi persona?
+    * Is there any persona that you want to have? why?
+    * can we have any disorder of having multi persona? what kind of problem can we have?
+
 
 * [Convenience as premium](https://github.com/seock04/Uncertainty-Handler/wiki/Convenience-as-premium)<2020-03-23>
   * Questions
