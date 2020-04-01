@@ -2,7 +2,7 @@
 ## 여기는 효과적인 협업을 하기 위한 여러가지 정보들을 제공하기 위함 입니다.
 
 * [Include All Team Members in Sprint Meetings. Yes, Them Too.](https://www.mountaingoatsoftware.com/blog/include-all-team-members-in-sprint-meetings.-yes-them-too)
-> "Hoseock: "Whole-Team mindset is very important factor when it comes to the agile team, don't make subteam and exclude one of them for the meeting, because that will harm the Whole-Team mindset. 
+> "Hoseock: " **> Whole-Team mindset** is very important factor when it comes to the agile team, don't make subteam and exclude one of them for the meeting, because that will harm the Whole-Team mindset. 
 
 
 
