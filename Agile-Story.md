@@ -1,5 +1,5 @@
 *  [Scrum Development Team Anti-Patterns](https://dzone.com/articles/scrum-development-team-anti-patterns)<2020-04-02>
-> "Hoseock: " MUST SEE for who wants to run an agile development team. This article explains everything that explains bad sign of what agile development team is doing
+> "Hoseock: " MUST SEE for who wants to run an agile development team. This article explains how agile development team should be working 
 
 *  [애자일은 도구가 아니다](https://brunch.co.kr/@tsp/41)<2020-02-25>
 > "Hoseock: " agile manifesto에 대한 좀 더 알기 쉬운 설명
