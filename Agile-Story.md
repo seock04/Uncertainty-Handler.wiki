@@ -1,29 +1,32 @@
-<br>[애자일은 도구가 아니다](https://brunch.co.kr/@tsp/41)<2020-02-25>
+*  [Scrum Development Team Anti-Patterns](https://dzone.com/articles/scrum-development-team-anti-patterns)<2020-04-02>
+> "Hoseock: " MUST SEE for who wants to run an agile development team. This article explains everything that explains bad sign of what agile development team is doing
+
+*  [애자일은 도구가 아니다](https://brunch.co.kr/@tsp/41)<2020-02-25>
 > "Hoseock: " agile manifesto에 대한 좀 더 알기 쉬운 설명
 
-<br>[[LeSS#1] 왜 레스(LeSS)인가?](https://selfothercontext.com/2020/02/18/why-less/)<2020-02-25>
-<br>[[LeSS#2] 레스(LeSS)의 규칙](https://selfothercontext.com/2020/02/24/less-rules/)<2020-02-25>
-<br>[[LeSS#3] 피처 팀(Feature Teams)](https://selfothercontext.com/2020/03/02/feature-teams/)<2020-03-04>
+*  [[LeSS#1] 왜 레스(LeSS)인가?](https://selfothercontext.com/2020/02/18/why-less/)<2020-02-25>
+*  [[LeSS#2] 레스(LeSS)의 규칙](https://selfothercontext.com/2020/02/24/less-rules/)<2020-02-25>
+*  [[LeSS#3] 피처 팀(Feature Teams)](https://selfothercontext.com/2020/03/02/feature-teams/)<2020-03-04>
 > "Hoseock: " 대규모 애자일 팀 프레임웍 소개
 > <br> 삼성 내에서 애자일 레터를 처음 시작한 조승빈 아저씨의 블로그 
 
-<br>[미친 생산력을 이끌어내는 성과 도구 OKR](https://brunch.co.kr/@taeherself/215)<2020-01-31>
+*  [미친 생산력을 이끌어내는 성과 도구 OKR](https://brunch.co.kr/@taeherself/215)<2020-01-31>
 
-<br>[How to Decide Which Tasks to Delegate](https://hbr.org/2017/07/how-to-decide-which-tasks-to-delegate)<2020-01-31>
+*  [How to Decide Which Tasks to Delegate](https://hbr.org/2017/07/how-to-decide-which-tasks-to-delegate)<2020-01-31>
 > "Hoseock: " Even if you are not sure who to delegate to, or even how, start by capturing the what
 
-<br>[Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
+*  [Why the secret to success is to set the right goal](https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals?language=ko)<2019-12-30>
 > "Hoseock: " Korean subtitle (한국 자막)
 
-<br>[화장실만 바꾼다고 '픽사'처럼 토이스토리를 만드나요?](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221746459228&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=&from=&userTopListOpen=true&userTopListCount=10&userTopListManageOpen=false&userTopListCurrentPage=2)<2019-12-30>
+*  [화장실만 바꾼다고 '픽사'처럼 토이스토리를 만드나요?](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221746459228&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=&from=&userTopListOpen=true&userTopListCount=10&userTopListManageOpen=false&userTopListCurrentPage=2)<2019-12-30>
 > "hoseock: " 모범사례라고 하는 '것' 을 그대로 따라 할 게 아니라, 그 조직이 어떤 과정을 거쳐서 그 '것'을 실천 하게 되었는가 하는 과정을 봐야 하며, 그 과정에서 사람들이 어떻게 대처 했는가를 이해하고, 내 조직에는 어떻게 적용 가능 할 지를 고민 하는게 필요하다
 
-<br>[From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
+*  [From OKRs to Weekly Tasks](https://agilestrides.com/blog/from-okrs-to-weekly-tasks/) <2019-12-30>
 
-<br>[넷플릭스가 연간 계획을 수립하지 않는 이유](https://ppss.kr/archives/208271)<2019-12-20>
+*  [넷플릭스가 연간 계획을 수립하지 않는 이유](https://ppss.kr/archives/208271)<2019-12-20>
 
-<br>[What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
+*  [What I Want for an Agile Christmas](https://www.mountaingoatsoftware.com/blog/what-i-want-for-an-agile-christmas)<2019-12-20>
 
-<br>[There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
+*  [There Is No Spotify Model for Scaling Agile](https://vitalitychicago.com/blog/there-is-no-spotify-model-for-scaling-agile/)<2019-12-19>
 
-<br>[퍼실리테이터를 응원합니다](https://brunch.co.kr/@giewookkoo/118)<2019-12-19>
+*  [퍼실리테이터를 응원합니다](https://brunch.co.kr/@giewookkoo/118)<2019-12-19>
