@@ -23,8 +23,8 @@
     * [Speech draft](https://www.evernote.com/l/ASLQXGYMqBlMX5HV0uH95_vYJH9dQ9fqoN8/)
     * [Blog Post](https://hoseockchoi.wordpress.com/2020/03/28/the-next/)
   * Level3 - Inspire Your Audience- "The Principle"
-    *[Speech draft](https://www.evernote.com/l/ASIokgd3aZNDKKuILfIj0eHhLCZAYGN6iWs/)
-    *[Blog Post]()
+    * [Speech draft](https://www.evernote.com/l/ASIokgd3aZNDKKuILfIj0eHhLCZAYGN6iWs/)
+    * [Blog Post]()
 
 
 ## Before Pathway, I have finished ACG and ALB as below
