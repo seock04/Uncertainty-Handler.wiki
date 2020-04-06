@@ -1,3 +1,6 @@
+*[딱, 포스트잇의 자세로](https://ppss.kr/archives/215256)<2020-04-06>
+> "Hoseock: " 그래 강력한 접착제 같은 삶이 아니라 포스트잇 정도의 삶의 자세로? ㅎㅎ 나쁘지 않아 나쁘지 않아~
+
 * [업무의 우선순위 정하기 ](https://humbleagilecoach.tistory.com/31)<2020-04-06>
 > "Hoseock: " Must Have, Should Have, Could Have, Won't have this time 은 내가 업무를 진행 할 때 항상 생각 해야 하는게 아닌가 싶네 
 
