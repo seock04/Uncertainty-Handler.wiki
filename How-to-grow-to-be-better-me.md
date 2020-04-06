@@ -1,3 +1,7 @@
+* [업무의 우선순위 정하기 ](https://humbleagilecoach.tistory.com/31)<2020-04-06>
+> "Hoseock: " Must Have, Should Have, Could Have, Won't have this time 은 내가 업무를 진행 할 때 항상 생각 해야 하는게 아닌가 싶네 
+
+
 * [Six Guidelines for Saying No to a Stakeholder](https://www.mountaingoatsoftware.com/blog/six-guidelines-for-saying-no-to-a-stakeholder)<2020-03-23>
 > "Hoseock: " say no with only one reason!, and show your Appreciation and Empathy to your customer when you say no!
 
