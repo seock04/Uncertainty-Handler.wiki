@@ -1,5 +1,15 @@
-
 ## Discussion Topic 
+* [Covid-19: Pandemic data-sharing puts new pressure on privacy protections](https://www.thestar.com.my/tech/tech-news/2020/04/06/covid-19-pandemic-data-sharing-puts-new-pressure-on-privacy-protections)
+  *Questions
+    * Why people are worried about privacy during this pandemic situation?
+    * How China and Russia are using this high tech for the surveillance of people?
+    * What are the techniques that are used for surveillance?
+    * Do you use any of the surveillance systems in your home? how?
+    * What's more important surveillance or privacy when it comes to the pandemic like covid19?
+    * What's more important surveillance or privacy in normal life?
+    * What's the best balance between the needs of surveillance and privacy?
+    * Are you willing to pay more money for your privacy? when you buy product or service
+
 * [Three Quotations](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/Three%20Quotations%20100%20to%2098.docx)
   * Quotations
     * I love you the more in that I believe you had liked me for my own sake and for nothing else.  John Keats
