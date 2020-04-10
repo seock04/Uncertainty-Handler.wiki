@@ -9,7 +9,7 @@
   * 실패를 통해 배운다.
   * 최소한 한가지의 분명한 장점을 가진다.
   * 에너지가 느껴진다.
- "Hoseock: " 당신이 이런사람이라면? 아니 내가 이런 사람이 된다면? 남들도 나와 함께 하고 싶어 할테니.. 그렇게 해보자!
+> "Hoseock: " 당신이 이런사람이라면? 아니 내가 이런 사람이 된다면? 남들도 나와 함께 하고 싶어 할테니.. 그렇게 해보자!
 
 * [Include All Team Members in Sprint Meetings. Yes, Them Too.](https://www.mountaingoatsoftware.com/blog/include-all-team-members-in-sprint-meetings.-yes-them-too)
 > "Hoseock: " **Whole-Team mindset** is very important factor when it comes to the agile team, don't make subteam and exclude one of them for the meeting, because that will harm the Whole-Team mindset. 
