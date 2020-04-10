@@ -7,6 +7,9 @@
 
 
 ## 여러가지
+* [Leaders in outbreak](https://www.kornferry.com/insights/articles/perspective-leadership-in-an-outbreak)<2020-04-10>
+> "Hoseock" Leading with agility and humility, Transparent Communication.. new normal wants new leadership...
+
 * [위기 상황에서 요구되는 리딩(lead)과 관리(manage)](http://www.innovator.or.kr/2020/03/lead-manage.html)<2020-04-06>
 > "Hoseock: " 결국 혼자서 할 수 있는 일의 양은 한계가 있고, 협력을 하지 않으면 위기를 극복할 수 없다. 협력을 하기 위해서는, 내 파트너를 신뢰 할 수 있어야 하고, 팀 원 들이 할 수 있는 일은 위임 해야 하며, 지금 표면적으로 보이지 않지만, 발생 할 수 있는 상황을 예측하고 준비 해야 한다. 그러기 위해 리더가 필요한 게 아닐까 ...  당신은 리더입니까? 메니저입니까?
 
