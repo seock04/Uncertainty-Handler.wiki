@@ -3,6 +3,16 @@
 
 # My Toastmaster Journey
 
+## Pathway
+* [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
+  * Level3 - Focus on The Positive - "The Next"
+    * [Speech draft](https://www.evernote.com/l/ASLQXGYMqBlMX5HV0uH95_vYJH9dQ9fqoN8/)
+    * [Blog Post](https://hoseockchoi.wordpress.com/2020/03/28/the-next/)
+  * Level3 - Inspire Your Audience- "The Principle"
+    * [Speech draft](https://www.evernote.com/l/ASIokgd3aZNDKKuILfIj0eHhLCZAYGN6iWs/)
+    * [Blog Post](https://hoseockchoi.wordpress.com/2020/04/09/the-principle/)
+
+
 ## Education Session that I lead
 
 <br> Leading Samsung One Toastmasters Club Education Plan
@@ -16,16 +26,6 @@
 
 ## References
 <br> [Get to the point](https://www.toastmasters.org/magazine/magazine-issues/2017/dec2017/get-to-the-point)
-
-## Pathway
-* [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
-  * Level3 - Focus on The Positive - "The Next"
-    * [Speech draft](https://www.evernote.com/l/ASLQXGYMqBlMX5HV0uH95_vYJH9dQ9fqoN8/)
-    * [Blog Post](https://hoseockchoi.wordpress.com/2020/03/28/the-next/)
-  * Level3 - Inspire Your Audience- "The Principle"
-    * [Speech draft](https://www.evernote.com/l/ASIokgd3aZNDKKuILfIj0eHhLCZAYGN6iWs/)
-    * [Blog Post]()
-
 
 ## Before Pathway, I have finished ACG and ALB as below
 
