@@ -7,8 +7,11 @@
 
 
 ## 여러가지
+* [부하직원의 비판은 팀장의 창의력을 높여준다. 그러나...](https://www.hbrkorea.com/article/view/atype/ma/article_no/1510)<2020-04-13>
+> "Hoseock:" 사실 그러나... 에서 부터 맘에 들지는 않는 내용이고, 부하직원이라는 개념 자체도 낡은 생각이라고 여겨지지만, 그럼에도 이 글을 logging 해 놓는 이유는, 어찌 되었든, 최소한 나 스스로는 같이 일 하는 사람들에게 나를 비판 할 수 있는 문화를 깔아 놓도록 해 두는게, 나의 창의력을 높이기 위한 방법이 될 수 있다는 것에 동의 하기 때문이다. 
+
 * [Leaders in outbreak](https://www.kornferry.com/insights/articles/perspective-leadership-in-an-outbreak)<2020-04-10>
-> "Hoseock" Leading with agility and humility, Transparent Communication.. new normal wants new leadership...
+> "Hoseock:" Leading with agility and humility, Transparent Communication.. new normal wants new leadership...
 
 * [위기 상황에서 요구되는 리딩(lead)과 관리(manage)](http://www.innovator.or.kr/2020/03/lead-manage.html)<2020-04-06>
 > "Hoseock: " 결국 혼자서 할 수 있는 일의 양은 한계가 있고, 협력을 하지 않으면 위기를 극복할 수 없다. 협력을 하기 위해서는, 내 파트너를 신뢰 할 수 있어야 하고, 팀 원 들이 할 수 있는 일은 위임 해야 하며, 지금 표면적으로 보이지 않지만, 발생 할 수 있는 상황을 예측하고 준비 해야 한다. 그러기 위해 리더가 필요한 게 아닐까 ...  당신은 리더입니까? 메니저입니까?
