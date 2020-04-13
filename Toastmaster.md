@@ -1,6 +1,3 @@
-# Tips for the public speaking
-[How To Be A Better Speaker Like Oscar Winners Joaquin Phoenix And Bong Joon Ho](https://www.forbes.com/sites/henrydevries/2020/02/11/how-to-be-a-better-speaker-like-oscar-winners-joaquin-phoenix-and-bong-joon-ho/#31b4d9df4fb5)<2020-03-04>
-
 # My Toastmaster Journey
 
 ## Pathway
@@ -46,3 +43,5 @@
   * The Leadership Excellence Series
   * Speech Craft
 
+# Tips for the public speaking
+[How To Be A Better Speaker Like Oscar Winners Joaquin Phoenix And Bong Joon Ho](https://www.forbes.com/sites/henrydevries/2020/02/11/how-to-be-a-better-speaker-like-oscar-winners-joaquin-phoenix-and-bong-joon-ho/#31b4d9df4fb5)<2020-03-04>
