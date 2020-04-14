@@ -2,17 +2,15 @@
 * [What Motivate your child](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/What%20Motivates%20Your%20Child.docx)<2020-04-14>
   * Questions
     * If you are a parent, and see something undesirable in your kid, what do you do? 
-    * Do you think smartphone or computer game is good for your kid? How do you control it?
-    * Do you think youtube and television are good for your kid? How do you control them?
-    * Does your kid like or dislike sports?  How do you control it?
-    * Does your kid like to read?  How do you encourage it?
-    * Does your kid like English?  How do you encourage it?
-    * Is your kid too distracted or noisy?  How do you control it?
-    * Does your kid lie?  How do you control it?
-    * Is your kid easy to be angry?  How do you control it?
-    * If your kid does not want to do something that you want, how do you control it?
-    * If you have two or more kids, and when they fight, do you say the younger one must respect the elder one? 
-    * Or do you say the male (or female) must respect the female (or male)?
+    * Do you think smartphone or computer game is good or harm for your kid? 
+    * Do you think youtube and television are good or harm for your kid? 
+    * Does your kid like or dislike sports? Is it important?
+    * Does your kid like to read? How do you encourage it?
+    * Is your kid too distracted or noisy?  Why do you think so?
+    * Does your kid lie?  What makes them lie?
+    * Is your kid easy to be angry?  What could be the behavior of parents that cause child anger?
+    * If your kid does not want to do something that you want, when is the situation?
+    * If you have two or more kids, and when they fight, how do you cope with that situation?
 
 
 * [Covid-19: Pandemic data-sharing puts new pressure on privacy protections](https://www.thestar.com.my/tech/tech-news/2020/04/06/covid-19-pandemic-data-sharing-puts-new-pressure-on-privacy-protections)<2020-04-07>
