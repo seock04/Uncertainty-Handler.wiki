@@ -1,5 +1,8 @@
 ## Discussion Topic 
-* [Covid-19: Pandemic data-sharing puts new pressure on privacy protections](https://www.thestar.com.my/tech/tech-news/2020/04/06/covid-19-pandemic-data-sharing-puts-new-pressure-on-privacy-protections)
+* [What Motivate your child?]()<2020-04-14>
+
+
+* [Covid-19: Pandemic data-sharing puts new pressure on privacy protections](https://www.thestar.com.my/tech/tech-news/2020/04/06/covid-19-pandemic-data-sharing-puts-new-pressure-on-privacy-protections)<2020-04-07>
   * Questions
     * Why people are worried about privacy during this pandemic situation?
     * How China and Russia are using this high tech for the surveillance of people?
