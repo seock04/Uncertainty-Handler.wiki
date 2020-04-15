@@ -11,8 +11,7 @@ Why not study to understand them more. Love you all.
 
 # Story
 
-
-# [Something Good To know](https://github.com/seock04/Uncertainty-Handler/wiki/Something-good-to-know)
+## [Something Good To know](https://github.com/seock04/Uncertainty-Handler/wiki/Something-good-to-know)
 
 # Books
 * [레이 달리오의 금융 위기 템플릿 다가올 금융 위기를 대비하는 원칙](http://www.yes24.com/Product/Goods/87117230)
