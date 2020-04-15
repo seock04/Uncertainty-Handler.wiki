@@ -10,6 +10,8 @@ Why not study to understand them more. Love you all.
 > "Hoseock: " Be aware of the fact that when the economist or expert says something, it may not be about your kind of community, yes, Cash maybe the Trash for a billionaire but not for the people like me in the middle-class people. Remember that. 
 
 * [Study of Investment]()
+> "Hoseock:" footprint of my effort to understand the investment
+ 
 # Politics
 # Cultures
 # The People
