@@ -2,14 +2,14 @@ This page is to record the history of "Tuesday with Hoseock", the online discuss
 
 > **We talk about the world, locals, people, and life.**
 
-if you are interested in to be connected with people and understand them more. Why don't you join me?
+if you are interested in being connected with people and understand them more. Why don't you join me?
 
 
 ## Discussion Topic 
 * [What Motivate your child](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/What%20Motivates%20Your%20Child.docx)<2020-04-14>
   * Questions
     * If you are a parent, and see something undesirable in your kid, what do you do? 
-    * Do you think smartphone or computer game is good or harm for your kid? 
+    * Do you think a smartphone or computer game is good or harmful for your kid? 
     * Do you think youtube and television are good or harm for your kid? 
     * Does your kid like or dislike sports? Is it important?
     * Does your kid like to read? How do you encourage it?
