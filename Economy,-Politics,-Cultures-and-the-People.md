@@ -6,6 +6,9 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
+* ![Was Ray Dalio right? - "Cash Is Still Trash"](https://youtu.be/buKG5dPphxI) <2020-04-15>
+
+
 
 ## Study of Investment
 
