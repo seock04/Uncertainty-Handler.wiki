@@ -6,8 +6,8 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
-* ![https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/cash%20is%20still%20trash.PNG](https://youtu.be/buKG5dPphxI) <2020-04-15>
-> Was Ray Dalio right? - "Cash Is Still Trash"
+* [![Was Ray Dalio right? - "Cash Is Still Trash"](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/cash%20is%20still%20trash.PNG)](https://youtu.be/buKG5dPphxI) <2020-04-15>
+
 
 
 ## Study of Investment
