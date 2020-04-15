@@ -1,3 +1,10 @@
+This page is to record the history of "Tuesday with Hoseock", the online discussion meeting.
+
+> **We talk about the world, locals, people, and life. **
+
+if you are interested in to be connected with people and understand them more. Why don't you join me?
+
+
 ## Discussion Topic 
 * [What Motivate your child](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/What%20Motivates%20Your%20Child.docx)<2020-04-14>
   * Questions
