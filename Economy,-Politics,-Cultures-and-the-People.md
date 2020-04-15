@@ -14,3 +14,11 @@ Why not study to understand them more. Love you all.
 
 
 # Cultures
+
+# Books
+* [레이 달리오의 금융 위기 템플릿 다가올 금융 위기를 대비하는 원칙](http://www.yes24.com/Product/Goods/87117230)
+* [비즈니스 프레임워크 도감](http://www.yes24.com/Product/Goods/86645084)
+* [네이키드 애자일](http://www.yes24.com/Product/Goods/83544770)
+* [두려움 없는 조직(The Fearless Organization)](http://www.yes24.com/Product/Goods/79633189)
+* [업무 시각화](http://www.yes24.com/Product/Goods/86627323)
+* [개발 7년차, 매니저 1일차](http://www.yes24.com/Product/Goods/87336637)
