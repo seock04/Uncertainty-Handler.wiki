@@ -1,6 +1,6 @@
 This page is to record the history of "Tuesday with Hoseock", the online discussion meeting.
 
-> **We talk about the world, locals, people, and life. **
+> **We talk about the world, locals, people, and life.**
 
 if you are interested in to be connected with people and understand them more. Why don't you join me?
 
