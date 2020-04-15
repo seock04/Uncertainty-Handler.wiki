@@ -4,7 +4,7 @@ This page is to record the history of "Tuesday with Hoseock", the online discuss
 
 if you are interested in being connected with people and understand them more. Why don't you join me?
 
-Open Kakao chat room "https://github.com/seock04/Uncertainty-Handler/wiki/Study-of-Investment"
+Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
 * [What Motivate your child](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/What%20Motivates%20Your%20Child.docx)<2020-04-14>
