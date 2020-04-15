@@ -19,7 +19,7 @@
 
 # 삼성증권
 ## Information
-* Account: 
+* Account: 707902353701[종합(비대면)]
 ## Total
 * KODEX 레버리지
   * 보유수량: 87
