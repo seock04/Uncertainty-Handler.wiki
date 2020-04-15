@@ -9,10 +9,10 @@ Why not study to understand them more. Love you all.
 <br> [![Was Ray Dalio right? - "Cash Is Still Trash" <2020-04-15> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/cash%20is%20still%20trash.PNG)](https://youtu.be/buKG5dPphxI) 
 > "Hoseock: " Be aware of the fact that when the economist or expert says something, it may not be about your kind of community, yes, Cash maybe the Trash for a billionaire but not for the people like me in the middle-class people. Remember that. 
 
-
-## Study of Investment
-
-# More about the world
+* [Study of Investment]()
+# Politics
+# Cultures
+# The People
 ## [Something Good To know](https://github.com/seock04/Uncertainty-Handler/wiki/Something-good-to-know)
 ## [Something new to me](https://github.com/seock04/Uncertainty-Handler/wiki/This-is-New-to-me)
 # Books
