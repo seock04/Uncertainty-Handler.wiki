@@ -7,8 +7,8 @@
 
 
 ## 여러가지
-* Make Sure your time is ticking when all of the others stop
-<br> [![ 7 Minutes that can change your life <2020-04-18> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Leadershiip%20In%20general/PowerOfBeingFocused.PNG)](https://youtu.be/4Ji5Dg8JZKU?list=WL) 
+* Make sure your time is ticking when all of the others stop
+<p> [![ 7 Minutes that can change your life <2020-04-18> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Leadershiip%20In%20general/PowerOfBeingFocused.PNG)](https://youtu.be/4Ji5Dg8JZKU?list=WL) 
 > "Hoseock: " During this covid19 pandemic, people got lockdown and ordered to stay at home. If you are confused about all of these uncertainties around you, look around you, and realize that many people just waiting to become normal, not doing what they are supposed to do. Isn't it strange to see those when you consider them, were sprinting to the goal regardless of any circumstances so far?. This is the time to stay focused and move forward, how easy it could be to make differences when all others stop but you move. They will be surprised to see you big you become once the new normal arrived.
 
 * [부하직원의 비판은 팀장의 창의력을 높여준다. 그러나...](https://www.hbrkorea.com/article/view/atype/ma/article_no/1510)<2020-04-13>
