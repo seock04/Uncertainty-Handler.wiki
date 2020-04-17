@@ -7,6 +7,10 @@
 
 
 ## 여러가지
+* Make Sure your time is ticking when all of the others stop
+<br> [![ 7 Minutes that can change your life <2020-04-18> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Leadershiip%20In%20general/PowerOfBeingFocused.PNG)](https://youtu.be/4Ji5Dg8JZKU?list=WL) 
+> "Hoseock: " During this covid19 pandemic, people got lockdown and ordered to stay at home. If you are confused about all of these uncertainties around you, look around you, and realize that many people just waiting to become normal, not doing what they are supposed to do. Isn't it strange to see those when you consider them, were sprinting to the goal regardless of any circumstances so far?. This is the time to stay focused and move forward, how easy it could be to make differences when all others stop but you move. They will be surprised to see you big you become once the new normal arrived.
+
 * [부하직원의 비판은 팀장의 창의력을 높여준다. 그러나...](https://www.hbrkorea.com/article/view/atype/ma/article_no/1510)<2020-04-13>
 > "Hoseock:" 사실 그러나... 에서 부터 맘에 들지는 않는 내용이고, 부하직원이라는 개념 자체도 낡은 생각이라고 여겨지지만, 그럼에도 이 글을 logging 해 놓는 이유는, 어찌 되었든, 최소한 나 스스로는 같이 일 하는 사람들에게 나를 비판 할 수 있는 문화를 깔아 놓도록 해 두는게, 나의 창의력을 높이기 위한 방법이 될 수 있다는 것에 동의 하기 때문이다. 
 
