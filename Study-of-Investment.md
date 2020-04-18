@@ -1,49 +1,6 @@
 ## ETF (Exchange Traded Fund)
 ### ETF 이론
-* [ETF 투자 관련 공부 내용]()
+* [ETF 투자 관련 공부 내용](https://github.com/seock04/Uncertainty-Handler/wiki/Study-of-ETF)
 ### ETF 실습
-* [나의 ETF 투자 기록]()
+* [나의 ETF 투자 기록](https://github.com/seock04/Uncertainty-Handler/wiki/Investment-Excercise-of-ETF)
 
-## 시세 기록
-* <2020-04-18> 
-  * KODEX 200 일반가: 25,925
-  * KODEX 레버리지 일반가: 10,145
-* <2020-04-16> 
-  * KODEX 200 일반가: 25,160
-  * KODEX 레버리지 일반가: 9,540
-* <2020-04-15> 
-  * KODEX 200 일반가: 25,160
-  * KODEX 레버리지 일반가: 9,545
-
-# 유진투자증권
-## Information
-* Account: 298-00-103269
-## Total
-* 최초 매입가: 8,156,880
-* KODEX 200 
-  * 보유수량: 40
-  * 매입평균가: 31,545 
-* KODEX 레버리지
-  * 보유수량: 414
-  * 매입평균가: 16,654
-## Time line
-* <2020-04-16> 
-  * 총평가: 4,955,960
-  * 추정자산: 4,985,357
-* <2020-04-15> 
-  * 총평가: 4,958,030
-
-# 삼성증권
-## Information
-* Account: 707902353701[종합(비대면)]
-## Total
-* 최초 매입가: 1,461,600
-* KODEX 레버리지
-  * 보유수량: 87
-  * 매입평균가: 16,800
-## Time line
-* <2020-04-16> 
-  * 총평가: 934,386
-  * 추정자산: 829,980
-* <2020-04-15> 
-  * 추정자산: 834,820 
