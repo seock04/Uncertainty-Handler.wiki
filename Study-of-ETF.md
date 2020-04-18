@@ -12,4 +12,5 @@
   * KODEX 레버리지 - KOSPI 200 선물지수 일간변동률의 2배수와 유사하게 추종
 
 ### References
-* [ETF의 이해](https://md2biz.tistory.com/8)<2020-0418> 
+* [ETF의 이해](https://md2biz.tistory.com/8)<2020-04-18> 
+* [ETF 레버리지의 위험성](https://md2biz.tistory.com/9?category=713073)<2020-04-18> 
