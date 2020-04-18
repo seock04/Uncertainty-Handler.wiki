@@ -6,6 +6,10 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
+* 2 big Economic expert talk about how people need to see 2020 economic situation. 
+  * Ray Dalio - 2020 will be like the depression of 1930, it will take a long time to recover
+  * Howard Marks - 2020, after the coronavirus pandemic hit, investors better be aggressive to invest.
+
 <br> [![Was Ray Dalio right? - "Cash Is Still Trash" <2020-04-15> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/cash%20is%20still%20trash.PNG)](https://youtu.be/buKG5dPphxI) 
 > "Hoseock: " Be aware of the fact that when the economist or expert says something, it may not be about your kind of community, yes, Cash maybe the Trash for a billionaire but not for the people like me in the middle-class people. Remember that. 
 
