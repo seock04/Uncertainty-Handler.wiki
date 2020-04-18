@@ -6,7 +6,7 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
-* 2 big Economic expert talk about how people need to see 2020 economic situation. 
+* 2 big Economic expert talk about how people need to see 2020 economic situation. <2020-04-18>
   * Ray Dalio - 2020 will be like the depression of 1930, it will take a long time to recover
   * Howard Marks - 2020, after the coronavirus pandemic hit, investors better be aggressive to invest.
 
