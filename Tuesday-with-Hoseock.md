@@ -9,9 +9,9 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 ## Discussion Topic 
 
 * SOTM online Project <2020-04-22>
- 1. The Admin Account Issue: when members try to use it with their devices, it will be blocked without confirmation
- 2. Timer card issue: how to well give timing sign to speakers
- 3. Voting issue: how to give members a more convenient voting experience.
+  * The Admin Account Issue: when members try to use it with their devices, it will be blocked without confirmation
+  * Timer card issue: how to well give timing sign to speakers
+  * Voting issue: how to give members a more convenient voting experience.
 
 
 * [What Motivate your child](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/What%20Motivates%20Your%20Child.docx)<2020-04-14>
