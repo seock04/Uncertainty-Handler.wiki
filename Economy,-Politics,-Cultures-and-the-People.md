@@ -6,7 +6,7 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
-<br> [![Did the stock market bottom?](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/did%20the%20stock%20market%20bottom.PNG)](https://youtu.be/buKG5dPphxI) <2020-04-25>
+<br> [![Did the stock market bottom?](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/did%20the%20stock%20market%20bottom.PNG)](https://youtu.be/jW_iwk5e5y4) <2020-04-25>
 > "Hoseock: " it takes several hundred days to reach to the bottom in the crisis, and it will bounce back to up and down a couple of times before the bottom. Don't forget to be patience 
 <br>
 
