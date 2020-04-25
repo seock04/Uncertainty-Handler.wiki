@@ -6,6 +6,10 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
+<br> [![Did the stock market bottom? <2020-04-25> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/did%20the%20stock%20market%20bottom.PNG)](https://youtu.be/buKG5dPphxI) 
+> "Hoseock: " it takes several hundred days to reach to the bottom in the crisis, and it will bounce back to up and down couple of times before the bottom. Don't forget to be patience 
+
+
 * 2 big Economic experts talk about how people need to see 2020 economic situation. <2020-04-18>
   * Ray Dalio - 2020 will be like the depression of 1930, it will take a long time to recover
   * Howard Marks - 2020, after the coronavirus pandemic hit, investors better be aggressive to invest.
