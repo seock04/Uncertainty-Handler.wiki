@@ -7,6 +7,16 @@ if you are interested in being connected with people and understand them more. W
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
+* [The Coronavirus Pandemic Is Changing How People Buy Books](https://www.wired.com/story/coronavirus-book-sales-indie/)
+  * Questions
+    * Do you read a book? What's the book that you read last month?
+    * Do you like an ebook? why and why not?
+    * which type of contents do you prefer to study? book, video, audio? 
+    * If you have a good way of using the book, please share the story
+    * What's the changes that covid19 pandemic brings for the book market?
+    * When you need certain information how do you search for it?
+    * Do you have your favorite author or writer? 
+
 
 * SOTM online Project <2020-04-22>
   * The Admin Account Issue: when members try to use it with their devices, it will be blocked without confirmation
