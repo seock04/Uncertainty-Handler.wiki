@@ -7,6 +7,17 @@ if you are interested in being connected with people and understand them more. W
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
+* [Facebook executive: We're trying to double our diverse workforce in 4 years, even if it doesn't work](https://www.cnbc.com/amp/2020/01/30/facebook-has-a-diversity-problem.html)<2020-04-28>
+  * Questions
+    * Who is CEO of Facebook? and why is he famous?
+    * Why there is diversity shortcomings at the top level of business?
+    * What does it mean to have diversity in your group?
+    * Do you think "having diversity in your organization" can increase productivity?
+    * Is there any other major top 5 company you want to work for? why did you choose them?
+    * What is the most important thing that you need to do to be competitive in the job market?  
+    * Do you have any experience of having diversity around you and it shows positive effect? please share it
+    * In what case, do you expect the most to have diversity? and why do you expect it?   
+
 * [The Coronavirus Pandemic Is Changing How People Buy Books](https://www.wired.com/story/coronavirus-book-sales-indie/)
   * Questions
     * Do you read a book? What's the book that you read last month?
