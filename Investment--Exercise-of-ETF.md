@@ -6,8 +6,8 @@
   * Covid19 으로 인한 변동성이 커지고 있고, 이로인해 레버리지를 오래 보유할 시, 손해가 더 커질 수 있어서, 조만간 현재 가지고 있는 KODEX 레버리지 보유 비율을 50% 정도 씩 2~3단계를 거쳐서 KODEX 200로 옮겨야 할 듯하다
 
 ## 실전 투자
-[유진투자증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C)
-[삼성증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C)
+* [유진투자증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C)
+* [삼성증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C)
   
 ## 시세 기록
 * <2020-05-04> 
