@@ -9,8 +9,9 @@
 * [유진투자증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C)
 * [삼성증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C)
   
-## 시세 기록
+## 관심 그룹 시세 기록
 * <2020-05-04> 
+  * TIGER 200 IT 일반가: 20,470
   * KODEX 200 일반가: 25,035
   * TIGER 200 일반가: 25,035
 * <2020-04-20> 
