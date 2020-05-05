@@ -7,7 +7,7 @@ if you are interested in being connected with people and understand them more. W
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
-*[Why Motivation can not change your life](https://youtu.be/Hp8RgtNfcNs)
+* [Why Motivation can not change your life](https://youtu.be/Hp8RgtNfcNs)
   * Questions
     * Why the speaker in this video is saying that motivation is garbage?
     * 5 seconds rule
