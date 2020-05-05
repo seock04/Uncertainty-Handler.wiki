@@ -11,10 +11,15 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 [![Why Motivation can not change your life](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/motivation%20is%20garbage.PNG)](https://youtu.be/Hp8RgtNfcNs) <2020-05-05>
   * Questions
     * Why the speaker in this video is saying that motivation is garbage?
-    * 5 seconds rule
-
-
-
+    * She(speaker) said the problem is in your head, what is that problem in the head?
+    * why people want to be changed? do you have anything you want to change about yourself? tell me
+    * What is the "5 seconds decision" that she talks about?
+    * What is the grit? and how does it make any changes in people's lives?
+    * Have you ever changed your bad habit? how?
+    * Did you have your moment in your life when you thought it's the worst situation ever?
+    * Tell us what's the thing that is difficult and uncomfortable but important in your life?
+    * What do you do for it?
+    * Tell us what's the most effective things that you know to make yourself act to achieve something difficult
 
 * [Facebook executive: We're trying to double our diverse workforce in 4 years, even if it doesn't work](https://www.cnbc.com/amp/2020/01/30/facebook-has-a-diversity-problem.html)<2020-04-28>
   * Questions
