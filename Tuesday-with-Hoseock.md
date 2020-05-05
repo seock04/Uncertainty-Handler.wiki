@@ -7,6 +7,14 @@ if you are interested in being connected with people and understand them more. W
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
+*[Why Motivation can not change your life](https://youtu.be/Hp8RgtNfcNs)
+  * Questions
+    * Why the speaker in this video is saying that motivation is garbage?
+    * 5 seconds rule
+
+
+
+
 * [Facebook executive: We're trying to double our diverse workforce in 4 years, even if it doesn't work](https://www.cnbc.com/amp/2020/01/30/facebook-has-a-diversity-problem.html)<2020-04-28>
   * Questions
     * Who is CEO of Facebook? and why is he famous?
