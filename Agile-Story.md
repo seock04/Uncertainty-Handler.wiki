@@ -1,6 +1,8 @@
+* [위계 조직과 역할 조직의 탄생](https://brunch.co.kr/@svillustrated/79)<2020-05-06>
+> "Hoseock: " 위계 조직이란 어떤 것인지 그리고 역할 조직이란 어떤것인지 이해하기에 도움이 되는 글
+
 * [지속가능한 속도로 일해야 하는 이유](https://humbleagilecoach.tistory.com/39)<2020-04-13>
 > "Hoseock: " Sustainable Pace 라는 용어의 발견과 "지속가능한" 이 중요한 개념인 이유에 대한 설명
-
 
 *  [Scrum Development Team Anti-Patterns](https://dzone.com/articles/scrum-development-team-anti-patterns)<2020-04-02>
 > "Hoseock: " MUST SEE for who wants to run an agile development team. This article explains how agile development team should be working 
