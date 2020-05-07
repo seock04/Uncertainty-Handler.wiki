@@ -1,5 +1,7 @@
 This page is to record the history of "Tuesday with Hoseock", the online discussion meeting.
 
+I set the brand name of this online discussion meeting as "We Talk"
+
 > **We talk about the world, locals, people, and life.**
 
 if you are interested in being connected with people and understand them more. Why don't you join me?
