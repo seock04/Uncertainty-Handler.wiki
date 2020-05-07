@@ -13,7 +13,7 @@
 * [Productivity](https://github.com/seock04/Uncertainty-Handler/wiki/Productivity)
 
 ## Communication
-* [Tuesday with Hoseock](https://github.com/seock04/Uncertainty-Handler/wiki/Tuesday-with-Hoseock)
+* [We Talk](https://github.com/seock04/Uncertainty-Handler/wiki/We-Talk,-Tuesday-with-Hoseock)
 
 ## Beyond
 * [Economy, Politics, Cultures and The People](https://github.com/seock04/Uncertainty-Handler/wiki/Economy,-Politics,-Cultures-and-the-People)
