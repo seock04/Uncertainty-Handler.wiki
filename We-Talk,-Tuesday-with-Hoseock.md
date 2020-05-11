@@ -9,6 +9,12 @@ if you are interested in being connected with people and understand them more. W
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
+* [Wearing Nothing new](https://youtu.be/SYwvyjIDk80)
+[![Wearing Nothing new]()](https://youtu.be/SYwvyjIDk80) <2020-05-05>
+  * Questions
+    * Why the speaker in this video is saying that motivation is garbage?
+
+
 * [Why Motivation can not change your life](https://youtu.be/Hp8RgtNfcNs)
 [![Why Motivation can not change your life](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/motivation%20is%20garbage.PNG)](https://youtu.be/Hp8RgtNfcNs) <2020-05-05>
   * Questions
