@@ -10,7 +10,7 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
 * [Wearing Nothing new](https://youtu.be/SYwvyjIDk80)
-[![Wearing Nothing new]()](https://youtu.be/SYwvyjIDk80) <2020-05-05>
+[![Wearing Nothing new]()](https://youtu.be/SYwvyjIDk80) <2020-05-12>
   * Questions
     * Why the speaker in this video is saying that motivation is garbage?
 
