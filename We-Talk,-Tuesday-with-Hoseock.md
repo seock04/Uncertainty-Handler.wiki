@@ -10,9 +10,17 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
 * [Wearing Nothing new](https://youtu.be/SYwvyjIDk80)
-[![Wearing Nothing new]()](https://youtu.be/SYwvyjIDk80) <2020-05-12>
+[![Wearing Nothing new](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/Screenshot_20200511-193514_KakaoTalk.jpg)](https://youtu.be/SYwvyjIDk80) <2020-05-12>
   * Questions
-    * Why the speaker in this video is saying that motivation is garbage?
+    * What is the key message in this video? what is the thing that the speaker wants to tell everyone?
+    * What is the meaning of minimalism culture?
+    * If you need to explain the lifestyle of yourself, how would you describe it?
+    * In this video, the speaker said, that she will donate the clothes, what is the meaning behind it?
+    * Do you have your unique way of living which is different from others?
+    * What are the positive/negative point of second-hand goods? Why do you think so?
+    * If you can meet her in person, what is the first thing you want to ask? and why?
+    * Do you think your look can be one of the ways to explain yourself? What aspect explains the individual the best?
+
 
 
 * [Why Motivation can not change your life](https://youtu.be/Hp8RgtNfcNs)
