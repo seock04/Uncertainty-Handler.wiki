@@ -20,11 +20,11 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
     * What are the positive/negative point of second-hand goods? Why do you think so?
     * If you can meet her in person, what is the first thing you want to ask? and why?
     * Do you think your look can be one of the ways to explain yourself? What aspect explains the individual the best?
-> <br> adventure of wearing nothing new, 
+> adventure of wearing nothing new, 
 > <br> color is powerful, impossible not to be happy while wearing red pants?
 > <br> if you are happy, you attract other happy people to you
 > <br> embrace your inner child
-> <br> confidence is key - if you think you look good in something maybe your are right.
+> <br> confidence is key - if you think you look good in something maybe you are right.
 > <br> if you believe you are beautiful person, inside or out  that's maybe true
 > <br> developing your own unique personal style is a great way to tell the world, something about you, without saying a word 
 > <br> it's ok to let go, no need to be emotionally attached to something
