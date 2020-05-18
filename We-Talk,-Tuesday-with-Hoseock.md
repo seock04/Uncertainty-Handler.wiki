@@ -9,6 +9,23 @@ if you are interested in being connected with people and understand them more. W
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 
 ## Discussion Topic 
+* [[VOICE] Does Confucianism have a role in Korea today?](http://www.koreaherald.com/view.php?ud=20120213001231)
+* [Confucianism Isn’t Helping Beat the Coronavirus](https://foreignpolicy.com/2020/04/02/confucianism-south-korea-coronavirus-testing-cultural-trope-orientalism/)
+<2020-05-19>
+  * Questions
+    * what's the meaning of "common cause"?
+    * Is Korean less individualistic and more community-oriented compare to other countries? 
+    * Is Korean more willing to sacrifice for the greater good?
+    * Why do you think the score for “average trust in others” in South Korea was so low in 2014?
+    * Did you know that "conservative South Korean presidents were using their own spy agencies to post millions of fake tweets to skew elections"? And do you know what happened after that?
+    * What kind of interests group is "The Korean Medical Association (KMA)"?
+    * Do you agree to "Confucianism is merely an excuse to introduce tired old stereotypes about Asians as mindless drones, ignorant to the true meaning of freedom"? why?
+    * Do you agree to "South Korea’s success is thanks to competent leadership that inspired public trust."? why?
+    * Do you think western countries failed to handle covid19 because "they failed to take the virus seriously"?
+    * Do you feel the same way as "By writing off South Korea’s response as culturally bound, the West is once again making the same mistake, failing to recognize that Asia’s solution could be its solution too."? 
+
+     
+
 * [Wearing Nothing new](https://youtu.be/SYwvyjIDk80)
 [![Wearing Nothing new](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Discussion%20Topics/Screenshot_20200511-193514_KakaoTalk.jpg)](https://youtu.be/SYwvyjIDk80) <2020-05-12>
   * Questions
