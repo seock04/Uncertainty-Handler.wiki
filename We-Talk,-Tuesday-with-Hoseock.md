@@ -23,6 +23,23 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
     * Do you agree to "South Korea’s success is thanks to competent leadership that inspired public trust."? why?
     * Do you think western countries failed to handle covid19 because "they failed to take the virus seriously"?
     * Do you feel the same way as "By writing off South Korea’s response as culturally bound, the West is once again making the same mistake, failing to recognize that Asia’s solution could be its solution too."? 
+  * Words
+    * Ethicist - 윤리학자
+    * sympathy and compassion - 공감과 연민
+    * propensity - 경향
+    * common cause - 공동의 대의
+    * rigorous  - 철저한, 엄격한
+    * improprieties - 부적절한 행동
+    * benevolence - 자선, 선행
+    * relegate - 격하시키다, 강등시키다
+    * in the breach - 난국에 처하다
+    * indispensable - 필수적인, 없어서는 안되는
+    * circumvent - 피하다,
+    * hypocrisy - 위선
+    * cynicism - 냉소주의
+    * distinct - 뚜렷한, 분명한
+    * trope - 비유
+    * replicated - 자기복제를 하다
 
      
 
