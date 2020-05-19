@@ -10,6 +10,12 @@
 * [삼성증권](https://github.com/seock04/Uncertainty-Handler/wiki/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C)
   
 ## 관심 그룹 시세 기록
+* <2020-05-19> 
+  * TIGER 200 IT 일반가: 21,965
+  * TIGER 200 일반가: 26,200
+  * TIGER 미디어컨텐츠: 4,945
+  * TIGER 소프트웨어 10,650
+
 * <2020-05-04> 
   * TIGER 200 IT 일반가: 20,470
   * KODEX 200 일반가: 25,035
