@@ -7,6 +7,7 @@ I set the brand name of this online discussion meeting as "We Talk"
 if you are interested in being connected with people and understand them more. Why don't you join me?
 
 Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
+Online Google Meet Link: [https://meet.google.com/nkt-kawo-eff](https://meet.google.com/nkt-kawo-eff)
 
 ## Discussion Topic 
 * [[VOICE] Does Confucianism have a role in Korea today?](http://www.koreaherald.com/view.php?ud=20120213001231)
