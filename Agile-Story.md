@@ -1,6 +1,10 @@
 * [Organizational agility with Scrum@Scale](https://www.atlassian.com/agile/agile-at-scale/scrum-at-scale?utm_source=newsletter-email&utm_medium=email&utm_campaign=jira-insiders-newsletter_April-2020_EML-6553&jobid=104621194&subid=1384525245)<2020-05-06>
 > "Hoseock: " it explains about the concept of scrum@scale, if you are interested in how you can run the big organization in agile form, this may give you a hint.
 
+
+* [팀문화의 탄생](https://woowabros.github.io/experience/2020/05/13/birth-of-team-culture.html)<2020-05-20>
+> "Hoseock: " Keep, Problem, Try 를 sprint 에 활용하는 좋은 예
+
 * [위계 조직과 역할 조직의 탄생](https://brunch.co.kr/@svillustrated/79)<2020-05-06>
 > "Hoseock: " 위계 조직이란 어떤 것인지 그리고 역할 조직이란 어떤것인지 이해하기에 도움이 되는 글
 
