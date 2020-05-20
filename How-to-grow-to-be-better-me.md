@@ -1,3 +1,6 @@
+* [전략적외부활동](https://www.hbrkorea.com/article/view/atype/ma/article_no/1555/page/1/category_id/6_1)<2020-05-20>
+> "Hoseock: " 외부활동을 잘 고르면 커리어를 업그레이드 할 수 있다.!!!! 그래! 뭔가 새로운 경험을 내 삶으로 가져오면, 스스로에게 기회를 줄 수 있다.
+
 * [팀장인듯 팀장아닌 팀장같은 너](https://brunch.co.kr/brunchbook/bethezzang)<2020-05-06>
 > "Hoseock: " 리더라면 혹은 리더가 되고 싶다면 참고하라~!
 
