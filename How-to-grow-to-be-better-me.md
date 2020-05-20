@@ -1,3 +1,7 @@
+* [99%는 모른다는 회사에서 적을 만드는 이 말투](https://1boon.daum.net/gilbut/5ebe15c064e26a720433bbf2)<2020-05-20>
+> "Hoseock: " 말을 어떻게 하느냐에 따라, 적이 생길 수도 있고, 친구가 생길 수도 있다. 상대방에게 상처를 주지 않고 서로에게 맞는 방향이라는 걸 알릴 수 있는 대화 법, 그런게 필요한것 같다. 도움 되는 글!
+
+
 * [Top 100 Resources for Product Managers](https://www.sachinrekhi.com/top-resources-for-product-managers)<2020-05-20>
 > "Hoseock: " I haven't read this article but to archive the good contents to read in the future, I just put it in here.
 
