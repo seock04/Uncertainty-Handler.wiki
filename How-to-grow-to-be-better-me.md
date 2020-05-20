@@ -1,3 +1,6 @@
+* [Top 100 Resources for Product Managers](https://www.sachinrekhi.com/top-resources-for-product-managers)<2020-05-20>
+> "Hoseock: " I haven't read this article but to archive the good contents to read in the future, I just put it in here.
+
 * [전략적외부활동](https://www.hbrkorea.com/article/view/atype/ma/article_no/1555/page/1/category_id/6_1)<2020-05-20>
 > "Hoseock: " 외부활동을 잘 고르면 커리어를 업그레이드 할 수 있다.!!!! 그래! 뭔가 새로운 경험을 내 삶으로 가져오면, 스스로에게 기회를 줄 수 있다.
 
