@@ -10,6 +10,18 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 <br> Online Google Meet Link: [https://meet.google.com/nkt-kawo-eff](https://meet.google.com/nkt-kawo-eff)
 
 ## Discussion Topic 
+* [5 Ways to Watch YouTube Together With Friends for Videos, Music, and Workouts](https://www.makeuseof.com/tag/watch-youtube-together-friends-videos-music-workouts/)
+  * Questions
+    * Is there any different way you enjoy the Youtube?
+    * What do you usually do with youtube?
+    * Is there anything that you are interested in regarding how youtube does the business?
+    * If you are asked to define the service of youtube, how would you do it?
+    * Which service among the article is the most interesting one to you?
+    * These day people search something not only from google but from youtube, why do you think young people do it?
+    * Youtube is becoming a platform for the individual artist, entertainer, educator, and even major broadcasting system program are using it, how do you see this kind of trend? why is it happening?
+    * Do you know any youtube star? 
+    * What kind of contents are appropriate to youtube?
+
 * [[VOICE] Does Confucianism have a role in Korea today?](http://www.koreaherald.com/view.php?ud=20120213001231)
 * [Confucianism Isn’t Helping Beat the Coronavirus](https://foreignpolicy.com/2020/04/02/confucianism-south-korea-coronavirus-testing-cultural-trope-orientalism/)
 <2020-05-19>
