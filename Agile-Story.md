@@ -1,3 +1,7 @@
+* [When Kanban is the better choice](https://www.sascrumassembly.org/when-kanban-is-the-better-choice)<2020-06-06>
+> "Hoseock:" I like the first sentence of this article, "A truly agile team will experiment with a lot of ideas to find which works best"... Yes, They do a lot!
+
+
 * [Organizational agility with Scrum@Scale](https://www.atlassian.com/agile/agile-at-scale/scrum-at-scale?utm_source=newsletter-email&utm_medium=email&utm_campaign=jira-insiders-newsletter_April-2020_EML-6553&jobid=104621194&subid=1384525245)<2020-05-06>
 > "Hoseock: " it explains about the concept of scrum@scale, if you are interested in how you can run the big organization in agile form, this may give you a hint.
 
