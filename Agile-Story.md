@@ -1,3 +1,6 @@
+* [우리 팀이 왜 이렇게 무거워졌지?라고 느낄 땐](https://brunch.co.kr/@insight-kmh/44)<2020-06-06>
+> "Hoseock: " 책 3권을 한번에 읽은 듯 한 느낌? 애자일을 고민하는 사람은, 애자일 스럽게 될 수 있을 것이다. 예전에 아버지 세대가 말 한 "바쁘면 좋은거지.." 를 언젠가 부터 이해하게 된 나를 돌아 볼 수 있는 글
+
 * [When Kanban is the better choice](https://www.sascrumassembly.org/when-kanban-is-the-better-choice)<2020-06-06>
 > "Hoseock:" I like the first sentence of this article, "A truly agile team will experiment with a lot of ideas to find which works best"... Yes, They do a lot!
 
