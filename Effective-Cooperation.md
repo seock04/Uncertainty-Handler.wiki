@@ -1,6 +1,9 @@
 ## This page is for the Effective Cooperation.
 ## 여기는 효과적인 협업을 하기 위한 여러가지 정보들을 제공하기 위함 입니다.
 
+* [최고의팀?무엇이 다른지는 알겠는데 어떻게 만들어야 하나요?](https://hrbulletin.net/engagement/%EC%B5%9C%EA%B3%A0%EC%9D%98-%ED%8C%80-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%8B%A4%EB%A5%B8%EC%A7%80%EB%8A%94-%EC%95%8C%EA%B2%A0%EB%8A%94%EB%8D%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4/)<2020-06-07>
+> "Hoseock: " 결국은 서로의 상황을 조금이라도 알고 이해하는게 중요하다. 나 혼자 살기위해서가 아닌, 우리 팀이 살기 위해서
+
 * [직장 동료가 위아래 선을 긋습니다.](https://brunch.co.kr/@vigorous21/782)<2020-06-06>
 > "Hoseock: " 다른 이들이 그렇게 하는 것도 문제가 되지만, 나 스스로가 직급만으로 연차가 낮은 이들에게 일을 주고 시키려고 하지 않는지를 가장 경계 하게 된다. 조심하자
 
