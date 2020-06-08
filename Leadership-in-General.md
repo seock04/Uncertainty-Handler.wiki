@@ -7,6 +7,9 @@
 
 
 ## 여러가지
+* [How to hire a product manager](https://www.kennorton.com/essays/productmanager.html)<2020-06-08>
+> "Hoseock: " this article gives you the hint of what kind of things product manager should be able to do
+
 * [현재<개발자>인데 "프로덕트매니저"가 되고 싶다구요?](https://brunch.co.kr/@ywkim36/17)<2020-06-07>
 > "Hoseock: " 현재의 나에서 미래의 나로 갈 때 역시나 하나의 옵션일 수 있는 프로덕트매니저, 그 직업을 이해하기 좋은 글
 
