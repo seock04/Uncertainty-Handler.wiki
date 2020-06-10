@@ -1,3 +1,5 @@
+* [Improving the Rhythm of Your Collaboration](https://learning.geant.org/wp-content/uploads/Improving-the-Rhythm-of-Your-Collaboration.pdf)<2020-06-10>
+
 * [맡긴 일을 제대로 못 하는 팀원? 문제는 팀장에게 있을지도](https://m.blog.naver.com/businessinsight/221988667403)<2020-06-07>
 > "Hoseock: " 일을 맡길 때 어떤 점을 주의 해야 하는지, 그렇게 하지 않았을 때 팀원들이 어떤 점을 힘들어 할 수 있는지를 잘 알려주는 글이다.
 
