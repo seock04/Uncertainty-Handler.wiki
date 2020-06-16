@@ -19,7 +19,10 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
     * Recently airline industry is almost collapsing, do you think they will survive?
     * Is there any industry which will not survive this pandemic situation? why do you think so?
     * Is there any one who love to travel some place? how do you use your time instead of traveling nowadays?
-    * 
+    * Introduce us your favorite site where you have been before and explain why
+    * if you have to live 10 years from other country where do you want to live?
+    * if you have to live 20 days in one place and move to the other country for 5 years, please make plan and share your thoughts
+    * If you need to travel to somewhere, who do you want to go with and if you have something that you want to bring with you what is it?
 
 
 * [5 Ways to Watch YouTube Together With Friends for Videos, Music, and Workouts](https://www.makeuseof.com/tag/watch-youtube-together-friends-videos-music-workouts/)
