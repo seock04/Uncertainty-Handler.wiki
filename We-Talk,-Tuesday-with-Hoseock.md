@@ -10,7 +10,7 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 <br> Online Google Meet Link: [https://meet.google.com/nkt-kawo-eff](https://meet.google.com/nkt-kawo-eff)
 
 ## Discussion Topic 
-*[Airlines to expand international routes in July](https://koreajoongangdaily.joins.com/2020/06/15/business/industry/airline-travel-korean-air/20200615170600207.html)<2020-06-16>
+* [Airlines to expand international routes in July](https://koreajoongangdaily.joins.com/2020/06/15/business/industry/airline-travel-korean-air/20200615170600207.html)<2020-06-16>
   * Questions
     * When do you expect to travel abroad again?
     * Do you think going to the other country will be as easy as it used to be like before corona?
