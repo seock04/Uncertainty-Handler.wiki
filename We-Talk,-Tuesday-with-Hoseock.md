@@ -10,6 +10,18 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 <br> Online Google Meet Link: [https://meet.google.com/nkt-kawo-eff](https://meet.google.com/nkt-kawo-eff)
 
 ## Discussion Topic 
+*[Airlines to expand international routes in July](https://koreajoongangdaily.joins.com/2020/06/15/business/industry/airline-travel-korean-air/20200615170600207.html)<2020-06-16>
+  * Questions
+    * When do you expect to travel abroad again?
+    * Do you think going to the other country will be as easy as it used to be like before corona?
+    * If you can go to other country now, where do you want to go? and why?
+    * Will the traveling in the future same like before? how will it be changed? please describe it
+    * Recently airline industry is almost collapsing, do you think they will survive?
+    * Is there any industry which will not survive this pandemic situation? why do you think so?
+    * Is there any one who love to travel some place? how do you use your time instead of traveling nowadays?
+    * 
+
+
 * [5 Ways to Watch YouTube Together With Friends for Videos, Music, and Workouts](https://www.makeuseof.com/tag/watch-youtube-together-friends-videos-music-workouts/)
   * Questions
     * Is there any different way you enjoy the Youtube?
