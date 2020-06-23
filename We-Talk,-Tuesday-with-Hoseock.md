@@ -10,6 +10,11 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 <br> Online Google Meet Link: [https://meet.google.com/nkt-kawo-eff](https://meet.google.com/nkt-kawo-eff)
 
 ## Discussion Topic 
+* [[Post-Covid-19 New Normal] What is sports without the fans?](https://koreajoongangdaily.joins.com/2020/06/21/sports/more/anniversary-postcovid-19-pro-sports/20200621171200343.html)<2020-06-23>
+  * Questions
+    * 
+
+
 * [Airlines to expand international routes in July](https://koreajoongangdaily.joins.com/2020/06/15/business/industry/airline-travel-korean-air/20200615170600207.html)<2020-06-16>
   * Questions
     * When do you expect to travel abroad again?
