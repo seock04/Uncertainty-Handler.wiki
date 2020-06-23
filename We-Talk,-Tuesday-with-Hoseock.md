@@ -12,7 +12,18 @@ Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
 ## Discussion Topic 
 * [[Post-Covid-19 New Normal] What is sports without the fans?](https://koreajoongangdaily.joins.com/2020/06/21/sports/more/anniversary-postcovid-19-pro-sports/20200621171200343.html)<2020-06-23>
   * Questions
-    * 
+    * Do you like Sports? how do you enjoy the current pro sports?
+    * Is there anything new that you found with current situation?
+    * Although fans can not join the stadium, foreign fans are watching Korean pro sports league, have you seen their response? how did you feel?
+    * If you are big fan of sports, why do you think they want to come back to the stadium?
+    * Did you know that there is a tools that you can gather online with other people together to watch sports or movie? please share how it works
+    * Have you ever heard the catch phrase "alone together" does it make sense? is there anything we want to do it together?
+    * What sort of things can be "new normal" after covid19? let's thing about with each category, Home, vehicle, Delivery, Travel, Education, Work, Entertainment.
+    * Is there any positive point of post covid19 that you expect? why?
+    * For some people, online is much easier to approach, but for others, offline is more comfortable, how about you? what kind of person are you?
+    * What are the big differences in feeling when it comes to offline or online and how can we overcome that differences even when we are online and remotely connected?
+
+   
 
 
 * [Airlines to expand international routes in July](https://koreajoongangdaily.joins.com/2020/06/15/business/industry/airline-travel-korean-air/20200615170600207.html)<2020-06-16>
