@@ -12,6 +12,7 @@
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
+  * Time and Venue: tuesday, 5:30 PM 
   * Phone: +82 10-2206-1146
   * President:
   * VPE:
