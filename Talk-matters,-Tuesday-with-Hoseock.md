@@ -1,13 +1,13 @@
-This page is to record the history of "We Talk - Tuesday with Hoseock", the online discussion meeting.
+This page is to record the history of "Talk matters - Tuesday with Hoseock", the online discussion meeting.
 
-I set the brand name of this online discussion meeting as "We Talk"
+I set the brand name of this online discussion meeting as "Talk matters"
 
 > **We talk about the world, locals, people, and life.**
 
 if you are interested in being connected with people and understand them more. Why don't you join me?
 
-Open Kakao chat room "https://open.kakao.com/o/gp4U916b"
-<br> Online Google Meet Link: [https://meet.google.com/nkt-kawo-eff](https://meet.google.com/nkt-kawo-eff)
+Open Kakao chat room 
+<br> Online Google Meet Link: []()
 
 ## Discussion Topic 
 * [[Post-Covid-19 New Normal] What is sports without the fans?](https://koreajoongangdaily.joins.com/2020/06/21/sports/more/anniversary-postcovid-19-pro-sports/20200621171200343.html)<2020-06-23>
