@@ -18,6 +18,7 @@
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
   * [Facebook](https://www.facebook.com/YTTMsuwon)
+  * Time and Venue: online, every sunday morning 9:30 AM
   * Phone: +82 10-7178-9110
   * President:
   * VPE:
