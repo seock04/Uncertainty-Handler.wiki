@@ -24,6 +24,7 @@
 
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
+  * Time and Venue: online, every Saturday morning 10 AM
   * Phone: +82 10-9288-7338
   * President:
   * VPE:
