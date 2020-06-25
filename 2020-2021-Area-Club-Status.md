@@ -11,11 +11,13 @@
   * VPE:
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
+  * [Facebook](https://www.facebook.com/YTTMsuwon)
+  * Phone: +82 10-7178-9110
   * President:
   * VPE:
 
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
-  * [Website](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
+  * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
   * Phone: +82 10-9288-7338
   * President:
   * VPE:
