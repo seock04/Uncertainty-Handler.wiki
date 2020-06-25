@@ -15,5 +15,7 @@
   * VPE:
 
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
+  * [Website](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
+  * Phone: +82 10-9288-7338
   * President:
   * VPE:
