@@ -3,6 +3,8 @@
   * VPE:
 
 * [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
+  * [Website](https://osan.toastmastersclubs.org/)
+  * Phone: +82 10-7597-3351
   * President:
   * VPE:
 
