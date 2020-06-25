@@ -1,6 +1,8 @@
 * [Samsung One Toastmasters (SOTM)](https://www.toastmasters.org/Find-a-Club/01569442-samsung-one-toastmasters-sotm)
-  * President:
-  * VPE:
+  * [Facebook](https://www.facebook.com/groups/SamsungTM/?ref=bookmarks)
+  * Phone: +82-10-6209-6702
+  * President: Nare Ha (+82-10-6209-6702) 
+  * VPE: Ron Lee (+82-10-7290-7650)
 
 * [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
