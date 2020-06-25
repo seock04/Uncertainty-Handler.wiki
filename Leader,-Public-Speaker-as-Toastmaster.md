@@ -1,7 +1,7 @@
 # My Toastmaster Journey
 
 ## 2020-2021 Area Director of Area 34 Division D, District 93
-* [Club Status]()
+* [Club Status](https://github.com/seock04/Uncertainty-Handler/wiki/2020-2021-Area-Club-Status)
 * [References]()
 
 
