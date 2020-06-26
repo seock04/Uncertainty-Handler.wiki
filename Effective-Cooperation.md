@@ -1,5 +1,7 @@
 ## This page is for the Effective Cooperation.
 ## 여기는 효과적인 협업을 하기 위한 여러가지 정보들을 제공하기 위함 입니다.
+* [변화하는 조직과 변하지 않는 조직, 무엇이 차이를 만들까?](https://hrbulletin.net/organizational-change/%EB%B3%80%ED%99%94%ED%95%98%EB%8A%94-%EC%A1%B0%EC%A7%81%EA%B3%BC-%EB%B3%80%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%A1%B0%EC%A7%81-%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%B0%A8%EC%9D%B4%EB%A5%BC-%EB%A7%8C/)<2020-06-26>
+> "Hoseock: " 상호 인터랙션이 있는 경우 변화(성장) 하는 조직이 될 가능성이 높고, 일방적인 위에서의 지시, 피드백 없음의 경우는 변화가 없다.
 
 * [최고의팀?무엇이 다른지는 알겠는데 어떻게 만들어야 하나요?](https://hrbulletin.net/engagement/%EC%B5%9C%EA%B3%A0%EC%9D%98-%ED%8C%80-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%8B%A4%EB%A5%B8%EC%A7%80%EB%8A%94-%EC%95%8C%EA%B2%A0%EB%8A%94%EB%8D%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4/)<2020-06-07>
 > "Hoseock: " 결국은 서로의 상황을 조금이라도 알고 이해하는게 중요하다. 나 혼자 살기위해서가 아닌, 우리 팀이 살기 위해서
