@@ -16,18 +16,23 @@
   * Time and Venue: Every Tuesday, 5:30 PM at Osan Air Base USO Community Center
   * Phone: +82 10-2206-1146
   * President:
-  * VPE:
+  * VPE: Marvin(WireDWG)
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
   * [Facebook](https://www.facebook.com/YTTMsuwon)
   * Time and Venue: online, every sunday morning 9:30 AM
   * Phone: +82 10-7178-9110
-  * President:
-  * VPE:
-
+  * President:Paul(김민재) 
+  * VPE: Yukyung
+  * VPPM: Ankesh 
+  * VPPR: Soosan
+  * Treasurer: Shirly
+  * Secretary: Sojung
+  * Sergent and arms: Hanseok
+   
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
   * Time and Venue: online, every Saturday morning 10 AM
   * Phone: +82 10-9288-7338
-  * President:
-  * VPE:
+  * President: Heekyu
+  * VPE: Marvin(WireDWG)
