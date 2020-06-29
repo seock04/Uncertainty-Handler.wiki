@@ -1,4 +1,7 @@
-* [40 + 20 작업법](https://starlakim.wordpress.com/2019/06/29/4020-%EC%9E%91%EC%97%85%EB%B2%95/)
+* [Using tripWires when making decisions](https://www.mountaingoatsoftware.com/blog/using-tripwires-when-making-decisions)<2020-06-29>
+> "Hoseock: " This sounds amazing because, I do not need to take risk of uncertainty as I will make second decision based on the result of the first trial and because I am using If-Then statement of TripWires, it allows to make decision based on the data. 
+
+* [40 + 20 작업법](https://starlakim.wordpress.com/2019/06/29/4020-%EC%9E%91%EC%97%85%EB%B2%95/)<2020-06-29>
 > "Hoseock: " 40분 일 하고 20분 쉬기가 1 KMN, 하루에 8 KMN 정도만 한다. 그리고 정각에 시작하고, 그 시간을 꼭 지킨다. 
 > 어떤 때 유용한가요?
 > 1) 자투리 시간을 활용할 때
