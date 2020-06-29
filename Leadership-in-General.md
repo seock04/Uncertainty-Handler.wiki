@@ -7,6 +7,9 @@
 
 
 ## 여러가지
+* [의사결정에서 프레임워크를 사용하는 이유](https://brunch.co.kr/@tsp/54)<2020-06-29>
+> "Hoseock: " HIPPO 는 하마가 아닙니다. HIghest Paid Person's Opinion 입니다. 그러니까 임원이 다 의사결정 하게 두지 말자구요. 그들의 의견도 역시 존중받아야 하는 개인의 의견일 뿐입니다.
+
 * [의견의 무게](https://www.andrewahn.co/silicon-valley/opinion-suggestion-mandate/)<2020-06-10)
 > "Hoseock: " 영향력이 있는 입장에서 남에게 의견을 제시할 때 다음 세 가지 종류로 구분하여 의사소통을 하는게 좋다.
 > 첫번째는 한 사람의 사견(one person's opinion), 두번째는 강한 권고(strong suggestion), 마지막은 명령(mandate)다. 맞다, 내 의견을 받아 들이는 사람에게 보다 clear 한 메시지 전달을 해야 뒤에 이어지는 action이 내가 의도한 바에 맞게 이루어 질 수 있다.
