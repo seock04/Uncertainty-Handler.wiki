@@ -12,10 +12,17 @@ Open Kakao chat room
 ## Discussion Topic 
 * [Work-life balance draws IT talents to Pangyo Techno Valley](http://m.koreaherald.com/view.php?ud=20200625000888)<2020-06-30>
   * Questions
-    * What are the different concept of success to the millennials?
-    * Do you know the company called "Nexon" or "NCSoft"? what's so special about it?
-    * What could be the Perks when it comes to the welfare of employee?
-    * 
+    * What's so different in Pangyo Techno Valley from other place?
+    * What are the different concept of success to the millennial?
+    * How do you define your work life balance?
+    * what do you do for your Work life balance?
+    * Do you know the company called "Nexon", "NCSoft", Neowiz, WeMade or Kakao Games? can we categorize those company in what?
+    * which Perks would you like more when it comes to the welfare of employee? beer, coffee? or camping car ? 
+    * in case of Neople, they even provide the house to live when employee have to move to the Jeju, if you have chance to work with Neople, would you like to go?
+    * What is the most important aspect to you when you choose the company to work? welfare? money? or anything else?
+    * when we talk about the millennial, we simply say the generation gap or differences, are they different from previous early 20 to early 40?
+    * if you can move to the other company, which one do you want to work for?
+
 
 * [[Post-Covid-19 New Normal] What is sports without the fans?](https://koreajoongangdaily.joins.com/2020/06/21/sports/more/anniversary-postcovid-19-pro-sports/20200621171200343.html)<2020-06-23>
   * Questions
