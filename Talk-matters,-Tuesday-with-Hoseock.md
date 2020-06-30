@@ -10,6 +10,13 @@ Open Kakao chat room
 <br> Online Google Meet Link: []()
 
 ## Discussion Topic 
+* [Work-life balance draws IT talents to Pangyo Techno Valley](http://m.koreaherald.com/view.php?ud=20200625000888)<2020-06-30>
+  * Questions
+    * What are the different concept of success to the millennials?
+    * Do you know the company called "Nexon" or "NCSoft"? what's so special about it?
+    * What could be the Perks when it comes to the welfare of employee?
+    * 
+
 * [[Post-Covid-19 New Normal] What is sports without the fans?](https://koreajoongangdaily.joins.com/2020/06/21/sports/more/anniversary-postcovid-19-pro-sports/20200621171200343.html)<2020-06-23>
   * Questions
     * Do you like Sports? how do you enjoy the current pro sports?
