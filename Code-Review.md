@@ -46,7 +46,9 @@
 ## [Refactoring](https://github.com/seock04/Uncertainty-Handler/wiki/Code-Refactoring)
 
 ## References
+* [그런 개발자로 괜찮은가-문화편](https://taetaetae.github.io/2020/06/21/a-good-developer-in-terms-of-culture/)
 * [4 Steps to Persuade a Product Owner to Prioritize Refactoring](https://www.mountaingoatsoftware.com/blog/4-steps-to-persuade-a-product-owner-to-prioritize-refactoring)
+
 
 ### How to do Code Review
 * [Google](https://google.github.io/eng-practices/review/reviewer/)
