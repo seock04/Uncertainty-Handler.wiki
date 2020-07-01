@@ -8,7 +8,7 @@
   * [Website](https://osan.toastmastersclubs.org/)
   * Time and Venue: every Tuesday 6 pm at R1 Building (Room E181) in LG Digital Park
   * Phone: +82 10-7597-3351
-  * President:Peter(김민섭) 단톡방 참여중
+  * President: Peter(김민섭) 단톡방 참여중
   * VPE:
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
