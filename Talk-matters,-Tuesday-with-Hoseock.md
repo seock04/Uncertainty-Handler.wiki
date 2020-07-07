@@ -6,8 +6,18 @@ I set the brand name of this online discussion meeting as "Talk matters"
 
 if you are interested in being connected with people and understand them more. Why don't you join me?
 
-Open Kakao chat room 
-<br> Online Google Meet Link: []()
+## New Format
+* 3 parts
+  * News Briefing, South Korea - 20 min 
+  * World News (US, Europe, Asia, India etc) - 20 min
+  * Featured Topic - 20 min
+* How to conduct the show?
+  * Host with 3 Session Leaders
+  * Host will coordinate the show
+  * Each Session Leader will briefly introduce the status and news and share the discussion topic
+  * Guests will be there to ask questions and answer the question in each session
+* How many members are adequate?
+  * 1 Host, 3 Session Leader, 2 ~ 3 Guests
 
 ## Discussion Topic 
 * [17 Basic Differences Between Dog People And Cat People](https://thoughtcatalog.com/lorenzo-jensen-iii/2015/06/17-basic-differences-between-dog-people-and-cat-people/)<2020-07-07>
