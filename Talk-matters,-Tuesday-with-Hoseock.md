@@ -12,17 +12,17 @@ Open Kakao chat room
 ## Discussion Topic 
 * [17 Basic Differences Between Dog People And Cat People](https://thoughtcatalog.com/lorenzo-jensen-iii/2015/06/17-basic-differences-between-dog-people-and-cat-people/)<2020-07-07>
   * Questions
-   * Do you like Dog or Cat? Tell us about your story with these animals
-   * which animal do you prefer, cat or dog?
-   * Do you agree that there is dog person and cat person?
-   * Do you agree to the article that dog lover are more extrovert than cat lover? or cat lover are more intelligent than dog lover?
-   * Of 17, which one do you agree and which not you do not?
-   * Is there any other animal you want to be with?
-   * Are you open minded person? can you tell me the example?
-   * Are you cat person or Dog person ? why do you think so?
-   * Do you think it's not good to live cat person with dog person in one house? why?
-   * Can we say cat and dog things are related to diversity?
-   * If you are Dog person, do you want to switch to Cat person? or vice versa? Why? Why Not?
+    * Do you like Dog or Cat? Tell us about your story with these animals
+    * which animal do you prefer, cat or dog?
+    * Do you agree that there is dog person and cat person?
+    * Do you agree to the article that dog lover are more extrovert than cat lover? or cat lover are more intelligent than dog lover?
+    * Of 17, which one do you agree and which not you do not?
+    * Is there any other animal you want to be with?
+    * Are you open minded person? can you tell me the example?
+    * Are you cat person or Dog person ? why do you think so?
+    * Do you think it's not good to live cat person with dog person in one house? why?
+    * Can we say cat and dog things are related to diversity?
+    * If you are Dog person, do you want to switch to Cat person? or vice versa? Why? Why Not?
 
 
 * [Work-life balance draws IT talents to Pangyo Techno Valley](http://m.koreaherald.com/view.php?ud=20200625000888)<2020-06-30>
