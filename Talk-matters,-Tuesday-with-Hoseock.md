@@ -8,13 +8,13 @@ if you are interested in being connected with people and understand them more. W
 
 ## New Format
 * 3 parts
-  * News Briefing, South Korea - 20 min 
+  * News Briefing, Domestic issues - 20 min 
   * World News (US, Europe, Asia, India etc) - 20 min
   * Featured Topic - 20 min
 * How to conduct the show?
-  * Host with 3 Session Leaders
+  * Host with 3 Reporters
   * Host will coordinate the show
-  * Each Session Leader will briefly introduce the status and news and share the discussion topic
+  * Each Reporters will briefly introduce the status and news and share the discussion topic
   * Guests will be there to ask questions and answer the question in each session
 * How many members are adequate?
   * 1 Host, 3 Session Leader, 2 ~ 3 Guests
