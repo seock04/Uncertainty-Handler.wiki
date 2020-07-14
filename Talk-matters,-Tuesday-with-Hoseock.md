@@ -20,7 +20,7 @@ if you are interested in being connected with people and understand them more. W
   * 1 Host, 3 Session Leader, 2 ~ 3 Guests
 
 ## Topic
-* []<2020-07-14>
+* [Talk matters 1st meeting]<2020-07-14>
   * News Briefing, Domestic issue - Sunny (20 min)
     1. S. Korea's trade minister vows to make WTO more 'relevant, resilient and responsive'
     2. Drive-in concert at Gyeongbokgung Palace
