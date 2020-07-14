@@ -28,12 +28,12 @@ if you are interested in being connected with people and understand them more. W
     (optional) 4. Most heavy rain alerts lifted...downpours expected in east coastal areas
 
   * World News - Nare (20 min)
-   1. Sanctions between China and other countries
-   2. Re-opening of landmarks around the world
-   3. Success of Loon project by Google
+    1. Sanctions between China and other countries
+    2. Re-opening of landmarks around the world
+    3. Success of Loon project by Google
 
   * Featured Topic - Hoseock (20 min)
-    * one topic will be choosen among above 
+     * one topic will be choosen among above 
 
 
 * [17 Basic Differences Between Dog People And Cat People](https://thoughtcatalog.com/lorenzo-jensen-iii/2015/06/17-basic-differences-between-dog-people-and-cat-people/)<2020-07-07>
