@@ -19,7 +19,23 @@ if you are interested in being connected with people and understand them more. W
 * How many members are adequate?
   * 1 Host, 3 Session Leader, 2 ~ 3 Guests
 
-## Discussion Topic 
+## Topic
+* []<2020-07-14>
+  * News Briefing, Domestic issue - Sunny (20 min)
+    1. S. Korea's trade minister vows to make WTO more 'relevant, resilient and responsive'
+    2. Drive-in concert at Gyeongbokgung Palace
+    3. Ramyeon-maker Nongshim hits new U.S. sales record
+    (optional) 4. Most heavy rain alerts lifted...downpours expected in east coastal areas
+
+  * World News - Nare (20 min)
+   1. Sanctions between China and other countries
+   2. Re-opening of landmarks around the world
+   3. Success of Loon project by Google
+
+  * Featured Topic - Hoseock (20 min)
+    * one topic will be choosen among above 
+
+
 * [17 Basic Differences Between Dog People And Cat People](https://thoughtcatalog.com/lorenzo-jensen-iii/2015/06/17-basic-differences-between-dog-people-and-cat-people/)<2020-07-07>
   * Questions
     * Do you like Dog or Cat? Tell us about your story with these animals
