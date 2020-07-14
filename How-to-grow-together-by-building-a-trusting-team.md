@@ -1,3 +1,6 @@
+* [사장님, 직원들 욕하기 전에 이 질문 해보셨어요?](https://brunch.co.kr/@kkw119/207)<2020-07-14>
+> "Hoseock: " 나와 함께 하는 사람들이 있다면 이렇게 질문해보자 "당신이 인정받고 싶은 단 한가지는 무엇인가요" 그리고, 그렇게 해주자, 소중한 사람일 수록, 꼭 한번은 이렇게 해주자. 그럼 인생이 바뀔 것 같다.
+
 * [Improving the Rhythm of Your Collaboration](https://learning.geant.org/wp-content/uploads/Improving-the-Rhythm-of-Your-Collaboration.pdf)<2020-06-10>
 
 * [맡긴 일을 제대로 못 하는 팀원? 문제는 팀장에게 있을지도](https://m.blog.naver.com/businessinsight/221988667403)<2020-06-07>
