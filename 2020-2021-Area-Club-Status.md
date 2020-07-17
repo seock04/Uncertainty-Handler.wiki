@@ -1,6 +1,6 @@
 * [Samsung One Toastmasters (SOTM)](https://www.toastmasters.org/Find-a-Club/01569442-samsung-one-toastmasters-sotm)
   * [Facebook](https://www.facebook.com/groups/SamsungTM/?ref=bookmarks)
-  * Phone: +82-10-6209-6702
+  * Time and Venue: every Saturday 10 pm online
   * President: Nare Ha 
   * VPE: Ron Lee 
 
