@@ -3,7 +3,8 @@
 
 * Zoom Account
   * ID: area34gogo@gmail.com
-  * PWD: asdfgh1212
+  * google PWD: asdfgh1212
+  * zoom PWD: Area34!!!!
 * [Core Value Zoom Background](https://www.toastmasters.org/resources/core-values-zoom-backgrounds)
 * [Zoom Video Tutorials](https://www.toastmasters.org/resources/core-values-zoom-backgrounds)
 
