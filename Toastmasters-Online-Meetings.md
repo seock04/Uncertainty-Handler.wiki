@@ -1,5 +1,6 @@
 
 ### [Official Toastmasters online meeting guide](https://www.toastmasters.org/resources/news-and-announcements/online-meetings)
+* [Area Director Online Meeting Guide](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Toastmasters%20Online%20Meeting/ZOOM%20for%20ADs.pptx)
 
 * Zoom Account
   * ID: area34gogo@gmail.com
