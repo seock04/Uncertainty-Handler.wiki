@@ -4,6 +4,7 @@
 * Zoom Account
   * ID: area34gogo@gmail.com
   * PWD: asdfgh1212
+* [Core Value Zoom Background](https://www.toastmasters.org/resources/core-values-zoom-backgrounds)
 
 
 * [Zoom Meeting Background Green](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Toastmasters%20Online%20Meeting/Toastmasters%20International%20Green.jpg)
