@@ -1,8 +1,8 @@
 * [Samsung One Toastmasters (SOTM)](https://www.toastmasters.org/Find-a-Club/01569442-samsung-one-toastmasters-sotm)
   * [Facebook](https://www.facebook.com/groups/SamsungTM/?ref=bookmarks)
   * Time and Venue: every Saturday 10 pm online
-  * President: Nare Ha 
-  * VPE: Ron Lee 
+  * President: Nare Ha 단톡방 참여중
+  * VPE: Ron Lee 단톡방 참여중
 
 * [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
@@ -13,8 +13,7 @@
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
   * Time and Venue: Every Tuesday, 5:30 PM at Osan Air Base USO Community Center
-  * Phone: +82 10-2206-1146
-  * President:
+  * President:Anthony Espinoza 
   * VPE: Marvin(WireDWG) 단톡방 참여중
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
