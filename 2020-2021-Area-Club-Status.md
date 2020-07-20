@@ -1,6 +1,6 @@
 * [Samsung One Toastmasters (SOTM)](https://www.toastmasters.org/Find-a-Club/01569442-samsung-one-toastmasters-sotm)
   * [Facebook](https://www.facebook.com/groups/SamsungTM/?ref=bookmarks)
-  * Time and Venue: every Saturday 10 pm online (Zoom Account Needed: YES)
+  * Time and Venue: every Saturday 10 pm online (Zoom Account Needed: No - using Google Meet)
   * President: Nare Ha 단톡방 참여중
   * VPE: Ron Lee 단톡방 참여중
 
@@ -30,7 +30,7 @@
    
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
-  * Time and Venue: online, every Saturday morning 10 AM (Zoom Account Needed: YES)
+  * Time and Venue: online, every Saturday morning 10 AM (Zoom Account Needed: No - Using Skype)
   * Phone: +82 10-9288-7338
   * President: Heekyu 단톡방 참여중
   * VPE: Marvin(WireDWG) 단톡방 참여중
