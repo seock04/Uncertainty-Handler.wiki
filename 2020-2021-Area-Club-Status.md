@@ -22,7 +22,7 @@
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
   * [Facebook](https://www.facebook.com/YTTMsuwon)
-  * Time and Venue: online, every sunday morning 9:30 AM online (Zoom Account Needed: YES)
+  * Time and Venue: online, every sunday morning 10:00 AM online (Zoom Account Needed: YES)
   * Phone: +82 10-7178-9110
   * President:Paul(김민재) 단톡방 참여중
   * VPE: Yukyung
