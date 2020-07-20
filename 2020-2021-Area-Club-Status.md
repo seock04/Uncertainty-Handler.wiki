@@ -8,8 +8,8 @@
 * [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
   * Time and Venue: every Tuesday 8:30 pm online (Zoom Account Needed: YES)
-  * President: 이오성 레베카 단톡방 참여중
-  * VPE:
+  * President: 이오성 Rebecca 단톡방 참여중
+  * VPE: 이예형 Rebecca 단톡방 참여중
   * Visiting Plan: 
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
