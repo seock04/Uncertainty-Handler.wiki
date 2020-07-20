@@ -3,12 +3,14 @@
   * Time and Venue: every Saturday 10 pm online (Zoom Account Needed: No - using Google Meet)
   * President: Nare Ha 단톡방 참여중
   * VPE: Ron Lee 단톡방 참여중
+  * Visiting Plan: Almost Every Week
 
 * [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
   * Time and Venue: every Tuesday 8:30 pm online (Zoom Account Needed: YES)
   * President: 이오성 레베카 단톡방 참여중
   * VPE:
+  * Visiting Plan: 
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
@@ -16,6 +18,7 @@
   * Every Tuesday(11:30 - 12:30) and Friday(17:30 - 18:30)
   * President: Anthony Espinoza(should be able to find him from facebook district 93)
   * VPE: Marvin(WireDWG) 단톡방 참여중
+  * Visiting Plan: 
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
   * [Facebook](https://www.facebook.com/YTTMsuwon)
@@ -28,6 +31,8 @@
   * Treasurer: Shirly
   * Secretary: Sojung
   * Sergent and arms: Hanseok
+  * Visiting Plan: August 9th, September 13th, October 11th, November 8th, December 13th
+
    
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
@@ -35,3 +40,4 @@
   * Phone: +82 10-9288-7338
   * President: Heekyu 단톡방 참여중
   * VPE: Marvin(WireDWG) 단톡방 참여중
+  * Visiting Plan: August 1th, September 5th, October 3rd, November 7th, December 5th
