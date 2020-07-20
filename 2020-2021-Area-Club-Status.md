@@ -13,7 +13,8 @@
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
   * Time and Venue: Every Tuesday, 5:30 PM at Osan Air Base USO Community Center (Zoom Account Needed: NO)
-  * President:Anthony Espinoza 
+  * Every Tuesday(11:30 - 12:30) and Friday(17:30 - 18:30)
+  * President: Anthony Espinoza(should be able to find him from facebook district 93)
   * VPE: Marvin(WireDWG) 단톡방 참여중
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
