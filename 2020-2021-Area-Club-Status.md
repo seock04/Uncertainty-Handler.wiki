@@ -10,7 +10,7 @@
   * Time and Venue: every Tuesday 8:30 pm online (Zoom Account Needed: YES)
   * President: 이오성 Rebecca 단톡방 참여중
   * VPE: 이예형 Rebecca 단톡방 참여중
-  * Visiting Plan: 
+  * Visiting Plan: July 21st, August 18th, September 15th, October 20th, November 17th, December 15th
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
