@@ -1,12 +1,12 @@
 * [Samsung One Toastmasters (SOTM)](https://www.toastmasters.org/Find-a-Club/01569442-samsung-one-toastmasters-sotm)
   * [Facebook](https://www.facebook.com/groups/SamsungTM/?ref=bookmarks)
-  * Time and Venue: every Saturday 10 pm online
+  * Time and Venue: every Saturday 10 pm online (Zoom Account Needed: YES)
   * President: Nare Ha 단톡방 참여중
   * VPE: Ron Lee 단톡방 참여중
 
 * [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
-  * Time and Venue: every Tuesday 8:30 pm online
+  * Time and Venue: every Tuesday 8:30 pm online (Zoom Account Needed: YES)
   * President: 이오성 레베카 단톡방 참여중
   * VPE:
 
@@ -18,7 +18,7 @@
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
   * [Facebook](https://www.facebook.com/YTTMsuwon)
-  * Time and Venue: online, every sunday morning 9:30 AM
+  * Time and Venue: online, every sunday morning 9:30 AM online (Zoom Account Needed: YES)
   * Phone: +82 10-7178-9110
   * President:Paul(김민재) 단톡방 참여중
   * VPE: Yukyung
@@ -30,7 +30,7 @@
    
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
-  * Time and Venue: online, every Saturday morning 10 AM
+  * Time and Venue: online, every Saturday morning 10 AM (Zoom Account Needed: YES)
   * Phone: +82 10-9288-7338
   * President: Heekyu 단톡방 참여중
   * VPE: Marvin(WireDWG) 단톡방 참여중
