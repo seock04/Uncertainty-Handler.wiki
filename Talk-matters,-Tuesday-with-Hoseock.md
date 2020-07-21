@@ -13,7 +13,6 @@ if you are interested in being connected with people and understand them more. W
   * Featured Topic - 20 min
 ## How to conduct the show?
   * Host, Reporter, Participants, Guests
-  * Host will coordinate the show
   * Reporter will share the news and facts, while the host will coordinate the meeting
   * Participants/Guests/Host will ask questions regarding the news and Reporter/Host will answer to it
   * Reporter for one session will be participants in others and join the debate to the featured topic
