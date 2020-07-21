@@ -21,7 +21,7 @@ if you are interested in being connected with people and understand them more. W
   * 1 Host, 2~3 Session Leader, 2 ~ 3 Guests
 
 ## Topic
-* [Talk matters 1st meeting]<2020-07-21>
+* [Talk matters 2nd meeting]<2020-07-21>
   * News Briefing, Domestic issue - Yongil (20 min)
     1. [Covid19 test kit company seegene soars to Kosdaq No.2](http://www.koreaherald.com/view.php?ud=20200721000748)
     2. [Tesla Model 3 on hire in Seoul: SK Rent-a-Car](http://www.koreaherald.com/view.php?ud=20200720000794)
