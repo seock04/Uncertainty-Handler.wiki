@@ -20,6 +20,19 @@ if you are interested in being connected with people and understand them more. W
   * 1 Host, 3 Session Leader, 2 ~ 3 Guests
 
 ## Topic
+* [Talk matters 1st meeting]<2020-07-21>
+  * News Briefing, Domestic issue - Yongil (20 min)
+    1. [Covid19 test kit company seegene soars to Kosdaq No.2](http://www.koreaherald.com/view.php?ud=20200721000748)
+    2. [Tesla Model 3 on hire in Seoul: SK Rent-a-Car](http://www.koreaherald.com/view.php?ud=20200720000794)
+
+  * World News - Edward (20 min)
+    1. [Japan exports sink again in June, raising economic risks](https://www.businesstimes.com.sg/government-economy/japan-exports-sink-again-in-june-raising-economic-risks)
+    2. [Nasdaq Momentum is hottest in 20 years with Amazon leading surge](https://www.bloomberg.com/news/articles/2020-07-20/nasdaq-momentum-is-hottest-in-20-years-with-amazon-leading-surge)
+
+  * Featured Topic - Hoseock (20 min)
+     * Post Pandemic Economy
+
+
 * [Talk matters 1st meeting]<2020-07-14>
   * News Briefing, Domestic issue - Sunny (20 min)
     1. S. Korea's trade minister vows to make WTO more 'relevant, resilient and responsive'
