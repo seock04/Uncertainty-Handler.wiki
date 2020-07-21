@@ -31,7 +31,7 @@ if you are interested in being connected with people and understand them more. W
     2. [Nasdaq Momentum is hottest in 20 years with Amazon leading surge](https://www.bloomberg.com/news/articles/2020-07-20/nasdaq-momentum-is-hottest-in-20-years-with-amazon-leading-surge)
 
   * Featured Topic - Hoseock (20 min)
-     * Post Pandemic Economy
+     * [Post Pandemic Economy](https://www.investmentbank.barclays.com/our-insights/3-point-perspective/q3-2020-global-outlook.html?cid=paidsearch-textads_google_google_themes_q3_global_outlook_apac_q3_global_outlook_exact_923298272776&gclid=CMWN2fqN3uoCFQcdvAod8OAAqw&gclsrc=ds)
 
 
 * [Talk matters 1st meeting]<2020-07-14>
