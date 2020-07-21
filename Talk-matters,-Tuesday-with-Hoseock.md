@@ -11,13 +11,14 @@ if you are interested in being connected with people and understand them more. W
   * News Briefing, Domestic issues - 20 min 
   * World News (US, Europe, Asia, India etc) - 20 min
   * Featured Topic - 20 min
-* How to conduct the show?
-  * Host with 3 Reporters
+## How to conduct the show?
+  * Host, Reporter, Participants, Guests
   * Host will coordinate the show
-  * Each Reporters will briefly introduce the status and news and share the discussion topic
-  * Guests will be there to ask questions and answer the question in each session
+  * Reporter will share the news and facts, while the host will coordinate the meeting
+  * Participants/Guests/Host will ask questions regarding the news and Reporter/Host will answer to it
+  * Reporter for one session will be participants in others and join the debate to the featured topic
 * How many members are adequate?
-  * 1 Host, 3 Session Leader, 2 ~ 3 Guests
+  * 1 Host, 2~3 Session Leader, 2 ~ 3 Guests
 
 ## Topic
 * [Talk matters 1st meeting]<2020-07-21>
