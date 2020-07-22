@@ -1,3 +1,6 @@
+* [Brain Writing](https://www.mindtools.com/pages/article/newCT_86.htm)
+> "Hoseock: " 
+
 * [Using tripWires when making decisions](https://www.mountaingoatsoftware.com/blog/using-tripwires-when-making-decisions)<2020-06-29>
 > "Hoseock: " This sounds amazing because, I do not need to take risk of uncertainty as I will make second decision based on the result of the first trial and because I am using If-Then statement of TripWires, it allows to make decision based on the data. 
 
