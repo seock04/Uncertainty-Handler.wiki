@@ -1,3 +1,6 @@
+* [Remote Agile Practice](https://age-of-product.com/agile-laws-distributed-teams/)<2020-07-22>
+> "Hoseock: " To Read
+
 * [How Agile Turns Risk Into Opportunity](https://www.forbes.com/sites/stevedenning/2020/07/05/how-agile-turns-risk-into-opportunity/#164a3a8a6999)<2020-07-22>
 > "Hoseock: " what catches my eye in this article is "Working From Outside-In, Not Inside-Out", think the customer and needs first and find out how and implement it.
 
