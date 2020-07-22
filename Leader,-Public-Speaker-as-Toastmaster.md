@@ -8,14 +8,14 @@
 
 ## Pathway
 * [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
-  * Level3 - Focus on The Positive - "The Next"
+  * Level 4 - [Manage Online Meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Pathway-Level-4---Manage-Online-Meetings)
+    * [Speech Draft](https://www.evernote.com/shard/s290/sh/b65b5d53-62fe-5c24-6dbb-c2239126f7a9/a12e416ca8b0e0f872dcfbbdd837e30b)
+  * Level 3 - Focus on The Positive - "The Next"
     * [Speech Draft](https://www.evernote.com/l/ASLQXGYMqBlMX5HV0uH95_vYJH9dQ9fqoN8/)
     * [Blog Post](https://hoseockchoi.wordpress.com/2020/03/28/the-next/)
-  * Level3 - Inspire Your Audience- "The Principle"
+  * Level 3 - Inspire Your Audience- "The Principle"
     * [Speech Draft](https://www.evernote.com/l/ASIokgd3aZNDKKuILfIj0eHhLCZAYGN6iWs/)
     * [Blog Post](https://hoseockchoi.wordpress.com/2020/04/09/the-principle/)
-  * Level4 - [Manage Online Meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Pathway-Level-4---Manage-Online-Meetings)
-    * [Speech Draft](https://www.evernote.com/shard/s290/sh/b65b5d53-62fe-5c24-6dbb-c2239126f7a9/a12e416ca8b0e0f872dcfbbdd837e30b)
 
 
 
