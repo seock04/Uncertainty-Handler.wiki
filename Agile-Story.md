@@ -1,3 +1,6 @@
+* [How Agile Turns Risk Into Opportunity](https://www.forbes.com/sites/stevedenning/2020/07/05/how-agile-turns-risk-into-opportunity/#164a3a8a6999)<2020-07-22>
+> "Hoseock: " what catches my eye in this article is "Working From Outside-In, Not Inside-Out", think the customer and needs first and find out how and implement it.
+
 * [매니지먼트3.0의 다양한 실천법](https://congruentagile.com/2020/07/01/m30-practices/)<2020-07-14>
 > "Hoseock: " 관리자라면 읽어봅면 도움이 될 내용
 
