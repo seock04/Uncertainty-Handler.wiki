@@ -1,13 +1,10 @@
 ##  Member Completing Levels
 
 ### Run the “Level Completion” task
-* Open Curriculum
-* Activate -  Launch
-* Mark Complete
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/member%20completing%20levels/00.%20run%20level%20completion%20task.PNG)
 
 ### Notify your VPE & Base Camp Managers
-
+* Talk to your VPE & Base Camp Manager to complete your level completion request
 
 ### Base Camp Manager Approving Levels & Awards
 * Base Camp Manager: VPE, Pres or Secretary
