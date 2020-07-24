@@ -1,7 +1,7 @@
 ## Intro page
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/00.%20Intro%20page.PNG)
 
-### How many Path?
+### How many Paths?
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/01.%20How%20many%20paths.PNG)
 
 ### How many Korean Paths?
