@@ -11,7 +11,7 @@
   * google PWD: Area34!!!!
   * zoom PWD: Area34!!!!
 
-### official training videos of Zoom
+### Official training videos of Zoom
 * Join a meeting (회의 참여)
   - https://youtu.be/hIkCmbvAHQQ
  
