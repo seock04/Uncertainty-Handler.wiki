@@ -1,3 +1,7 @@
+
+* [애자일이 무엇인가요?](https://brunch.co.kr/@insuk/5)<2020-07-24>
+> "Hoseock: " 애자일이 무엇인지를 쉽게 이해할 수 있게 해 주는 글
+
 * [Remote Agile Practice](https://age-of-product.com/agile-laws-distributed-teams/)<2020-07-22>
 > "Hoseock: " To Read
 
