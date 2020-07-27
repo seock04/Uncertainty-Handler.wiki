@@ -19,3 +19,5 @@
 ### Elective Projects
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/08.%20Elective%20Projects.PNG)
 
+### Pathways DTM Journey
+![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/12.%20Pathway%20DTM%20Journey.PNG)
