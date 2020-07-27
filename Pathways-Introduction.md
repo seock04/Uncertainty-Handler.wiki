@@ -9,6 +9,13 @@
 
 ## Path Structure
 ### How many Levels and Projects
+* 5 Levels
+* Level 1 - Mastering Fundamentals: "Ice Breaker", "Evaluation and Feedback", "Researching and Presenting"
+* Level 2 - Learning Your Style: Two required Projects + Introduction to Toastmasters Mentoring
+* Level 3 - Increasing Knowledge: One required project + a minimum of two elective project + Serve as Topic master, Toastmaster and Evaluator by the end of Level 3
+* Level 4 - Build Skills: One required project + a minimum of one elective project
+* Level 5 - Demonstrating Expertise: One required project + a minimum of one elective project + "Reflect on Your Path" 
+
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/03.%20Path%20Structure%20-%20How%20many%20levels%20and%20projects%20in%20one%20path.PNG)
 
 ### Challenge & Complexity
