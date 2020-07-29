@@ -13,7 +13,7 @@
 * [Productivity](https://github.com/seock04/Uncertainty-Handler/wiki/Productivity)
 
 ## Career
-* [Project Manager](https://github.com/seock04/Uncertainty-Handler/wiki/Product-Manager)
+* [Product Manager](https://github.com/seock04/Uncertainty-Handler/wiki/Product-Manager)
 * [Architect/Tech Consultant](https://github.com/seock04/Uncertainty-Handler/wiki/SW-Architect-or-Tech-Consultant)
 * [Organizational Manager](https://github.com/seock04/Uncertainty-Handler/wiki/Organizational-Manager)
 
