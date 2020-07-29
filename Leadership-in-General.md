@@ -17,15 +17,6 @@
 > "Hoseock: " 영향력이 있는 입장에서 남에게 의견을 제시할 때 다음 세 가지 종류로 구분하여 의사소통을 하는게 좋다.
 > 첫번째는 한 사람의 사견(one person's opinion), 두번째는 강한 권고(strong suggestion), 마지막은 명령(mandate)다. 맞다, 내 의견을 받아 들이는 사람에게 보다 clear 한 메시지 전달을 해야 뒤에 이어지는 action이 내가 의도한 바에 맞게 이루어 질 수 있다.
 
-* [초짜 매니저 가이드](https://www.andrewahn.co/silicon-valley/first-time-manager-guide/)<2020-06-07>
-> "Hoseock: " 나는 매니저일까? 실무자일까? 이 글을 보면서, 반은 매니저이고 반은 실무자인 나에 대해 궁금해졌다. 과연 나는 어떤 위치에서 일을 하고 있는가?
-
-* [과연 팀장 탓 일까?](http://minieetea.com/2020/05/archives/6013)<2020-06-07>
-> "Hoseock: " 한 때 나도 조직의 리더가 되면 실무를 하는 것 보다 잘 할 수 있지 않을까? 라고 생각 한 시절이 있었다. 그런데 지금은 점점 더 리더의 자리에 가까워 지는게 두렵기도 하고, 더 배울게 많은것 같다는 생각이 지워지지 않는다. 팀장이 뭘 해야 하는지를 알려주는 글!
-
-* [초보 개발팀장의 1년 회고](https://zzsza.github.io/diary/2020/04/26/novice-leader-retrospect/)<2020-05-06>
-> "Hoseock: " 당신도 조직의 리더가 되었다면 참고해 볼 만한 글
-
 * Make sure your time is ticking when all of the others stop
 <br> [![ 7 Minutes that can change your life <2020-04-18> ](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Leadershiip%20In%20general/PowerOfBeingFocused.PNG)](https://youtu.be/4Ji5Dg8JZKU?list=WL) 
 > "Hoseock: " During this covid19 pandemic, people got lockdown and ordered to stay at home. If you are confused about all of these uncertainties around you, look around you, and realize that many people just waiting to become normal, not doing what they are supposed to do. Isn't it strange to see those when you consider them, were sprinting to the goal regardless of any circumstances so far?. This is the time to stay focused and move forward, how easy it could be to make differences when all others stop but you move. They will be surprised to see how big you become once the new normal arrived.
