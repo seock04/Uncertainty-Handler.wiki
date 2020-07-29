@@ -17,9 +17,6 @@
 > "Hoseock: " 영향력이 있는 입장에서 남에게 의견을 제시할 때 다음 세 가지 종류로 구분하여 의사소통을 하는게 좋다.
 > 첫번째는 한 사람의 사견(one person's opinion), 두번째는 강한 권고(strong suggestion), 마지막은 명령(mandate)다. 맞다, 내 의견을 받아 들이는 사람에게 보다 clear 한 메시지 전달을 해야 뒤에 이어지는 action이 내가 의도한 바에 맞게 이루어 질 수 있다.
 
-* [How to hire a product manager](https://www.kennorton.com/essays/productmanager.html)<2020-06-08>
-> "Hoseock: " this article gives you the hint of what kind of things product manager should be able to do
-
 * [초짜 매니저 가이드](https://www.andrewahn.co/silicon-valley/first-time-manager-guide/)<2020-06-07>
 > "Hoseock: " 나는 매니저일까? 실무자일까? 이 글을 보면서, 반은 매니저이고 반은 실무자인 나에 대해 궁금해졌다. 과연 나는 어떤 위치에서 일을 하고 있는가?
 
