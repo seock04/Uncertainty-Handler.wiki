@@ -10,10 +10,6 @@
 * [무리하지 않는 권력, 그 새로운 접근법](https://www.hbrkorea.com/article/view/atype/ma/article_no/1574/page/1/category_id/8_1)<2020-07-22>
 > "Hoseock: " 여기서 권력은 내가 하려는 일을 할 수 있는 영향력을 가지는 것을 말하는 것 같다. 그렇게 하기 위해서 어떤 상호작용을 통해 나의 영향력을 넓혀 갈 것인지 방법론을 공유 하는 내용
 
-* [개발자와 PM이(매우) 사이좋게 지내는 방법](https://brunch.co.kr/@ywkim36/23)<2020-07-18>
-> "Hoseock: " 나름 공감되는 내용이 많다. PM과 개발자, 결국은 한 팀이니 함께 노력하는 수 밖에
-
-
 * [의사결정에서 프레임워크를 사용하는 이유](https://brunch.co.kr/@tsp/54)<2020-06-29>
 > "Hoseock: " HIPPO 는 하마가 아닙니다. HIghest Paid Person's Opinion 입니다. 그러니까 임원이 다 의사결정 하게 두지 말자구요. 그들의 의견도 역시 존중받아야 하는 개인의 의견일 뿐입니다.
 
@@ -23,9 +19,6 @@
 
 * [How to hire a product manager](https://www.kennorton.com/essays/productmanager.html)<2020-06-08>
 > "Hoseock: " this article gives you the hint of what kind of things product manager should be able to do
-
-* [현재<개발자>인데 "프로덕트매니저"가 되고 싶다구요?](https://brunch.co.kr/@ywkim36/17)<2020-06-07>
-> "Hoseock: " 현재의 나에서 미래의 나로 갈 때 역시나 하나의 옵션일 수 있는 프로덕트매니저, 그 직업을 이해하기 좋은 글
 
 * [초짜 매니저 가이드](https://www.andrewahn.co/silicon-valley/first-time-manager-guide/)<2020-06-07>
 > "Hoseock: " 나는 매니저일까? 실무자일까? 이 글을 보면서, 반은 매니저이고 반은 실무자인 나에 대해 궁금해졌다. 과연 나는 어떤 위치에서 일을 하고 있는가?
