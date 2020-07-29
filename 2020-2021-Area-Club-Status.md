@@ -11,7 +11,7 @@
   * President: 이오성 Rebecca 단톡방 참여중
   * VPE: 이예형 Rebecca 단톡방 참여중
   * Visiting Plan:  August 18th, September 15th, October 20th, November 17th, December 15th
-  * Visited at: [July 28th]()
+  * Visited at: [July 28th](https://github.com/seock04/Uncertainty-Handler/wiki/2020-July-28th-Osan-Toastmasters-meeting)
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
