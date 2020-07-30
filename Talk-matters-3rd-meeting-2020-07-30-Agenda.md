@@ -61,7 +61,12 @@
 * respite
 * perspex
 * sun-loungers
-
+* pulmonary
+* emphysema
+* inundated 
+* compounded
+* scuppered
+* debilitating
 
 
 
