@@ -38,4 +38,20 @@
 * affluent
 * adversely
 * abate
+* performance adaptations 
+* carving out
+* synced 
+* transcends
+* prevalent
+* plausible
+* standstill
+* staple
+* genre
+* onset
+
+
+
+
+
+
 
