@@ -24,3 +24,18 @@
 * Ecology 
 * precipitation
 * ratified
+* curb
+* property 
+* speculation
+* punitive
+* tenants
+* landlords
+* Korea Deposit Insurance Corp
+* acquisition tax - 취득세
+* comprehensive real estate holding tax - 종합 부동산 세(종부세)
+* transfer income tax - 양도세
+* defying 
+* affluent
+* adversely
+* abate
+
