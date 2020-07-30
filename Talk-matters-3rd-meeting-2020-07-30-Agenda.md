@@ -48,6 +48,21 @@
 * staple
 * genre
 * onset
+* dip
+* rim
+* extinct
+* relishing
+* quay
+* taverna
+* antiseptic
+* consolations
+* mainstay
+* vineyards
+* respite
+* perspex
+* sun-loungers
+
+
 
 
 
