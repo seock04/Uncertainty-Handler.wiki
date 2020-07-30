@@ -56,17 +56,17 @@
 * taverna
 * antiseptic
 * consolations
-* mainstay
-* vineyards
-* respite
-* perspex
+* mainstay -대들보/기둥
+* vineyards - 포토밭
+* respite - 한숨 돌리기
+* perspex - 흔히 유리 대신에 쓰는, 강력한 투명 아크릴
 * sun-loungers
-* pulmonary
-* emphysema
-* inundated 
-* compounded
-* scuppered
-* debilitating
+* pulmonary -폐의
+* emphysema - 폐기종
+* inundated - 범람한 침수된
+* compounded - it is a mixture of those things
+* scuppered - 실패하게 하다
+* debilitating - 쇠약하게 하는
 
 
 
