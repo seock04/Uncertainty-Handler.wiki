@@ -14,6 +14,6 @@ Table Topic Session
 
 Prepared Speech 
 Lee - Pathway, Leadership in Action - Evaluation and Feedback
-
-Feedback: Beautifull story telling with a lot of wisdom in it, 
+: Story of wind and Sun
+Feedback: Beautiful story telling with a lot of wisdom in it, 
           she showed how people can have different perspective on the same story.
