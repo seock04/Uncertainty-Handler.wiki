@@ -5,7 +5,8 @@
 ### Good points
 * Participants: 8 member join the meeting
 * good new member recognition - HyunBi 
-* amazing feedback to the indivisual people by general evaluator
+* amazing feedback to the individual people by general evaluator
+* officers meeting reminder at the end of the meeting
 
 ### Table Topic Session
 * Myth is as good as mild
