@@ -1,9 +1,11 @@
-### Participants: 8 member join the meeting
-
-### good new member recognition - HyunBi 
-
 ### Theme of the day: what are 3 keywords that describe your strong point
 * Patient, Friendly, Persistent 
+* Amazing feedback from the Toastmasters after everybody told their story
+
+### Good points
+* Participants: 8 member join the meeting
+* good new member recognition - HyunBi 
+* amazing feedback to the indivisual people by general evaluator
 
 ### Table Topic Session
 * Myth is as good as mild
