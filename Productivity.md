@@ -1,3 +1,6 @@
+* [실리콘밸리 수평적 조직이 문제를 해결하는 방법](https://medium.com/@firstlove0/%EC%8B%A4%EB%A6%AC%EC%BD%98%EB%B0%B8%EB%A6%AC-%EC%88%98%ED%8F%89%EC%A0%81-%EC%A1%B0%EC%A7%81%EC%9D%B4-%EB%AC%B8%EC%A0%9C%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-d3204ce1b9)<2020-08-03>
+> "Hoseock: " 어떤 문제를 맛닥뜨렸을 때, 이걸 해결 하는 방법은 다앙할 수 있다. 근본 원인을 찾고 거기서 문제점을 제거 하던가, 증상을 없애던가, 우선 증상을 없애 빠르게 시장 대응을 하고 시간을 들여 근본적인 해결책을 적용한 후에, 재발방지 대책까지 완료 한다면? 내가 어떤 일을 할 때, 어떻게 하는게 생산적인 방법인지 고민해 보고 가자.
+ 
 * [Brain Writing](https://www.mindtools.com/pages/article/newCT_86.htm)
 > "Hoseock: " Brainstorming has been used widespread for collecting ideas from many people. However, it also have something to over come, for example, if there is loud speaker in brainstorming session, it open ends up like having a few idea from those people who talk a lot. and Brain writing technique is preventing those weakness. Good to have a look
 
