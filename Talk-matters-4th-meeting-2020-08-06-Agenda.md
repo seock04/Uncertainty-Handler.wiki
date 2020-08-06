@@ -9,7 +9,7 @@
 
 
 ## Featured Topic - Hoseock (20 min)
-* []()
+* [Hydrogen Energy Strategy of EU](https://ec.europa.eu/energy/topics/energy-system-integration/hydrogen_en)
 
 ### Words
 * quaffed - 벌컥벌컥 마시다
