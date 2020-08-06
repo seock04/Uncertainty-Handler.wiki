@@ -1,11 +1,17 @@
 ## News Briefing, Domestic issue - Sunny (20 min)
 * [Galaxy Note 20, Z Fold 2 unveiled at first-ever online Galaxy Unpacked show](https://www.thejakartapost.com/life/2020/08/06/galaxy-note-20-z-fold-2-unveiled-at-first-ever-online-galaxy-unpacked-show.html)
 * [Paid advertisement controversy rattles Korean YouTube industry](http://www.koreaherald.com/view.php?ud=20200805000710)
+* Questions
+  * What was so much attractive in new unpack of Samsung Electronics?
+  * Why Paid advertisement in youtube is issue? 
 
 
 ## World News - Yongil(20 min)
 * [Amazon CEO Jeff Bezos sells around $3 billion in Amazon stock](https://www.geekwire.com/2020/amazon-ceo-jeff-bezos-sells-around-3-billion-amazon-stock/)
 * [Satellite Images show aftermath of beirut blast](https://www.npr.org/2020/08/05/899299228/satellite-images-show-aftermath-of-beirut-blast)
+* Questions
+  * What's the purpose of selling stock by Jeff Bezos?
+  * can anyone tell me about where is beirut and what is happening now?
 
 
 ## Featured Topic - Hoseock (20 min)
