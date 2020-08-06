@@ -3,12 +3,12 @@
 * [Paid advertisement controversy rattles Korean YouTube industry](http://www.koreaherald.com/view.php?ud=20200805000710)
 
 
-## World News - (20 min)
+## World News - Yongil(20 min)
 * [Amazon CEO Jeff Bezos sells around $3 billion in Amazon stock](https://www.geekwire.com/2020/amazon-ceo-jeff-bezos-sells-around-3-billion-amazon-stock/)
 * [Satellite Images show aftermath of beirut blast](https://www.npr.org/2020/08/05/899299228/satellite-images-show-aftermath-of-beirut-blast)
 
 
-## Featured Topic - (20 min)
+## Featured Topic - Hoseock (20 min)
 * []()
 
 ### Words
