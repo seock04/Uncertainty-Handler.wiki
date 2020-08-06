@@ -20,6 +20,7 @@ if you are interested in being connected with people and understand them more. W
   * 1 Host, 2~3 Session Leader, 2 ~ 3 Guests
 
 ## Topic
+* [Talk matters 4th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/2020-08-06-Talk-matters-4th-meeting)<2020-08-06>
 * [Talk matters 3rd meeting](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matters-3rd-meeting%22-2020-07-30-Agenda)<2020-07-30>
 * [Talk matters 2nd meeting](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matters-2nd-meeting%22-2020-07-21-Agenda)<2020-07-21>
 * [Talk matters 1st meeting]<2020-07-14>
