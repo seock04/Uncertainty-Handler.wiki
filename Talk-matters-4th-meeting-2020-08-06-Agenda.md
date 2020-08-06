@@ -12,3 +12,5 @@
 * []()
 
 ### Words
+* quaffed - 벌컥벌컥 마시다
+* “Hang Out With Yoo” - 놀면 머하니 영문 제목
