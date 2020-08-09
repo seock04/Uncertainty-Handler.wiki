@@ -1,5 +1,8 @@
 ## This page is for the Effective Cooperation.
 ## 여기는 효과적인 협업을 하기 위한 여러가지 정보들을 제공하기 위함 입니다.
+*[수평적인 조직문화의 환상과 현실](https://brunch.co.kr/@supims/362?fbclid=IwAR3ogUXIDOBc_GaMPZgKgRzKrgKeoubDWRJI4S2tn72SLT8t90F35OXWqZw)<2020-08-09>
+> "Hoseock: " 수평적인 문화의 특징은 업무를 하면서 필요한 스킬들을 상사가 부하에게 배우고, 부하는 상사에게 배우는 형태로 흐르는게 맞다. 특정 업무에 대해서는 상사가 의사결정을 하는 것이 아니라, 해당 업무를 수행하고 있는 '직원'이 해당 중요 의사결정 과정에 핵심적인 인사이트나 경험이나 기술을 가지고 한다.
+
 * [변화하는 조직과 변하지 않는 조직, 무엇이 차이를 만들까?](https://hrbulletin.net/organizational-change/%EB%B3%80%ED%99%94%ED%95%98%EB%8A%94-%EC%A1%B0%EC%A7%81%EA%B3%BC-%EB%B3%80%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%A1%B0%EC%A7%81-%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%B0%A8%EC%9D%B4%EB%A5%BC-%EB%A7%8C/)<2020-06-26>
 > "Hoseock: " 상호 인터랙션이 있는 경우 변화(성장) 하는 조직이 될 가능성이 높고, 일방적인 위에서의 지시, 피드백 없음의 경우는 변화가 없다.
 
