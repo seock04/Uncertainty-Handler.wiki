@@ -5,7 +5,7 @@
 
 
 ## Featured Topic - Hoseock (20 min)
-* [Hydrogen Energy Strategy of EU](https://ec.europa.eu/energy/topics/energy-system-integration/hydrogen_en)
+* [Hydrogen Energy Strategy of EU Cont.](https://ec.europa.eu/energy/topics/energy-system-integration/hydrogen_en)
 * Cancel Culture
   * [Is our cancel culture killing free speech?](https://www.seattletimes.com/opinion/is-our-cancel-culture-killing-free-speech/)
   * [Everywhere And Nowhere: The Many Layers of 'Cancel Culture'](https://www.voanews.com/arts-culture/everywhere-and-nowhere-many-layers-cancel-culture)
