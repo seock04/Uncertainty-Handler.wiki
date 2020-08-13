@@ -1,7 +1,15 @@
-## News Briefing, Domestic issue - (20 min)
+## News Briefing, Domestic issue - Yongil(20 min)
+Join us the meeting for the news briefing domestic issue, Heejin thank you for joining us today. 
 
+* [Whirpool requests extension of safeguard against Samsung, LG](http://www.koreaherald.com/view.php?ud=20200813000557)
+* [S. Korea tops OECD’s growth rate forecast for 2020](http://www.koreaherald.com/view.php?ud=20200811000764)
 
-## World News - (20 min)
+## World News - Heejin(20 min)
+for the world news today, here we have Heejin. Hello Heejin.
+
+* [The Russian whistleblower risking it all to expose the scale of an Arctic oil spill catastrophe](https://edition.cnn.com/2020/07/10/europe/arctic-oil-spill-russia-whistleblower-intl/index.html)
+* [Lebanon's economy was already in crisis. Then the blast hit Beirut](https://edition.cnn.com/2020/08/06/economy/lebanon-economy-beirut-blast-imf/index.html)
+
 
 ## Featured Topic - Hoseock (20 min)
 * [Hydrogen Energy Strategy of EU Cont.](https://ec.europa.eu/energy/topics/energy-system-integration/hydrogen_en)
