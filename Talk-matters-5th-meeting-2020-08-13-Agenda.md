@@ -5,7 +5,7 @@ Join us the meeting for the news briefing domestic issue, Heejin thank you for j
 * [S. Korea tops OECD’s growth rate forecast for 2020](http://www.koreaherald.com/view.php?ud=20200811000764)
 
 ## World News - Heejin(20 min)
-for the world news today, here we have Heejin. Hello Heejin.
+for the world news today, here we have Heejin. Hello Heejin. Good to have you
 
 * [The Russian whistleblower risking it all to expose the scale of an Arctic oil spill catastrophe](https://edition.cnn.com/2020/07/10/europe/arctic-oil-spill-russia-whistleblower-intl/index.html)
 * [Lebanon's economy was already in crisis. Then the blast hit Beirut](https://edition.cnn.com/2020/08/06/economy/lebanon-economy-beirut-blast-imf/index.html)
