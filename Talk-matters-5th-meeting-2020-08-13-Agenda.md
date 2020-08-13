@@ -5,9 +5,9 @@
 
 ## Featured Topic - Hoseock (20 min)
 * [Hydrogen Energy Strategy of EU Cont.](https://ec.europa.eu/energy/topics/energy-system-integration/hydrogen_en)
-> Key Messages: One potential solution is to convert renewable energy sources into hydrogen, as the processed hydrogen provides high-grade heat that can be used in transport as fuels, in industries as material and in agriculture for fertilisers. 
-> The storage potential of hydrogen is particularly beneficial for power grids, as hydrogen allows for renewable energy sources to be kept, not only in large quantities, but also for long periods.
-> Plan 2024 -> 25~30 -> 2030
+> <br> Key Messages: One potential solution is to convert renewable energy sources into hydrogen, as the processed hydrogen provides high-grade heat that can be used in transport as fuels, in industries as material and in agriculture for fertilisers. 
+> <br> The storage potential of hydrogen is particularly beneficial for power grids, as hydrogen allows for renewable energy sources to be kept, not only in large quantities, but also for long periods.
+> <br> Plan 2024 -> 25~30 -> 2030
 * Cancel Culture
   * [Is our cancel culture killing free speech?](https://www.seattletimes.com/opinion/is-our-cancel-culture-killing-free-speech/)
   * [Everywhere And Nowhere: The Many Layers of 'Cancel Culture'](https://www.voanews.com/arts-culture/everywhere-and-nowhere-many-layers-cancel-culture)
