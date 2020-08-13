@@ -9,7 +9,6 @@
 > <P> The storage potential of hydrogen is particularly beneficial for power grids, as hydrogen allows for renewable energy sources to be kept, not only in large quantities, but also for long periods.
 > <P> Plan 2024 -> 25~30 -> 2030
 * Cancel Culture
-  * [Is our cancel culture killing free speech?](https://www.seattletimes.com/opinion/is-our-cancel-culture-killing-free-speech/)
   * [Everywhere And Nowhere: The Many Layers of 'Cancel Culture'](https://www.voanews.com/arts-culture/everywhere-and-nowhere-many-layers-cancel-culture)
   * [What is ‘cancel culture’? J.K. Rowling controversy leaves writers, scholars debating](https://www.miamiherald.com/news/nation-world/national/article244082037.html)
 
@@ -23,5 +22,5 @@
 - decouples energy production from usage in both location and time
 - factsheet: 자료표
 - combustible fuels: 가연성 연료(화석연료)
-
+- glorified: 미화된
 
