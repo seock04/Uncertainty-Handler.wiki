@@ -9,8 +9,16 @@
 > <P> The storage potential of hydrogen is particularly beneficial for power grids, as hydrogen allows for renewable energy sources to be kept, not only in large quantities, but also for long periods.
 > <P> Plan 2024 -> 25~30 -> 2030
 * Cancel Culture
-  * [Everywhere And Nowhere: The Many Layers of 'Cancel Culture'](https://www.voanews.com/arts-culture/everywhere-and-nowhere-many-layers-cancel-culture)
-  * [What is ‘cancel culture’? J.K. Rowling controversy leaves writers, scholars debating](https://www.miamiherald.com/news/nation-world/national/article244082037.html)
+  * [Definition of Cancel Culture](https://www.dictionary.com/e/pop-culture/cancel-culture/#:~:text=Cancel%20culture%20refers%20to%20the,the%20form%20of%20group%20shaming.)
+> Cancel culture started trending again in 2020 amid increased awareness of and opposition to racial injustice following the protests sparked by the killing of George Floyd. Discussion of cancel culture flared up in the mainstream media after the publication of a letter criticizing cancel culture in Harper’s Magazine and President Donald Trump compared cancel culture to totalitarianism.
+
+  * Discussion Points
+    * What are the example of Cancel Culture?
+    * Is it bad? or Good? Why?
+    * is cancel culture harming the freedom of speech?
+    * Why do you think it happens and where will it goes?
+    * In recent days, there are some critics saying that people were becoming too keen to ruin lives over mistakes made many years ago. How do you think?
+
 
 ### Words
 - accounts for : 처리하다
@@ -23,4 +31,7 @@
 - factsheet: 자료표
 - combustible fuels: 가연성 연료(화석연료)
 - glorified: 미화된
+- boycotting
+- backlash: 반발
+
 
