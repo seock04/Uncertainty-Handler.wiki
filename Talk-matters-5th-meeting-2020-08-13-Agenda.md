@@ -8,8 +8,7 @@
 > <P> Key Messages: One potential solution is to convert renewable energy sources into hydrogen, as the processed hydrogen provides high-grade heat that can be used in transport as fuels, in industries as material and in agriculture for fertilisers. 
 > <P> The storage potential of hydrogen is particularly beneficial for power grids, as hydrogen allows for renewable energy sources to be kept, not only in large quantities, but also for long periods.
 > <P> Plan 2024 -> 25~30 -> 2030
-* Cancel Culture
-  * [Definition of Cancel Culture](https://www.dictionary.com/e/pop-culture/cancel-culture/#:~:text=Cancel%20culture%20refers%20to%20the,the%20form%20of%20group%20shaming.)
+* [Cancel Culture](https://www.dictionary.com/e/pop-culture/cancel-culture/#:~:text=Cancel%20culture%20refers%20to%20the,the%20form%20of%20group%20shaming.)
 > Cancel culture started trending again in 2020 amid increased awareness of and opposition to racial injustice following the protests sparked by the killing of George Floyd. Discussion of cancel culture flared up in the mainstream media after the publication of a letter criticizing cancel culture in Harper’s Magazine and President Donald Trump compared cancel culture to totalitarianism.
 
   * Discussion Points
