@@ -6,7 +6,7 @@
 * [Education Materials](https://github.com/seock04/Uncertainty-Handler/wiki/Education-Materials)
 * [Area Visit Summary](https://bit.ly/adclubvisit)
 * [Self Introduction intro](https://github.com/seock04/Uncertainty-Handler/wiki/beginning-of-self-introduction-as-area-director)
-* [Guide document]()
+* [Guide document](https://github.com/seock04/Uncertainty-Handler/wiki/Guide-Documents)
 
 
 ## My Pathway
