@@ -1,4 +1,4 @@
-This page is to record the history of "Talk matters - Tuesday with Hoseock", the online discussion meeting.
+This page is to record the history of "Talk matters - Thursday with Hoseock", the online talk show.
 
 Brand name of this online discussion meeting is "Talk matters"
 > **We talk about the world, local, people, and life.**
