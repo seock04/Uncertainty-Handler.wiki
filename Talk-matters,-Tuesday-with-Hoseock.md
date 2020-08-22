@@ -1,7 +1,7 @@
 This page is to record the history of "Talk matters - Tuesday with Hoseock", the online discussion meeting.
 
 Brand name of this online discussion meeting is "Talk matters"
-> **We talk about the world, locals, people, and life.**
+> **We talk about the world, local, people, and life.**
 
 
 ## Meeting Agenda
