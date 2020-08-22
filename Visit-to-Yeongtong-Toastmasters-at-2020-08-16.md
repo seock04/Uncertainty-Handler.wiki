@@ -1,5 +1,5 @@
 ### Good points
-Participants: 15 members join the meeting
+Participants: 15 members join the meeting <br>
 Hybrid type meeting: online and offline mixed(3 members in offline and others linked as online participants)
 
 ### Table Topic Session
