@@ -47,3 +47,45 @@ Host: Hoseock
 * line of credit - 여신한도(가능 대출의 한도)
 * attributable to- ~가 원인인
 * surge - 밀려들다, 치밀어 오름
+* Kamala Harris - "black and south asian woman" candidate of major party's vice president
+* inclusivity
+* divisiveness
+* vilified 
+* excoriated
+* racism and xenophobia
+* George Floyd - ??
+* "none of us are free until all of us are free"
+* grievances
+* sowed
+* plainly
+* excoriated
+* unleashed
+* blistering
+* preemptive
+* grassroots
+* suburban
+* subtle
+* indulged
+* contentious 
+* culminating
+* firsthand
+* communist regime
+* State Department 
+* erode 
+* undermined
+* harsh national security laws
+* pro-democracy movement
+* executive order 
+* reciprocal tax exemptions
+* underscore
+* Hong Kong Chief Executive Carrie Lam ?? 
+* police force commissioner
+* cashew
+* Goa
+* distillers
+* froth
+* thrice
+* Having said this
+* smelt 
+* intoxicating
+* zing
