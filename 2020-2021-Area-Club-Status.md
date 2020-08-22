@@ -15,12 +15,13 @@
   * Visited at: [July 28th](https://github.com/seock04/Uncertainty-Handler/wiki/2020-July-28th-Osan-Toastmasters-meeting)
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
+  * They stop gathering since social distancing level become 2nd since 2020 8 20
   * [Facebook](https://www.facebook.com/OsanABMustangMumblers/)
   * Venue: Osan Air Base USO Community Center (Zoom Account Needed: NO)
   * Time: Every Tuesday(11:30 - 12:30) and Friday(17:30 - 18:30)
   * President: Anthony Espinoza(should be able to find him from facebook district 93)
   * VPE: Marvin(WireDWG) 단톡방 참여중
-  * Visiting Plan: 
+
 
 * [Yeongtong Toastmasters](https://www.toastmasters.org/Find-a-Club/04190187-yeongtong-toastmasters)
   * [Facebook](https://www.facebook.com/YTTMsuwon)
