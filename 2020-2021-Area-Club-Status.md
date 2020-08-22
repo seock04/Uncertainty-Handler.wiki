@@ -4,7 +4,7 @@
   * President: Nare Ha 단톡방 참여중
   * VPE: Ron Lee 단톡방 참여중
   * Visiting Plan: Almost Every Week
-  * Visited at: July 18th, 25th, August 8th, 15th, 22th
+  * Visited at: July 18th, 25th, August 8th, 15th, 22nd
 
 * [Osan(Life's Good) Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
