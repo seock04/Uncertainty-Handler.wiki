@@ -6,7 +6,7 @@
   * Visiting Plan: Almost Every Week
   * Visted at: July 18th, 25th
 
-* [Osan Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
+* [Osan(Life's Good) Toastmasters](https://www.toastmasters.org/Find-a-Club/01977909-osan-toastmasters)
   * [Website](https://osan.toastmastersclubs.org/)
   * Time and Venue: every Tuesday 8:30 pm online (Zoom Account Needed: YES)
   * President: 이오성 Rebecca 단톡방 참여중
@@ -34,7 +34,7 @@
   * Secretary: Sojung
   * Sergent and arms: Hanseok
   * Visiting Plan: August 9th, September 13th, October 11th, November 8th, December 13th
-  * Visited at: [August 16th]()
+  * Visited at: [August 16th](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Yeongtong-Toastmasters-at-2020-08-16)
    
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
