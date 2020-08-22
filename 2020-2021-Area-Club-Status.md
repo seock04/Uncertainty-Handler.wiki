@@ -34,7 +34,7 @@
   * Secretary: Sojung
   * Sergent and arms: Hanseok
   * Visiting Plan: August 9th, September 13th, October 11th, November 8th, December 13th
-
+  * Visited at: [August 16th]()
    
 * [Cheonan Toastmasters](https://www.toastmasters.org/Find-a-Club/06051735-cheonan-toastmasters)
   * [Meetup](https://www.meetup.com/ko-KR/Cheonan-Toastmasters/)
