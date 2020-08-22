@@ -14,4 +14,36 @@ Host: Hoseock
 * [Feni in Goa, Advanced Guide](https://www.thegoavilla.com/goa/info/feni.html)
 
 ### Words
-
+* scramble - 재빨리 움직이다, 허둥지둥 해내다
+* further infections 
+* preventive measure
+* quarantine measures
+* take a toll on - ~에 피해를 가져오다
+* economic downturn - 경기 침체
+* equates - ~와 같다
+* one one's toe - 정신을 바짝 차리다
+* recuperate - 회복하다
+* incur - 발생시키다, 초래하다
+* production shutdown 
+* disinfection measures 
+* premises - 부지, 구내
+* quarantine efforts
+* company quarantine regulations
+* abide by - ~를 따르다, 준수하다, 지키다 
+* re-instantiate - 다시 예시하다
+* indefinitely - 무기한으로
+* metropolis
+* toughen the social distancing rules 
+* in-store social distance measures
+* meagre - 빈약한, 변변찮은
+* work from home polices
+* aggregate - 합계 총액
+* all time high - 사상 최고치
+* spree - 흥청망청하기, 흥청거리기
+* buying spree - 사재기
+* According to data released by the central bank
+* balance of household debt(가계부채)
+* Of note - 중요한, 아주 흥미로운
+* line of credit - 여신한도(가능 대출의 한도)
+* attributable to- ~가 원인인
+* surge - 밀려들다, 치밀어 오름
