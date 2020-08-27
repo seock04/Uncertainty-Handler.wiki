@@ -1,5 +1,5 @@
 ## Opening 
-> Comments <br>
+> Comments <p>
 > Do you feel safe now? well, since 15th  of October, it's been doubling the confirmed cases of covid19 patients in Korea. it was 100 at the beginning, and 200 until last week, but now it's more than 400 people.
 > I know it's not the end of world as we all know that There are dozens of countries where they have more than 5000 confirmed cases daily. but we never know what will happen in the future right? so, let's try to be cautious for the future. 
 
