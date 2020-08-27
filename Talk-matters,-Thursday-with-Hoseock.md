@@ -5,6 +5,7 @@ Brand name of this online discussion meeting is "Talk matters"
 
 
 ## Meeting Agenda
+* [Talk matters 7th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-6th-meeting-2020-09-03-Agenda)<2020-09-03>
 * [Talk matters 6th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-6th-meeting-2020-08-27-Agenda)<2020-08-27>
 * [Talk matters 5th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-5th-meeting-2020-08-13-Agenda)<2020-08-13>
 * [Talk matters 4th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-4th-meeting-2020-08-06-Agenda)<2020-08-06>
