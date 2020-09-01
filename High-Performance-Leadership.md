@@ -6,7 +6,7 @@
 * Nare, Kyungtae, Sunny
 
 ### Goal
-* Make Online Talk show format and guideline of each role for English Learner so that everyone who want to start online talk show can use in the future.
+* Make Online Talk show platform for English learner for those who want to improve their presentation and discussion facilitation skills together with leadership.
 * Set a "brand", "objective", "purpose", as well as specific guide line for online talk show ["Talk Matters"](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters,-Thursday-with-Hoseock)
 * Having online talk show every week for 10 times reporting world/Korean news as well as featured topic which is highlighted and focused during that time.
 * 10 Meetings with total 50 topics(20 Korean news, 20 World news, 10 Featured topic) will be covered in this project.
