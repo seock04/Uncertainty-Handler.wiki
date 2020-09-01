@@ -13,3 +13,6 @@
 
 ### Team Members
 Nare, Alvina, Sunny, Yongil, Kyungtae
+
+### Guidance Committee Meeting Minutes
+* [EC-Level5 Guidance Committee meeting minutes](https://github.com/seock04/Uncertainty-Handler/wiki/EC-Level5-Guidance-Committee-meeting-minutes---2020-09-01)<2020-09-01>
