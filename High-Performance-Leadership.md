@@ -4,13 +4,15 @@
 > <br> Resulting in having self confidence as well as the growth of self leadership for the future work.
 
 ### Guidance Committee Members
-* [Not Confirmed Yet] 
+* Nare, Kyungtae, Sunny
 
 ### Goal
-* Having online talk show every week for 10 times discussing about world/Korean issues as well as featured topic which is highlighted and focused during that time.
+* Make Online Talk show format and guideline for each role for English Learner so that everyone who want to start online talk show can use in the future.
+* Having online talk show every week for 10 times reporting world/Korean news as well as featured topic which is highlighted and focused during that time.
 * Meeting Brand is called [Talk Matters](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters,-Thursday-with-Hoseock)
 * 10 Meetings with total 50 topics(20 Korean news, 20 World news, 10 Featured topic) will be covered in this project.
 * Improve the talk show hosting skill, discussion facilitator skills and issue reporting skills 
+
 
 ### Team Members
 Nare, Alvina, Sunny, Yongil, Kyungtae
