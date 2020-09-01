@@ -12,7 +12,7 @@
 ## My Pathway
 * [Project - Effective Coaching](https://github.com/seock04/Uncertainty-Handler/tree/master/Toastmasters/Pathway)
   * Level 5:
-    * [High Performance Leadership](https://github.com/seock04/Uncertainty-Handler/wiki/High-Performance-Leadership)
+    * [High Performance Leadership](https://github.com/seock04/Uncertainty-Handler/wiki/%5BEffective-Coaching%5D--High-Performance-Leadership)
       * [Talk Matters](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters,-Thursday-with-Hoseock)
   * Level 4 - [Manage Online Meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Pathway-Level-4---Manage-Online-Meetings)
     * [Speech Draft](https://www.evernote.com/shard/s290/sh/b65b5d53-62fe-5c24-6dbb-c2239126f7a9/a12e416ca8b0e0f872dcfbbdd837e30b)
