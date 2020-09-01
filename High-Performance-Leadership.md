@@ -1,6 +1,6 @@
 ### Vision
 > We are living in a world where so many complicated issues are consistently happening. However what we know is very little and and narrow as we only focus on what we need to do for the daily life.
-> <p> So, my vision in this project is, through out the online talk show platform, we learn how to cooperate for the better understanding of the society and the world, where our meaning of the life exist.
+> <p> My vision in this project is, through out the online talk show platform, we learn how to cooperate for the better understanding of the society and the world, where our meaning of the life exist.
 
 ### Guidance Committee Members
 * Nare, Kyungtae, Sunny
