@@ -37,8 +37,8 @@
 ## How to conduct the show?
   * Host, Reporter, Participants, Guests
   * Reporter will share the news and facts, while the host will coordinate the meeting
-  * Participants/Guests/Host will ask questions regarding the news and Reporter/Host will answer to it
-  * Reporter for one session will be participants in others and join the debate to the featured topic
+  * Participants/Guests/Host will leave questions in messenger regarding the news and Reporter/Host will answer to it after the report
+  * Reporter for one session will be participants in others and every one is encouraged to raise question instantly or argue with others in the featured topic
 
 ## How many members are adequate?
   * 1 Host, 2~3 Session Leaders, 2 ~ 3 Guests
