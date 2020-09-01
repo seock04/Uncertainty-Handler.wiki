@@ -1,8 +1,12 @@
 This page is to record the history of "Talk matters - Thursday with Hoseock", the online talk show.
 
-Brand name of this online discussion meeting is "Talk matters"
+**"Talk matters"**
 > **We talk about the world, local, people, and life.**
 
+## Purpose of this show
+* All the participants understand what skill we need to summarize the news and find the story behind it and share it as presenter.
+* Host will have chance to learn how to conduct talk show and discussion meeting with various different reporters.
+* All the participants will become more familiar to the English vocabulary and jargon or expression that are fresh and new in many different category 
 
 ## Meeting Agenda
 * [Talk matters 7th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-7th-meeting-2020-09-03-Agenda)<2020-09-03>
@@ -18,12 +22,21 @@ Brand name of this online discussion meeting is "Talk matters"
   * News Briefing, Korean issues - 20 min 
   * World News (US, Europe, Asia, India etc) - 20 min
   * Featured Topic - 20 min
+
+## What we do in session?
+  * News Briefing and World News is reporter centered session, in this session, we will learn the latest issues happening around us and world and learn what is new vocabulary or jargon that are used. by doing so, Reporters can learn the skills to present what's important thing among the story and practice how to deliver the core value and story behind the news.
+
+  * Featured Topic is discussion based session, session master will prepare the topic that are informative or debatable issue. In this session, host will coordinate to give more chance to people asking question to session master or raise argument if necessary. All people member can voice up their opinion.
+
+  * Host will practice how to start show/session, and coordinate and facilitate the show. 
+
 ## How to conduct the show?
   * Host, Reporter, Participants, Guests
   * Reporter will share the news and facts, while the host will coordinate the meeting
   * Participants/Guests/Host will ask questions regarding the news and Reporter/Host will answer to it
   * Reporter for one session will be participants in others and join the debate to the featured topic
-* How many members are adequate?
+
+## How many members are adequate?
   * 1 Host, 2~3 Session Leaders, 2 ~ 3 Guests
 
 
