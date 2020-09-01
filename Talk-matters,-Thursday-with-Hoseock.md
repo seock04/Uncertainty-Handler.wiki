@@ -1,12 +1,16 @@
-This page is to record the history of "Talk matters - Thursday with Hoseock", the online talk show.
+"Talk matters - Thursday with Hoseock", the online talk show.
 
 **"Talk matters"**
-> **We talk about the world, local, people, and life.**
+> **We talk about the world, local, people, and life for the meaning of life**
+
+## Objectives
+* We learn how to cooperate for the better understanding of the society and the world, where our meaning of the life exist.
 
 ## Purpose of this show
-* All the participants understand what skill we need to summarize the news and find the story behind it and share it as presenter.
-* Host will have chance to learn how to conduct talk show and discussion meeting with various different reporters.
-* All the participants will become more familiar to the English vocabulary and jargon or expression that are fresh and new in many different category 
+* The reporter learns what skill they need to summarize the news and find the story behind it and share it as presenter.
+* The host learns how to conduct talk show and discussion meeting with various different reporters and guests.
+* The participants and guests become more familiar to the English vocabulary, jargon or expression that are fresh and new in many different category 
+* Everyone can practice what is "proactive response" and "how to give constructive feedback" to each other. 
 
 ## Meeting Agenda
 * [Talk matters 7th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-7th-meeting-2020-09-03-Agenda)<2020-09-03>
@@ -40,4 +44,8 @@ This page is to record the history of "Talk matters - Thursday with Hoseock", th
   * 1 Host, 2~3 Session Leaders, 2 ~ 3 Guests
 
 
-
+## Guide for each role
+  * [Host]()
+  * [Reporter]()
+  * [Featured Topic Master]()
+  * [Guest]()
