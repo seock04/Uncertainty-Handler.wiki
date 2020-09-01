@@ -4,7 +4,7 @@
 > **We talk about the world, local, people, and life for the meaning of life**
 
 ## Objectives
-* We learn how to cooperate for the better understanding of the society and the world, where our meaning of the life exist.
+* We learn how to cooperate for the better understanding of the society and the world, where meaning of the life exist.
 
 ## Purpose of this show
 * The reporter learns what skill they need to summarize the news and find the story behind it and share it as presenter.
