@@ -26,7 +26,7 @@ This page is to record the history of "Talk matters - Thursday with Hoseock", th
 ## What we do in session?
   * News Briefing and World News is reporter centered session, in this session, we will learn the latest issues happening around us and world and learn what is new vocabulary or jargon that are used. by doing so, Reporters can learn the skills to present what's important thing among the story and practice how to deliver the core value and story behind the news.
 
-  * Featured Topic is discussion based session, session master will prepare the topic that are informative or debatable issue. In this session, host will coordinate to give more chance to people asking question to session master or raise argument if necessary. All people member can voice up their opinion.
+  * Featured Topic is discussion based session, session master will prepare the topic that are informative or debatable issue. In this session, host will coordinate to give more chance to people asking question to session master or raise argument if necessary. Everyone can voice up their opinion.
 
   * Host will practice how to start show/session, and coordinate and facilitate the show. 
 
