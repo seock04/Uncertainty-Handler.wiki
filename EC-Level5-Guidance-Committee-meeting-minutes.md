@@ -10,4 +10,5 @@ Details
   * I will make guide line, written script for clear purpose of each session and introduce in speech of SOTM regular meeting as well as written guide line for others (hoseock)
 * time rescheduling may required if featured topic is for discussion(for example news briefing and world news for 30 min and featured topic for 30 min)
   * 15 min for each news session maybe short, let's try it and see if it works, I will adjust during the show based on result.
+  * for news sessions, Reporter is the major role, and instead of asking question to guest, host will ask guest to leave question in messenger chat room to ask question to the reporter and answer 1 or 2 during this session to use the time more effectively.
   
