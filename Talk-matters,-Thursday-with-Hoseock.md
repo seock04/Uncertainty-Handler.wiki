@@ -32,7 +32,7 @@
 
   * Featured Topic is discussion based session, session master will prepare the topic that are informative or debatable issue. In this session, host will coordinate to give more chance to people asking question to session master or raise argument if necessary. Everyone can voice up their opinion.
 
-  * Host will practice how to start show/session, and coordinate and facilitate the show. 
+  * Host will start, mediate, coordinate and facilitate overall show with others. 
 
 ## How to conduct the show?
   * Host, Reporter, Participants, Guests
