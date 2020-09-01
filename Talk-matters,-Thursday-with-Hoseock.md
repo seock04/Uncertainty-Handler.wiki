@@ -28,7 +28,7 @@
   * Featured Topic - 20 min
 
 ## What we do in session?
-  * News Briefing and World News is reporter centered session, in this session, we will learn the latest issues happening around us and world and learn what is new vocabulary or jargon that are used. by doing so, Reporters can learn the skills to present what's important thing among the story and practice how to deliver the core value and story behind the news.
+  * News Briefing and World News is reporter centered session, in this session, we will learn the latest issues happening around us and world and learn what is new vocabulary or jargon that are used. by doing so, Reporters can learn the skills to present what's important thing among the story and practice how to deliver the core value and story behind the news. While Guest can leave the questions in messenger to get answer at the end of each session.
 
   * Featured Topic is discussion based session, session master will prepare the topic that are informative or debatable issue. In this session, host will coordinate to give more chance to people asking question to session master or raise argument if necessary. Everyone can voice up their opinion.
 
