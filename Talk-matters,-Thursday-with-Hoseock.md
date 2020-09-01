@@ -41,7 +41,7 @@
   * Reporter for one session will be participants in others and every one is encouraged to raise question instantly or argue with others in the featured topic
 
 ## How many members are adequate?
-  * 1 Host, 2~3 Session Leaders, 2 ~ 3 Guests
+  * 1 Host,  2 Reporter, 1 Featured Topic Master, More Guests
 
 
 ## Guide for each role
