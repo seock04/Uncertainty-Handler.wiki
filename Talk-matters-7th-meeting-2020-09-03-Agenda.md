@@ -12,3 +12,6 @@ Host: Hoseock
 * []()
 * []()
 ### Words
+* vote rigging - 투표 조작
+* Alexander Lukashenko - The current president who has been in power for 26 years
+* Svetlana Tikhanovskaya - candidate for the president but failed but refuse to accept the result, saying vote was rigged
