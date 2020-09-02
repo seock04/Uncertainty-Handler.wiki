@@ -6,7 +6,7 @@ Host: Hoseock
 * []()
 * []()
 ## World News - Alvina (20 min)
-* []()
+* [Belarus riot police attack and arrest students](https://www.bbc.com/news/av/world-53992046)
 * []()
 ## Featured Topic - Kyungtae(20 min)
 * []()
