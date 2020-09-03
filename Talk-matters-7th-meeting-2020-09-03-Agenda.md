@@ -11,7 +11,7 @@ Host: Hoseock
 * [Australia in first recession for nearly 30 years](https://www.bbc.com/news/business-53994318)
 
 ## Featured Topic - Hoseock(23 min)
-* Psychological impact of remote study and  
+* Psychological impact of 
   * [Remote study](https://www.researchgate.net/publication/305995650_Psychological_Impact_of_Distance_Education_Technologies_in_Student's_Personal_Development)
   * [Increased non-face-to-face interaction](https://www.sciencedirect.com/topics/psychology/face-to-face-interaction)
   
