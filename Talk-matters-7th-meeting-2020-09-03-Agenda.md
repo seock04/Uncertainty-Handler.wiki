@@ -2,16 +2,19 @@
 > Comments <p>
 Host: Hoseock
 
-## News Briefing, Domestic issue - Heejin (20 min)
+## News Briefing, Domestic issue - Heejin (16 min)
 * [Stronger ad rules begin for social media stars in korea](http://www.koreaherald.com/view.php?ud=20200831000736)
 * [[News Focus] Semiconductor industry back in conservative mode](http://www.koreaherald.com/view.php?ud=20200831000374#:~:text=%5BNews%20Focus%5D%20Semiconductor%20industry%20back%20in%20conservative%20mode&text=After%20successfully%20bolstering%20the%20supply,according%20to%20industry%20sources%20Monday.)
 
-## World News - Alvina (20 min)
+## World News - Alvina (16 min)
 * [Belarus riot police attack and arrest students](https://www.bbc.com/news/av/world-53992046)
 * [Australia in first recession for nearly 30 years](https://www.bbc.com/news/business-53994318)
 
-## Featured Topic - Kyungtae(20 min)
+## Featured Topic - Kyungtae(23 min)
 * [What our children need to learn to live in 2050?](https://drive.google.com/file/d/1FP6RmlQE_19j8nzuNI_-qpknVV62tD9R/view?usp=sharing)
+
+## Evaluation Session - Hoseock(5 min)
+* over all evaluation of the meeting
 
 ### Words
 * Fair Trade Commission - 공정위
