@@ -50,3 +50,8 @@ Host: Hoseock
 * pinch
 * economic stimulus
 * downturns - 하강 침체
+* Expenditure - 지출
+* Deficit - 적자
+* Surplus - 흑자
+* Debt - 빚
+* Debt GDP ratio
