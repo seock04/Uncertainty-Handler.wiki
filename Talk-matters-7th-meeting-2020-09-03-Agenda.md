@@ -62,3 +62,4 @@ Host: Hoseock
 * Debt - 빚
 * Debt GDP ratio
 * Remedy - 처방전
+* detrimental - 해로운
