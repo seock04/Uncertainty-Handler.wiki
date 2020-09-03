@@ -19,7 +19,8 @@ Host: Hoseock
     * What's bad? fewer resources, support
     * having trouble handling anger or emotion, what we should do? acknowledge the fact and the circumstances, ask for help.
     * How to handle anxiety?, shout out more, sleep schedule is mess,
-    * Is little social interaction effect a lot on adolescent? how?(decrease brain development in learning) 
+    * Is little social interaction effect a lot on adolescent? how?(decrease brain development in learning)
+    * abusive relationship in family can harm the life of people even further
     
 
 ## Evaluation Session - Hoseock(5 min)
@@ -64,3 +65,4 @@ Host: Hoseock
 * Remedy - 처방전
 * detrimental - 해로운
 * vitalize
+* abusive relationship - 학대 관계
