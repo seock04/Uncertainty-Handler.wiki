@@ -66,3 +66,4 @@ Host: Hoseock
 * detrimental - 해로운
 * vitalize
 * abusive relationship - 학대 관계
+* empathize - 공감하다
