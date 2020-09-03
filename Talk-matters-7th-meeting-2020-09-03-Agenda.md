@@ -22,7 +22,7 @@ Host: Hoseock
     * Is little social interaction effect a lot on adolescent? how?(decrease brain development in learning)
     * abusive relationship in family can harm the life of people even further
     * Family members are not the mind reader
-    * addiction to the digital items or online game, so they can not even sleep, and feeling rusty due to the distance from other people and no empathy they can get
+    * for the addiction to the digital items or online game, so they can not even sleep, and feeling rusty due to the distance from other people and no empathy they can get, what are the relaxation technique that we can use?
 
 ## Evaluation Session - Hoseock(5 min)
 * over all evaluation of the meeting
