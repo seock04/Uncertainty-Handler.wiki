@@ -51,7 +51,7 @@
 
 
 ## Guide for each role
-  * [Host]()
+  * [Host](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matter%22--Guide-book-of-the-Role-for-The-Host)
   * [Reporter]()
   * [Featured Topic Master]()
   * [Show Evaluator]()
