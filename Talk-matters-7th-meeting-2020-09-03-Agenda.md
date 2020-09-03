@@ -18,11 +18,11 @@ Host: Hoseock
     * What's good? No bullying or social exclusion.
     * What's bad? fewer resources, support
     * having trouble handling anger or emotion, what we should do? acknowledge the fact and the circumstances, ask for help.
-    * How to handle anxiety?, shout out more, sleep schedule is mess,
+    * How to handle anxiety?, shout out more, sleep schedule is messy,
     * Is little social interaction effect a lot on adolescent? how?(decrease brain development in learning)
-    * abusive relationship in family can harm the life of people even further
-    * Family members are not the mind reader
-    * for the addiction to the digital items or online game, so they can not even sleep, and feeling rusty due to the distance from other people and no empathy they can get, what are the relaxation technique that we can use?
+    * Abusive relationship in family can harm the life of people even further, What are the cases and how can we prevent this?
+    * Family members are not the mind reader, What should we do to have better communication when we are under "stay at home" order.
+    * For the addiction to the digital items or online game, so they can not even sleep, and feeling rusty due to the distance from other people and no empathy they can get, what are the relaxation technique that we can use?
 
 ## Evaluation Session - Hoseock(5 min)
 * over all evaluation of the meeting
