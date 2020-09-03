@@ -11,6 +11,15 @@ Host: Hoseock
 ## Featured Topic - Kyungtae(20 min)
 * [What our children need to learn to live in 2050?](https://drive.google.com/file/d/1FP6RmlQE_19j8nzuNI_-qpknVV62tD9R/view?usp=sharing)
 ### Words
+* Fair Trade Commission - 공정위
+* antitrust regulator - 
+* began to take effect - 효과를 내다
+* online streamers and social media influencers
+* business ties 
+* disclose
+* pseudo review
+* Weeks prior to the effectuation - 실시 몇주 전
+* backdoor advertisement
 * vote rigging - 투표 조작
 * Alexander Lukashenko - The current president who has been in power for 26 years
 * Svetlana Tikhanovskaya - candidate for the president but failed but refuse to accept the result, saying vote was rigged
