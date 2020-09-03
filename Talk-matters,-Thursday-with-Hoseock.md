@@ -52,7 +52,7 @@
 
 ## Guide for each role
   * [Host](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matter%22--Guide-book-of-the-Role-for-The-Host)
-  * [Reporter]()
-  * [Featured Topic Master]()
-  * [Show Evaluator]()
-  * [Guest]()
+  * [Reporter](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matter%22-Guide-book-of-the-Role-for-The-Reporter)
+  * [Featured Topic Master](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matter%22-Guide-book-of-the-Role-for-The-Featured-Topic-Master)
+  * [Show Evaluator](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matter%22-Guide-book-of-the-Role-for-The-Show-Evaluator)
+  * [Guest/Participants](https://github.com/seock04/Uncertainty-Handler/wiki/%22Talk-matter%22-Guide-book-of-the-Role-for-The-Guest-Participant)
