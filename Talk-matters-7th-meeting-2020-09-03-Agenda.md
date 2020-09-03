@@ -10,8 +10,11 @@ Host: Hoseock
 * [Belarus riot police attack and arrest students](https://www.bbc.com/news/av/world-53992046)
 * [Australia in first recession for nearly 30 years](https://www.bbc.com/news/business-53994318)
 
-## Featured Topic - Kyungtae(23 min)
-*[]()
+## Featured Topic - Hoseock(23 min)
+* Psychological impact of remote study and  
+  * [Remote study](https://www.researchgate.net/publication/305995650_Psychological_Impact_of_Distance_Education_Technologies_in_Student's_Personal_Development)
+  * [Increased non-face-to-face interaction](https://www.sciencedirect.com/topics/psychology/face-to-face-interaction)
+  
 
 ## Evaluation Session - Hoseock(5 min)
 * over all evaluation of the meeting
