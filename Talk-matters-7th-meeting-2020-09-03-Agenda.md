@@ -1,5 +1,6 @@
 ## Opening 
-> Comments <p>
+> Are you happy now? I think this has been the most common question in last more than hundred years. But I think this is really the time when we should think about what to do to be happy. I love workout but I can't do it. I love talking with people but you are ordered to keep social distance with others. Although I want to do what makes me happy, it's very hard time to do things because of the situation. What are you doing to be happy? I hope we can share some insight to all. Hello every one, I'm the host Hoseock.
+<p>
 Host: Hoseock
 
 ## News Briefing, Domestic issue - Heejin (16 min)
@@ -59,6 +60,7 @@ Host: Hoseock
 * economic stimulus
 * downturns - 하강 침체
 * Expenditure - 지출
+* Volatility - 변동성
 * Deficit - 적자
 * Surplus - 흑자
 * Debt - 빚
