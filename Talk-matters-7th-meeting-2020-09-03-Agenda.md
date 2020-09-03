@@ -14,7 +14,13 @@ Host: Hoseock
 * Psychological impact of 
   * [Remote study](https://www.researchgate.net/publication/305995650_Psychological_Impact_of_Distance_Education_Technologies_in_Student's_Personal_Development)
   * [Increased non-face-to-face interaction](https://www.sciencedirect.com/topics/psychology/face-to-face-interaction)
-  
+  * words
+    * What's good? No bullying or social exclusion.
+    * What's bad? fewer resources, support
+    * having trouble handling anger or emotion, what we should do? acknowledge the fact and the circumstances, ask for help.
+    * How to handle anxiety?, shout out more, sleep schedule is mess,
+    * Is little social interaction effect a lot on adolescent? how?(decrease brain development in learning) 
+    
 
 ## Evaluation Session - Hoseock(5 min)
 * over all evaluation of the meeting
