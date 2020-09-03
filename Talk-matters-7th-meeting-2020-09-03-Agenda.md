@@ -21,7 +21,7 @@ Host: Hoseock
     * How to handle anxiety?, shout out more, sleep schedule is mess,
     * Is little social interaction effect a lot on adolescent? how?(decrease brain development in learning)
     * abusive relationship in family can harm the life of people even further
-    
+    * Family members are not the mind reader
 
 ## Evaluation Session - Hoseock(5 min)
 * over all evaluation of the meeting
