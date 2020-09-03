@@ -11,7 +11,7 @@ Host: Hoseock
 * [Australia in first recession for nearly 30 years](https://www.bbc.com/news/business-53994318)
 
 ## Featured Topic - Kyungtae(23 min)
-* [What our children need to learn to live in 2050?](https://drive.google.com/file/d/1FP6RmlQE_19j8nzuNI_-qpknVV62tD9R/view?usp=sharing)
+*[]()
 
 ## Evaluation Session - Hoseock(5 min)
 * over all evaluation of the meeting
