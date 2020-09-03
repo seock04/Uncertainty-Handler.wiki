@@ -55,3 +55,4 @@ Host: Hoseock
 * Surplus - 흑자
 * Debt - 빚
 * Debt GDP ratio
+* Remedy - 처방전
