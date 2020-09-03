@@ -1,7 +1,7 @@
 ### Responsibility
 * Find the news topic under the one theme
 * Summarize the each news into less than 3 min (if 2, then total 6 min) 
-* **Check the story behind it and the meaning of that news for the people **
+* Check the story behind it and the meaning of that news for the people
 * Prepare yourself to answer the question related to news
 
 ### Before the Show
