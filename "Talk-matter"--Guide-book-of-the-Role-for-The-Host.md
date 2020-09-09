@@ -2,7 +2,7 @@ The Host is the hero of the show, you are the facilitator, mediator and coordina
 
 You will have different reporters and session masters in every show so make sure to break the ice before the show start.
 
-As Show host, you need to prepare the opening remark and collect the contents of the news segment as well as the featured topic segment. 
+As a show host, you need to prepare the opening remark and collect the contents of the news segment as well as the featured topic segment. 
 
 ### Responsibility
 Being aware of the each contents that are prepared by session leaders are crucial as you are the person who can be on the same side with reporters and topic master to respond to the audiences.
