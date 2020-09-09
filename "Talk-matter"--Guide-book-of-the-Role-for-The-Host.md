@@ -15,7 +15,7 @@ are the other key responsibility.
 
 ### Before the show begin
 * Discuss with role takers and support them if they need any help
-* Prepare the opening remark of the show that corresponding to the latest issue or hot item
+* Prepare the opening remark of the show that are corresponding to the latest issue or message that you want to share
 * Prepare the short introduction or greeting to the each session leader
 * Check the Agenda and role taker for each session to be prepared for the show
 * Announce the agenda before the show begin
