@@ -36,4 +36,4 @@ are the other key responsibility.
 ### Tips
 * Be flexible as much as possible
 * Be open minded to talk any topics 
-* If you want talk about controversial issue, Share the opposite opinion as well
+* If you want to talk about controversial issue, make sure to follow up the opposite opinion
