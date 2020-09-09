@@ -52,3 +52,44 @@ Host: Hoseock
 * Cyclists
 * comprehensive summary page
 * intuitive way
+* Progress Party member of the Norwegian parliament
+* chairman of the Norwegian delegation to the NATO Parliamentary Assembly
+* strident - 단호한
+*  in line with - ~ 방침에 의거
+* with Trump saying that
+* establish full diplomatic ties - 국교를 수립하다
+* annexation - 합병 
+* seek to - 추구하다
+* foreign policy victory - 
+* reelection - 재선
+* archenemy - 최대의 적, 주적
+* nomination letter
+* game changer
+* region of cooperation and prosperity
+* protracted conflicts - 장기적 사회 분쟁
+* Kashmir border dispute between India and Pakistan
+* laureate - 수상자
+* Norwegian - 노르웨이 사람들
+* conservative-leaning populist - 우익 포퓰리즘(대중의 견해와 바람을 대변한다고 주장하는 정치 형태) 주의자
+* nonproliferation - 비확산
+* drew mixed reactions
+* in the company of - …의 면전에서
+* transformative - 변형시키는
+* on condition of anonymity - 익명을 조건으로 
+* not authorized to discuss the matter publicly
+* normalisation
+* catalysed
+* United Arab Emirates
+* Israel
+* Following the deal
+* boycott of Israel
+* pharmaceutical
+* Palestinians
+* dismayed - 경악하다
+* pan-Arab position
+* Questions immediately arose about the ...
+* annexing - 합병하다? 
+* It's off the table now, but it's not off the table permanently
+* But in recent years
+* Muslim Brotherhood - 무슬림 동포단
+* It remains unclear
