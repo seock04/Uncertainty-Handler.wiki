@@ -38,3 +38,17 @@ Host: Hoseock
 * hardline stance
 * concessions
 * seek compromise through dialogue
+* morphs
+* diversifying its operations
+* emphasize health and fitness feature
+* grapples
+* microprecessing chip
+* augmented reality component
+* aspirations
+* workout options - dancing, core training, functional strength and cooldown
+* native sleep tracking
+* wind down
+* Zumba
+* Cyclists
+* comprehensive summary page
+* intuitive way
