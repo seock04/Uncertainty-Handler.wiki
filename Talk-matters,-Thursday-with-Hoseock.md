@@ -3,7 +3,7 @@
 **"Talk matters"**
 > **We talk about the world, local, people, and life for the meaning of life**
 
-## Objectives
+## Mission Statement
 * We learn how to cooperate for the better understanding of the society and the world, where meaning of the life exist.
 
 ## Purpose of this show
