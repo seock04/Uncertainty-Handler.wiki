@@ -1,4 +1,4 @@
-Guests and Participants are those who are in the show but does not have active role to do in the present time.
+Guests and Participants are those who are in the show but does not have active role in the present time.
 
 For the clear definition,
 * Guest is the person who came to the show without any role
