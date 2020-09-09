@@ -1,5 +1,8 @@
 ## Opening 
-> Comments <p>
+> Do you know the word "volatility"? this word is used to describe how big the gap of the stock price as time goes on. I last 7 days, 30% of the stock price of the Tesla dropped together with others, some said it's more than couple of month ago when the price is same like now. Maybe you wonder why i'm talking about it, do I have Tesla stock? not really, I just want to say that uncertainty is all around the world now and We will see some interesting story that were not expected before in today's news segment. It will be very fun. This is Talk matters and I'm the host Hoseock. Let's start the show now.
+<p>
+
+
 Host: Hoseock
 
 ## News Briefing, Domestic issue - Sunny(16 min)
