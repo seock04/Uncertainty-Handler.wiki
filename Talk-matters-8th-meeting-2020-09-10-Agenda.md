@@ -13,3 +13,28 @@ Host: Hoseock
 
 ## Evaluation Session - Nare(5 min)
 * over all evaluation of the meeting
+
+## Words
+* The Korea Medical License Examination
+* bilateral consultation body 
+* ruling party
+* reviewing the matter from ground zero
+* collective action
+* Ministry of Health and Welfare
+* Korean Medial Association (KMA) 
+* The Korean Interns and Residents Association (KIRA) 
+* walkout
+* heed
+* online petition
+* aggravate
+* ruling Democratic Party of Korea
+* reckless
+* add fuel to the conflict
+* wields
+* fairness
+* bad precedent
+* by means of 
+* back off
+* hardline stance
+* concessions
+* seek compromise through dialogue
