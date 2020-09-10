@@ -17,6 +17,21 @@ Host: Hoseock
 * [Donald Trump is nominated for the 2021 Nobel Peace Prize following deal between Israel and the United Arab Emirates](https://www.dailymail.co.uk/news/article-8713415/amp/Donald-Trump-nominated-2021-Nobel-Peace-Prize.html)
 ## Featured Topic - Heejin(23 min)
 * [HMR - Home Meal Replacement](https://ideas.repec.org/p/ags/umrfwp/14310.html)
+  * Takeout Food
+  * fully- or partially-prepared foods
+  * meal solutions, prepared foods
+  * Convenience stores and foodservice providers
+  * potential growth opportunity
+  * "grocerants," "superants," and "restmarkets"
+  * decide what to have for dinner on impulse
+  * at-home meals
+  * cohort - 집단 지지자
+  * Matures - 성인이 된
+  * Baby boomers
+  * on-premise - 서버를 클라우드 환경이 아닌 자체 설비로 보유하고 운영하는
+  * Positioning
+
+
 
 ## Evaluation Session - Nare(5 min)
 * over all evaluation of the meeting
