@@ -17,6 +17,8 @@ Host: Hoseock
 * [Donald Trump is nominated for the 2021 Nobel Peace Prize following deal between Israel and the United Arab Emirates](https://www.dailymail.co.uk/news/article-8713415/amp/Donald-Trump-nominated-2021-Nobel-Peace-Prize.html)
 ## Featured Topic - Heejin(23 min)
 * [HMR - Home Meal Replacement](https://ideas.repec.org/p/ags/umrfwp/14310.html)
+* [HMR increasing demand](https://primefeed.in/news/4997601/impact-of-outbreak-of-coronavirus-covid-19-on-home-meal-replacement-hmr-market-2020-growth-factors-strategic-analysis-increasing-demand-with-top-key-players-foodone-eat-east-nestle-shinse/)
+* Words
   * Takeout Food
   * fully- or partially-prepared foods
   * meal solutions, prepared foods
@@ -30,6 +32,8 @@ Host: Hoseock
   * Baby boomers
   * on-premise - 서버를 클라우드 환경이 아닌 자체 설비로 보유하고 운영하는
   * Positioning
+  * CJ Cheiljedang 
+  * Easy to cook meals
 
 
 
