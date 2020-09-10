@@ -1,17 +1,15 @@
 # Agenda
-Talk matters 8th meeting 2020 09 10 Agenda
-Host: Hoseock
-News Briefing, Domestic issue - Sunny(16 min)
-- Samsung bags 8 tr-won equipment supply deal from Verizon
-- Refusing medical exam
-World News - Yongil(16 min)
-- Apple's next online-only launch will be Sept. 15 with Apple Watch, iPad on tap
-- Donald Trump is nominated for the 2021 Nobel Peace Prize following deal between Israel and the United Arab Emirates
-Featured Topic - Heejin(23 min)
-- HMR - Home Meal Replacement
-Evaluation Session - Nare(5 min)
-
-
+* Talk matters 8th meeting 2020 09 10 Agenda 
+  * Host: Hoseock
+  * News Briefing, Domestic issue - Sunny(16 min)
+   * Samsung bags 8 tr-won equipment supply deal from Verizon
+   * Refusing medical exam
+  * World News - Yongil(16 min)
+    * Apple's next online-only launch will be Sept. 15 with Apple Watch, iPad on tap
+    * Donald Trump is nominated for the 2021 Nobel Peace Prize following deal between Israel and the United Arab Emirates
+  * Featured Topic - Heejin(23 min)
+    * HMR - Home Meal Replacement
+  * Evaluation Session - Nare(5 min)
 
 # Details
 ## Opening 
