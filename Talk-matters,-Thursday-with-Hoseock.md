@@ -1,6 +1,5 @@
 "Talk matters - Thursday with Hoseock", the online talk show.
 
-**"Talk matters"**
 > **We talk about the world, local, people, and life for the meaning of life**
 
 ## Mission Statement
