@@ -19,6 +19,7 @@ Host: Hoseock
 * [HMR - Home Meal Replacement](https://ideas.repec.org/p/ags/umrfwp/14310.html)
 * [HMR increasing demand](https://primefeed.in/news/4997601/impact-of-outbreak-of-coronavirus-covid-19-on-home-meal-replacement-hmr-market-2020-growth-factors-strategic-analysis-increasing-demand-with-top-key-players-foodone-eat-east-nestle-shinse/)
 * Words
+  * Business Growth Rate
   * Takeout Food
   * fully- or partially-prepared foods
   * meal solutions, prepared foods
@@ -34,8 +35,8 @@ Host: Hoseock
   * Positioning
   * CJ Cheiljedang 
   * Easy to cook meals
-
-
+  * market dynamics 
+  * growth opportunities
 
 ## Evaluation Session - Nare(5 min)
 * over all evaluation of the meeting
