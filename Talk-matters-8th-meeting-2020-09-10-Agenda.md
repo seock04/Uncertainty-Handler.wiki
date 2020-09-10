@@ -1,3 +1,19 @@
+# Agenda
+Talk matters 8th meeting 2020 09 10 Agenda
+Host: Hoseock
+News Briefing, Domestic issue - Sunny(16 min)
+- Samsung bags 8 tr-won equipment supply deal from Verizon
+- Refusing medical exam
+World News - Yongil(16 min)
+- Apple's next online-only launch will be Sept. 15 with Apple Watch, iPad on tap
+- Donald Trump is nominated for the 2021 Nobel Peace Prize following deal between Israel and the United Arab Emirates
+Featured Topic - Heejin(23 min)
+- HMR - Home Meal Replacement
+Evaluation Session - Nare(5 min)
+
+
+
+# Details
 ## Opening 
 > Do you know the word "volatility"? this word is used to describe how big the gap of the stock price as time goes by. In last 7 days, 30% of the stock price for the Tesla dropped and others like big tech company, apple, facebook, netflix also dropped significantly, some said it's more than couple of month ago when the price is same like now. But the problem is, nothing was changed in reality. Maybe you wonder why i'm talking about it, do I have Tesla stock? not really, I just want to say that uncertainty is all around the world nowadays and it's coming unexpectedly to us. 
 
