@@ -1,5 +1,9 @@
 ## Opening 
-> Do you know the word "volatility"? this word is used to describe how big the gap of the stock price as time goes on. In last 7 days, 30% of the stock price for the Tesla dropped and others like big tech company, apple, facebook, netflix also dropped significantly, some said it's more than couple of month ago when the price is same like now. And the problem is, nothing was changed in reality. Maybe you wonder why i'm talking about it, do I have Tesla stock? not really, I just want to say that uncertainty is all around the world now and We will see some interesting story that were not expected before in today's news segment. It will be very fun. This is Talk matters and I'm the host Hoseock. Let's start the show now.
+> Do you know the word "volatility"? this word is used to describe how big the gap of the stock price as time goes by. In last 7 days, 30% of the stock price for the Tesla dropped and others like big tech company, apple, facebook, netflix also dropped significantly, some said it's more than couple of month ago when the price is same like now. But the problem is, nothing was changed in reality. Maybe you wonder why i'm talking about it, do I have Tesla stock? not really, I just want to say that uncertainty is all around the world nowadays and it's coming unexpectedly to us. 
+
+> It will be very interesting to all, and don't forget to leave the messages int the chat room to the reporters, topic masters, it can be question, encouragement or even just simple shouting if you want to say. You can also ask question directly at the end of the segment so, don't forget to catch that chance.
+
+> <br> This is Talk matters and I'm your host Hoseock. Let's start the show now.
 <p>
 
 
@@ -12,7 +16,7 @@ Host: Hoseock
 * [Apple's next online-only launch will be Sept. 15 with Apple Watch, iPad on tap](https://www.cnet.com/google-amp/news/apples-next-online-only-launch-will-be-sept-15-with-apple-watch-ipad-on-tap/)
 * [Donald Trump is nominated for the 2021 Nobel Peace Prize following deal between Israel and the United Arab Emirates](https://www.dailymail.co.uk/news/article-8713415/amp/Donald-Trump-nominated-2021-Nobel-Peace-Prize.html)
 ## Featured Topic - Heejin(23 min)
-* []()
+* [HMR - Home Meal Replacement](https://ideas.repec.org/p/ags/umrfwp/14310.html)
 
 ## Evaluation Session - Nare(5 min)
 * over all evaluation of the meeting
