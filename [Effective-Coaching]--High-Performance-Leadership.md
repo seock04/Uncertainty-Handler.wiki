@@ -3,7 +3,7 @@
 > <p> My vision in this project is, through out the online talk show platform, we learn how to cooperate for the better understanding of the society and the world, where our meaning of the life exist.
 
 ### Guidance Committee Members
-* Nare, Kyungtae, Sunny
+* Nare, Kyungtae, Sunny, Ron
 
 ### Goal
 * Make Online Talk show platform for English learner for those who want to improve their presentation and discussion facilitation skills together with leadership.
