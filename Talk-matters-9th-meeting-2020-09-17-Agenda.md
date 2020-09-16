@@ -42,3 +42,29 @@ Host: Hoseock
 * grocery retail sub-segment
 * subject to 
 * regulatory, shareholder, creditor, other customary 
+* Line of Actual Control (LAC)
+* Pangong Tso
+* manoeuvres - 동작 움직임
+* Ladakh
+* mirror deployment
+* battalion - 대대
+* PLA
+* ET
+* resulted in shots being fired in the air
+* transgression - 위반 범죄
+* standoff - 대치
+* Chinese forces
+* Indian Army
+* status quo - 현재 상황
+* alter - 고치다
+* thwarted - 좌절된, 어긋난
+* friction area - 마찰이 일어나는 지역
+* disengagement talk - 군사철수 회담
+* de-escalation - 단계적 축소
+* External affairs minister - 외무 장관
+* Chinese counterpart
+* special representative on the boundary issue
+* conversations at military, diplomatic and political level in progress
+* aggressive manoeuvres - 공격적인 움직임
+* blatantly - 뻔뻔하게
+
