@@ -11,7 +11,7 @@
 * Prepare the verbal report of news, messages for the session
 * Check expected question based on the contents in news and research for the answer to them.
 
-### On the Show
+### During the show
 * Greeting with host and introduce the message you want to tell with news (1 min)
 * Share the news when host welcome you for the report and interact with host to deliver the news (6 min)
 * Share core story and the message in between or after the news report (4 min)
