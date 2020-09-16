@@ -12,7 +12,8 @@ Host: Hoseock
 * []()
 * []()
 ## Featured Topic - Sunah(23 min)
-* []()
+* [Meditation](https://github.com/seock04/Uncertainty-Handler/wiki/20200916-meditation-by-SunAh)
+  * [Tamara's story about meditation](https://www.youtube.com/watch?v=Q8Kum8NRnZQ#action=share)
 
 ## Evaluation Session - Yongil (5 min)
 * over all evaluation of the meeting
