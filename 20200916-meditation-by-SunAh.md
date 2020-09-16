@@ -13,7 +13,6 @@ It's different to take it out and get it out of your mind.
 When asked, "How do you meditate?" I think it's generally calming down with the right posture and breathing. However, the mind that is subdued by holding back or pressing down is bound to rise again when similar situations occur. 
 <br>
 Mindfulness meditation can fundamentally solve mind problems because it pulls out the mind and completely removes it.
-<br>
 * what one can get from meditation :
   * Knowing me by looking back on oneself; able to understand one's opponent.
   * Empty out countless thoughts and minds to gain inner peace and happiness.
