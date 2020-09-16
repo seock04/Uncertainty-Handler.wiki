@@ -13,7 +13,7 @@ Your role is not limited to conduct the show but...
 * Start the online meeting on time
 are the other key responsibility. 
 
-### Before the show begin
+### Before the show 
 * Discuss with role takers and support them if they need any help
 * Prepare the opening remark of the show that are corresponding to the latest issue or message that you want to share
 * Prepare the short introduction or greeting to the each session leader
