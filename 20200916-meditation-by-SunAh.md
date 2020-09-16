@@ -20,6 +20,7 @@ Mindfulness meditation can fundamentally solve mind problems because it pulls ou
   * By discovering the hidden nature, one realizes the value of one's existence, the reason of the world, and the meaning of life.
 * a research paper : (see the graph picture)
 Effects of Mind Subtraction Meditation on the decrease of depression, anxiety, and stress response of adults with depression Since the implementation of meditation, the depression, anxiety, and stress response of program participants have all been significantly reduced.
+
 ![](Toastmasters/1600244146973-0.jpg)
 ![](Toastmasters/1600244146973-1.jpg)
 
