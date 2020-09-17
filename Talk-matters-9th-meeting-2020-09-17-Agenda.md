@@ -1,5 +1,17 @@
+# Agenda
+* Talk matters 9th meeting 2020 09 17 Agenda 
+  * Host: Hoseock
+  * News Briefing, Domestic issue(India Special) - Alvina(16 min)
+    * Business today: carlyle, softbank put on hold for reliance retail stake safe
+    * China deploys 10k troops on south bank of Pangong Tso, 50 battalions stationed in Ladakh LAC
+  * World News - Sunny(16 min)
+    * Yoshihide Suga officially named as Japan's new Prime Minister, replacing Shinzo Abe
+    * US trade tariffs on China 'inconsistent' with WTO rules
+  * Featured Topic - Sunah(23 min)
+    * Meditation
+  * Evaluation Session - Yongil (5 min)
 
-
+# Details
 ## Opening 
 > Comments <p>
 Host: Hoseock
