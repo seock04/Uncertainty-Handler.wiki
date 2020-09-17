@@ -13,7 +13,15 @@
 
 # Details
 ## Opening 
-> Comments <p>
+> Did you have experiences that you thought you knew something but it's not, and realized that you were fooled, it's not a good situation, but it can happen isn't it? We have business, politics, international affairs, even the relationship with your spouse can go to the direction you don't want.
+Then what should we do? well.. if you can not prevent it happening, you should respond to it quickly and properly. How are you doing?
+
+That is why, We talk about the world, local, people, for the meaning of life
+
+Hello everyone, I'm hoseock, the host of the show, 
+<p>
+
+
 Host: Hoseock
 
 ## News Briefing, Domestic issue (India Special) - Alvina(16 min)
