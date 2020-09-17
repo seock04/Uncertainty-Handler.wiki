@@ -9,8 +9,8 @@ Host: Hoseock
 * [China deploys 10k troops on south bank of Pangong Tso, 50 battalions stationed in Ladakh LAC](https://economictimes.indiatimes.com/news/defence/china-deploys-10k-on-south-bank-of-pangong-tso/articleshow/78137294.cms)
 
 ## World News - Sunny(16 min)
-* []()
-* []()
+* [Yoshihide Suga officially named as Japan's new Prime Minister, replacing Shinzo Abe](https://edition.cnn.com/2020/09/16/asia/yoshihide-suga-japan-prime-minister-intl-hnk/index.html)
+* [US trade tariffs on China 'inconsistent' with WTO rules](https://www.aa.com.tr/en/economy/us-trade-tariffs-on-china-inconsistent-with-wto-rules/1974423)
 
 ## Featured Topic - Sunah(23 min)
 * [Meditation](https://github.com/seock04/Uncertainty-Handler/wiki/20200916-meditation-by-SunAh)
