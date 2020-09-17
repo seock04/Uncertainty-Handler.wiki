@@ -81,3 +81,8 @@ Host: Hoseock
 * massive government debt and an aging population
 * not enough progress was made 
 * referendum - 국민투표
+* inconsistent - 부합하지 않는
+* conformity - 따름, 순응
+* General Agreement on Tariffs and Trade (GATT) signed in 1994
+* bilateral tariffs
+* bilateral trade agreement 
