@@ -2,11 +2,11 @@
 * Talk matters 9th meeting 2020 09 17 Agenda 
   * Host: Hoseock
   * News Briefing, Domestic issue(India Special) - Alvina(16 min)
-    * Business today: carlyle, softbank put on hold for reliance retail stake safe
-    * China deploys 10k troops on south bank of Pangong Tso, 50 battalions stationed in Ladakh LAC
+    * https://www.businesstoday.in/current/corporate/reliance-retail-stake-sale-carlyle-softbank-put-on-waiting-list-for-ambani-retail-business/story/416009.html
+    * https://economictimes.indiatimes.com/news/defence/china-deploys-10k-on-south-bank-of-pangong-tso/articleshow/78137294.cms
   * World News - Sunny(16 min)
-    * Yoshihide Suga officially named as Japan's new Prime Minister, replacing Shinzo Abe
-    * US trade tariffs on China 'inconsistent' with WTO rules
+    * https://edition.cnn.com/2020/09/16/asia/yoshihide-suga-japan-prime-minister-intl-hnk/index.html
+    * https://www.aa.com.tr/en/economy/us-trade-tariffs-on-china-inconsistent-with-wto-rules/1974423
   * Featured Topic - Sunah(23 min)
     * Meditation
   * Evaluation Session - Yongil (5 min)
