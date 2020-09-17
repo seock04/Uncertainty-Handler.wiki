@@ -67,4 +67,17 @@ Host: Hoseock
 * conversations at military, diplomatic and political level in progress
 * aggressive manoeuvres - 공격적인 움직임
 * blatantly - 뻔뻔하게
-
+* Yoshihide Suga
+* ruling Liberal Democratic Party (LDP) 
+* longest-serving Prime Minister
+* colitis -- a non-curable inflammatory bowel disease
+* tenure
+* the Diet - 일본의 의회
+* national legislature - 입법 기관
+* lower house  - 하원 ( == lower chamber)
+* upper chamber - 상원 ( == upper house)
+* right-hand man - 오른팔과 같은 사람
+* major disruptions to the local and global economy
+* massive government debt and an aging population
+* not enough progress was made 
+* referendum - 국민투표
