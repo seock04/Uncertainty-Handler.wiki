@@ -16,4 +16,20 @@ Host: Hoseock
 ## Evaluation Session - Sunny (5 min)
 * over all evaluation of the meeting
 
+## Words
+* senior population
+* OECD - Organization for Economic Cooperation and Development
+* steepest - 가파른
+* over the corresponding period - 해당 기간 동안
+* lagging behind - 뒤로 쳐지는
+* Among those lagging behind the OECD average - OECD 평균보다 뒤쳐지는 국가들로는, 
+* portion of the population aged over-65
+* was still behind the OECD average of 17.2 percent in 2018
+* outstrip - 능가하다 앞서다
+* Ministry of Interior and Safety - 행정안전부
+* Data held by A - A의 보유자료인 
+* is projected to make up A - A가 될 것이라고 예상된다.
+* fertility rates - 출산율
+* life expectancy - 기대수명
+* 
 
