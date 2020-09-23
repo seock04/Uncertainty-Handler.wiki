@@ -31,5 +31,9 @@ Host: Hoseock
 * is projected to make up A - A가 될 것이라고 예상된다.
 * fertility rates - 출산율
 * life expectancy - 기대수명
-* 
+* relegated - 좌천시키다, 밀쳐내다
+* clinched - 이루어내다.
+* industry tracker Counterpoint Research
+* compatriot  - 동포
+* budget phones
 
