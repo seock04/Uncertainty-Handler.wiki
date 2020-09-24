@@ -1,5 +1,19 @@
+# Agenda
+* Talk matters 10th meeting 2020 09 24 Agenda
+  * Host: Hoseock
+  * News Briefing, Domestic issue - Jinyong (16 min)
+     * News Focus South Korea aging 2nd-fastest in OECD since 2000: http://www.koreaherald.com/view.php?ud=20200920000121#:~:text=%5BNews%20Focus%5D%20South%20Korea%20aging,fastest%20in%20OECD%20since%202000&text=SEJONG%20%2D%2D%20South%20Korea%20ranked,of%20the%20current%20senior%20population.
+     * Samsung relegated to third spot in Q2 Indonesian smartphone market: report: https://www.koreatimes.co.kr/www/tech/2020/09/133_296398.html#:~:text=Samsung%20Electronics%20Co.%20lost%20its,their%20presence%20with%20budget%20devices.
+  * World News - Nare (16 min)
+    * Justice Ruth Bader Ginsburg dead at 87: https://edition.cnn.com/2020/09/18/politics/ruth-bader-ginsburg-dead/index.html
+    * Alexei Navalny: Russian activist discharged from Berlin hospital: https://www.bbc.com/news/world-europe-54262279
 
+  * Featured Topic - Yongil (23 min)
+    * knowhow of buying an used car: https://www.thestreet.com/personal-finance/guide-to-buying-car-getting-great-deal-nw
 
+  * Evaluation Session - Sunny (5 min)
+
+# Details
 ## Opening 
 > Comments <p>
 Host: Hoseock
@@ -10,6 +24,7 @@ Host: Hoseock
 ## World News - Nare (16 min)
 * [Justice Ruth Bader Ginsburg dead at 87](https://edition.cnn.com/2020/09/18/politics/ruth-bader-ginsburg-dead/index.html)
 * [Alexei Navalny: Russian activist discharged from Berlin hospital](https://www.bbc.com/news/world-europe-54262279)
+
 ## Featured Topic - Yongil (23 min)
 * [A Step-by-Step Guide to Buying a Car and Getting a Great Deal](https://www.thestreet.com/personal-finance/guide-to-buying-car-getting-great-deal-nw)
 
