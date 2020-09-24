@@ -15,7 +15,8 @@
 
 # Details
 ## Opening 
-> "Super ball of global diplomacy" - 57th session - UN general assembly.
+> There was No Hand shaking or kissing  in the "Super ball of global diplomacy" - 57th anniversary of UN general assembly. And there was the speech by the Moon jae in, the president of south Korea.
+
 > 
 <p>
 Host: Hoseock
