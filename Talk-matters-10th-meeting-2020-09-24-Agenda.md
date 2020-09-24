@@ -79,4 +79,4 @@ Host: Hoseock
 * aside countervailing rights - 상계권
 * lamented - 몹시 애석한[아쉬운]
 * "I would just like people to think of me as a judge who did the best she could with whatever limited talent I had,"
-
+* rehabilitation - 재활
