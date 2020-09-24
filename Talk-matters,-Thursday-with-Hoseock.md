@@ -13,7 +13,7 @@
 * Everyone can practice what is "proactive response" and "how to give constructive feedback" to each other. 
 
 ## Meeting Agenda
-
+* [Talk matters 11th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-11th-meeting-2020-10-08-Agenda)<2020-10-08>
 * [Talk matters 10th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-10th-meeting-2020-09-24-Agenda)<2020-09-24>
 * [Talk matters 9th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-9th-meeting-2020-09-17-Agenda)<2020-09-17>
 * [Talk matters 8th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-8th-meeting-2020-09-10-Agenda)<2020-09-10>
