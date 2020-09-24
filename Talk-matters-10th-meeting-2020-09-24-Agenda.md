@@ -15,9 +15,8 @@
 
 # Details
 ## Opening 
-> There was No Hand shaking or kissing  in the "Super ball of global diplomacy" - 57th anniversary of UN general assembly. And there was the speech by the Moon jae in, the president of south Korea.
-
-> 
+> There was No Hand shaking or kissing  in the "Super ball of global diplomacy" - 57th anniversary of UN general assembly. And there was the speech by the Moon jae in, the president of south Korea. He appeared on US assembly 4 consecutive times until yesterday, and emphasized the global solidarity in order to overcome the global pandemic as well as the peace movement between North and South Korea. Especially, he mentioned that global support for the both Korea to move forward to the peace because it's critical for the future of south Korea. and one another news that cached my eye was about the Exchange Rate or conversion rate of the Korean currency vs US dollar. It said that people who want to get the Korean won from dollar, they need to extra money for it. If you are interested in this economic news, you can look for it, but What's important is, South Korea seems to arise among the OECD country as a global leadership and not only politically but economically as well. Which is good news for us maybe
+> Hello Everyone, This is Lovely Educational Talk show Talk matter 10th meeting, and I'm your host, Hoseock.
 <p>
 Host: Hoseock
 
