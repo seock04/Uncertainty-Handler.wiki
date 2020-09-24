@@ -15,7 +15,9 @@
 
 # Details
 ## Opening 
-> Comments <p>
+> "Super ball of global diplomacy" - 57th session - UN general assembly.
+> 
+<p>
 Host: Hoseock
 
 ## News Briefing, Domestic issue - Jinyong (16 min)
