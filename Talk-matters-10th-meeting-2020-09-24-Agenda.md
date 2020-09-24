@@ -51,4 +51,32 @@ Host: Hoseock
 * industry tracker Counterpoint Research
 * compatriot  - 동포
 * budget phones
+* complications of metastatic pancreas cancer - 췌장암 합병증
+* divisive social issues
+* affirmative action - 긍정적 차별, 소수우대 정책
+* fervent - 열렬한
+* relentless - 끈질긴
+* litigator - 소송자, 기소자
+* incisive-  기민한
+* unwavering faith - 흔들리지 않는 신념
+* fiery dissents -불꽃
+* jurist - 법률전문가
+* historic stature - 역사적 위상
+* resolute - 단호한, 확고한
+* biopsy - 생체조직검사
+* lesions - 병련 병소
+* astray - 길을 잃고 방황하는
+* roared disapproval - 불찬성을 외치다
+* recuse - 기피하다
+* advocate for the American Civil Liberties Union
+* commencement - 졸업식
+* sad irony of today - 오늘의 슬픈 아이러니
+* utter - 완전한
+* racial discrimination
+* vile infection - 비열성 감염
+* dissent - 반대의견
+* zeal - 열의 열성
+* aside countervailing rights - 상계권
+* lamented - 몹시 애석한[아쉬운]
+* "I would just like people to think of me as a judge who did the best she could with whatever limited talent I had,"
 
