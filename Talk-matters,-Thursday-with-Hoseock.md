@@ -13,9 +13,9 @@
 * Everyone can practice what is "proactive response" and "how to give constructive feedback" to each other. 
 
 ## Seasons
-* [Season 3](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3) - Open role Talk show type meeting
-* [Season 2](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season2) - Talk show type meeting hosted by Hoseock
-* [Season 1](https://github.com/seock04/Uncertainty-Handler/wiki/Pathway-Level-4---Manage-Online-Meetings---Talk-matters-Season-1) - discussion meeting
+* [Season 3](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3) - Open role Talk show type meeting <2020-10-08> ~ until the end
+* [Season 2](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season2) - Talk show type meeting hosted by Hoseock <2020-07-14> ~ <2020-09-24>
+* [Season 1](https://github.com/seock04/Uncertainty-Handler/wiki/Pathway-Level-4---Manage-Online-Meetings---Talk-matters-Season-1) - discussion meeting <2020-03-17> ~ <2020-07-07>
 
 
 ## Format
