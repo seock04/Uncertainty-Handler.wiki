@@ -13,8 +13,10 @@
 * Everyone can practice what is "proactive response" and "how to give constructive feedback" to each other. 
 
 ## Seasons
-* [Season 1]()
+* [Season 3](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3)
 * [Season 2](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season2)
+* [Season 1](https://github.com/seock04/Uncertainty-Handler/wiki/Pathway-Level-4---Manage-Online-Meetings---Talk-matters-Season-1)
+
 
 ## Format
 * 4 parts
