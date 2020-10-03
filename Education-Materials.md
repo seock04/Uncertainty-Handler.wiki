@@ -3,6 +3,7 @@
 * [Introduction](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
 * [How to start](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway)
 * [How to get credit for your level completion](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits)
+* [What is Pathways by district 93](https://district93.org/pathways/what-is-pathways/)
 
 ## Distinguished Club Program
 * [Introduction](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/ENG_Distinguished%20Club%20Program.pptx)
