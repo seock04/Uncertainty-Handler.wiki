@@ -10,3 +10,6 @@
 ## Toastmasters Club Meeting Introduction
 * [Club Meeting Roles](https://district93.org/clubs/club-meeting/club-meeting-roles/)
 * [Club Meeting Procedure](https://district93.org/clubs/club-meeting/club-meeting-procedure/)
+
+## For the New Toastmasters
+* [Ice Breaker & Tips](https://district93.org/clubs/club-meeting/ice-breaker/)
