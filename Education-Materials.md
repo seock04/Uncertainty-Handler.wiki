@@ -6,3 +6,7 @@
 
 ## Distinguished Club Program
 * [Introduction](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/ENG_Distinguished%20Club%20Program.pptx)
+
+## Toastmasters Club Meeting Introduction
+* [Club Meeting Roles](https://district93.org/clubs/club-meeting/club-meeting-roles/)
+* [Club Meeting Procedure](https://district93.org/clubs/club-meeting/club-meeting-procedure/)
