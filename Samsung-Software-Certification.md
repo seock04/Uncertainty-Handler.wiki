@@ -17,5 +17,6 @@
     * [String Pattern Matching]
       * [Boyer-Moore] TBD
 
-## Study
+## Study & Tips
 * [Data Structure and Algorithm](https://github.com/seock04/Uncertainty-Handler/wiki/Data-Structure-and-Algorithm)
+* [Tips for exam](https://github.com/seock04/Uncertainty-Handler/wiki/Tips-for-exam)
