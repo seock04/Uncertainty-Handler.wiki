@@ -3,7 +3,7 @@
 * [BackJoon 단계별 코딩 연습](https://github.com/seock04/Uncertainty-Handler/tree/master/Data%20Structure%20and%20Algorithm)
   * 59 계 단계 실습 https://www.acmicpc.net/step (~10/31)
   * 예제 코드 코딩 하고 돌려보기 https://github.com/Readiz/backjoon (~11/31)
-* [프로그래머스](코딩테스트 고득점 Kit: https://programmers.co.kr/learn/challenges) (~12/31)
+* [프로그래머스 코딩테스트 고득점 Kit](https://programmers.co.kr/learn/challenges) (~12/31)
 * [15분 손 코딩]
   * [Array Stack Buffer + Hash Table + Double Linked List 사용 코드](https://github.sec.samsung.net/hoseock-choi/softecPractice/tree/master/writing%20code%20in%2015%20min/Stack%20Buffer%20%2B%20HashTable%20%2B%20Double%20Linked%20List)
   * [Binary Search Basic](https://github.sec.samsung.net/hoseock-choi/softecPractice/blob/master/writing%20code%20in%2015%20min/BinarySearch/Practical_BinarySearch_example_Basic.cpp)
