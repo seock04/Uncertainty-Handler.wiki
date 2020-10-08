@@ -1,14 +1,14 @@
 # Agenda
 * Talk matters 10th meeting 2020 10 15 Agenda
-  * Host: 
-  * News Briefing, Domestic issue - (16 min)
+  * Host: Yongil
+  * News Briefing, Domestic issue - Sunny (16 min)
     * 
     * 
-  * World News - (16 min)
+  * World News - Brian (16 min)
     * 
     * 
-  * Featured Topic - (23 min)
+  * Featured Topic - Hoseock (23 min)
     * 
 
-  * Evaluation Session - (5 min)
+  * Evaluation Session - Nare (5 min)
 ## Words
