@@ -9,7 +9,7 @@ No. 1 EV Company? NO!!!
 ## Choosing EV was because of Energy efficiency
 gasoline <<<<<<<< electronics
 
-## Tesla wants “driving electric”
+## Tesla wants “driving electric” to open new market
 
 **To become a disrupting companies in other industries**
 <p>
@@ -18,16 +18,21 @@ gasoline <<<<<<<< electronics
 <p>
 
 
-### For examples,
-* Robo-Taxis will Replace Uber?, 
-  * How? by using Autonomous Driving technology
-* Tesla Insurance?
+## What is the new market?
+
+### Robo-Taxis will Replace Uber?, 
+* How? by using Autonomous Driving technology
+
+### Tesla Insurance?
   * 20% ~ 30% lower price than other car insurance
   * coverage
     * physical damage and bodily injury resulting from traffic collisions
   * How? by pricing the insurance for the driver based on use anonymized, aggregated data to inform our insurance rates, such as including the benefits of Tesla's active safety and advanced driver assistance features
   * As with all Tesla products
     * Tesla Insurance continues to evolve in order to provide a lower total cost of ownership and increased ease of customer experience
+
+
+### With What technology?
 
 ## Autopilot and Full Self-Driving Car
 * Software Price? 2,500 ~ 8000 USD
@@ -51,7 +56,7 @@ gasoline <<<<<<<< electronics
 * Mobility as a Service
 
 
-## Non Tesla?
+## How about Non Tesla?
 * HW, SW, OTA, fast network, AI, Big Data with continuous improving into the system 
 
 ### References
