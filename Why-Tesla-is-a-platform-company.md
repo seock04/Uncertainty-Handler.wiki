@@ -13,6 +13,7 @@ gasoline <<<<<<<< electronics
 
 **To become a disrupting companies in other industries**
 <p>
+
 **Tesla want to be a software company, that can unlock new opportunities in the “end of driving” business, market worth $5 trillion**
 <p>
 
