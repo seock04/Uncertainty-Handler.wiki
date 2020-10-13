@@ -32,9 +32,9 @@ gasoline <<<<<<<< electronics
     * Tesla Insurance continues to evolve in order to provide a lower total cost of ownership and increased ease of customer experience
 
 
-### With What technology?
+## With What technology?
 
-## Autopilot and Full Self-Driving Car
+### Autopilot and Full Self-Driving Car
 * Software Price? 2,500 ~ 8000 USD
 * With, 8 external cameras, a radar, 12 ultrasonic sensors and a powerful onboard computer
 * Full Self-Driving Capability
@@ -45,7 +45,7 @@ gasoline <<<<<<<< electronics
   * Smart Summon
   * Traffic and Stop Sign Control 
 
-## Tesla with Big Data
+### Tesla with Big Data
 * The “next big thing.”
 * Autonomous transportation
 * Software Update via "Over The Air"
