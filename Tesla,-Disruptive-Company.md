@@ -1,10 +1,14 @@
 ## Key words
-* Tesla Network
+* Car manufacturer?
+* Electric Vehicles
 * Autonomous Vehicles
-* Car manufacturer? 
+* Sensors
+* Over The Network
+* AI Deep Learning for Continuous Improvement
+
 
 ## What Tesla wants? 
-No. 1 EV Company? NO!!!
+No. 1 EV Company? Yes, but NO!!
 
 ## Choosing EV was because of Energy efficiency
 gasoline <<<<<<<< electronics
