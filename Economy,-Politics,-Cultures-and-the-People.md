@@ -6,6 +6,9 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
+<br> [Tesla, Disruptive Company](https://github.com/seock04/Uncertainty-Handler/wiki/Tesla,-Disruptive-Company)<2020-10-14>
+> "Hoseock: " I wanted to say, there are disruptive movement happening in Car industry as well as others by Tesla, and try to understand the details
+
 <br> [![Did the stock market bottom?](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/did%20the%20stock%20market%20bottom.PNG)](https://youtu.be/jW_iwk5e5y4) <2020-04-25>
 > "Hoseock: " it takes several hundred days to reach to the bottom in the crisis, and it will bounce back to up and down a couple of times before the bottom. Don't forget to be patience 
 <br>
