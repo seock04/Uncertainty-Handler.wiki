@@ -8,7 +8,7 @@
     * 
     * 
   * Featured Topic - Hoseock (23 min)
-    * 
+    * [Tesla, Disruptive Company](https://github.com/seock04/Uncertainty-Handler/wiki/Tesla,-Disruptive-Company)<2020-10-14>
 
   * Evaluation Session - Nare (5 min)
 ## Words
