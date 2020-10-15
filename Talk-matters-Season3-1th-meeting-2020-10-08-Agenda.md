@@ -1,5 +1,5 @@
 # Agenda
-* Talk matters 10th meeting 2020 10 08 Agenda
+* Talk matters Season3 1th meeting 2020 10 08 Agenda
   * Host: Nare
   * News Briefing, Domestic issue - Sunny (16 min)
     * Government finds no safety issues with heat-exposed flu shots: http://www.koreaherald.com/view.php?ud=20201006000991&ACE_SEARCH=1
