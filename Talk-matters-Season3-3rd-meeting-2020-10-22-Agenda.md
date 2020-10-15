@@ -1,5 +1,5 @@
 # Agenda
-* Talk matters Season3 3rd meeting 2020 10 15 Agenda
+* Talk matters Season3 3rd meeting 2020 10 22 Agenda
   * Host: 
   * News Briefing, Domestic issue - (16 min)
     * 
