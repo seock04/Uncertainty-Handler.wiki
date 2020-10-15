@@ -1,5 +1,5 @@
 # Agenda
-* Talk matters 10th meeting 2020 10 15 Agenda
+* Talk matters Season3 2nd meeting 2020 10 15 Agenda
   * Host: Yongil
   * News Briefing, Domestic issue - Sunny (16 min)
     * Seoul's trade minister among 2 finalists in WTO chief race: https://en.yna.co.kr/view/AEN20201007003253320
