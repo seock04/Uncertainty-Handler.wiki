@@ -26,6 +26,8 @@ Why not study to understand them more. Love you all.
 # Politics
 # Cultures
 # The People
+* [부모님 사망에 따른 상속 관련](https://github.com/seock04/Uncertainty-Handler/wiki/%EB%B6%80%EB%AA%A8%EB%8B%98-%EC%82%AC%EB%A7%9D%EC%97%90-%EB%94%B0%EB%9E%80-%EC%9E%AC%EC%82%B0-%EC%83%81%EC%86%8D-%EA%B4%80%EB%A0%A8)
+
 ## [Something Good To know](https://github.com/seock04/Uncertainty-Handler/wiki/Something-good-to-know)
 ## [Something new to me](https://github.com/seock04/Uncertainty-Handler/wiki/This-is-New-to-me)
 # Books
