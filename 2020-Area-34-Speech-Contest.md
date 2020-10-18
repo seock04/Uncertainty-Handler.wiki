@@ -21,7 +21,7 @@
 * Timer 2: Name - Email -  Phone Number
 * Ballots Counter 1: Name - Email -  Phone Number
 * Ballots Counter 2: Name - Email -  Phone Number
-* Zoom Master
+* Zoom Master: Name - Email -  Phone Number
 
 ## Guide
 * [Speech Contest Training](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Speech%20Contest/1015%20training_eng.pdf)
