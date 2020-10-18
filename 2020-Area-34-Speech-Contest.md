@@ -8,6 +8,13 @@
 ## Where
 * Online Zoom Meeting
 
+## Contestant eligibility
+* Club standing of contestant should be in good standing (more than 8 members)
+* Who completed CC 6, or Pathways Lv.1 and Lv2
+
+## How many Contestant from each Club to Area Level Speech Contest
+* Maximum 1 or 2 or 3
+
 ## 2020 Toastmasters Area 34 Speech Contest Committee Members
 * Contest Chair: Name - Email -  Phone Number
 * Chief Judge: Name - Email -  Phone Number
