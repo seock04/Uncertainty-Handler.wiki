@@ -30,6 +30,19 @@
 * Ballots Counter 2: Name - Email -  Phone Number
 * Zoom Master: Name - Email -  Phone Number
 
+
+## Speech Contest Contestants
+* Samsung One Toastmasters Club
+  * Name - Email -  Phone Number
+* YeongTong Toastmasters Club
+  * Name - Email -  Phone Number
+* Life's Good Toastmasters Club
+  * Name - Email -  Phone Number
+* Cheonan Toastmasters Club
+  * Name - Email -  Phone Number
+* Mustang Mumbler Toastmasters Club
+  * Name - Email -  Phone Number
+
 ## Guide
 * [Speech Contest Training](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Speech%20Contest/1015%20training_eng.pdf)
 * [Speech Contest Rulebook in a page](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Speech%20Contest/Speech%20Contest%20Rulebook%20in%20a%20Page_English.pdf)
