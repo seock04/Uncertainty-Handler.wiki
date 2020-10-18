@@ -2,8 +2,8 @@
 * Hoseock(최호석), Nare(하나래), Paul(김민재), Rebecca(이오성)
 
 ## When
-* Date:
-* Time:
+* Date: 11/21
+* Time: 10 AM
 
 ## Where
 * Online Zoom Meeting
@@ -16,9 +16,9 @@
 * Maximum 1 or 2 or 3
 
 ## 2020 Toastmasters Area 34 Speech Contest Committee Members
-* Contest Chair: Name - Email -  Phone Number
-* Chief Judge: Name - Email -  Phone Number
-* Judge 1: Name - Email -  Phone Number
+* Contest Chair: Hoseock - seock04@gmail.com -  010-5467-8762
+* Chief Judge: Rebecca - fvstar7@hanmail.net -  010-2508-1997
+* Judge 1: Paul- minjaeg413@gmail.com -  010-9339-0154
 * Judge 2: Name - Email -  Phone Number
 * Judge 3: Name - Email -  Phone Number
 * Judge 4: Name - Email -  Phone Number
@@ -28,10 +28,11 @@
 * Timer 2: Name - Email -  Phone Number
 * Ballots Counter 1: Name - Email -  Phone Number
 * Ballots Counter 2: Name - Email -  Phone Number
-* Zoom Master: Name - Email -  Phone Number
+* Zoom Master: Nare- pupu0801@naver.com  -  01062096702
 
 
 ## Speech Contest Contestants
+### English 
 * Samsung One Toastmasters Club
   * Name - Email -  Phone Number
 * YeongTong Toastmasters Club
@@ -42,6 +43,19 @@
   * Name - Email -  Phone Number
 * Mustang Mumbler Toastmasters Club
   * Name - Email -  Phone Number
+
+### Korean
+ * Samsung One Toastmasters Club
+  * Name - Email -  Phone Number
+* YeongTong Toastmasters Club
+  * Name - Email -  Phone Number
+* Life's Good Toastmasters Club
+  * Name - Email -  Phone Number
+* Cheonan Toastmasters Club
+  * Name - Email -  Phone Number
+* Mustang Mumbler Toastmasters Club
+  * Name - Email -  Phone Number
+
 
 ## Guide
 * [Speech Contest Training](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Speech%20Contest/1015%20training_eng.pdf)
