@@ -7,6 +7,7 @@
 * [Area Visit Summary](https://bit.ly/adclubvisit)
 * [Self Introduction intro](https://github.com/seock04/Uncertainty-Handler/wiki/beginning-of-self-introduction-as-area-director)
 * [Guide document](https://github.com/seock04/Uncertainty-Handler/wiki/Guide-Documents)
+* [2020 Area Speech Contest](https://github.com/seock04/Uncertainty-Handler/wiki/2020-Area-34-Speech-Contest)
 
 
 ## My Pathway
