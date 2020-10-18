@@ -13,7 +13,7 @@
 * Who completed CC 6, or Pathways Lv.1 and Lv2
 
 ## How many Contestant from each Club to Area Level Speech Contest
-* Maximum 1 or 2 or 3
+* Maximum 1 or 2 or 3(To be decided)
 
 ## 2020 Toastmasters Area 34 Speech Contest Committee Members
 * Contest Chair: Hoseock - seock04@gmail.com -  010-5467-8762
