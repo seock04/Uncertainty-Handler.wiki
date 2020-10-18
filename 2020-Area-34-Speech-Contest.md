@@ -9,7 +9,19 @@
 * Online Zoom Meeting
 
 ## 2020 Toastmasters Area 34 Speech Contest Committee Members
-* 
+* Contest Chair: Name - Email -  Phone Number
+* Chief Judge: Name - Email -  Phone Number
+* Judge 1: Name - Email -  Phone Number
+* Judge 2: Name - Email -  Phone Number
+* Judge 3: Name - Email -  Phone Number
+* Judge 4: Name - Email -  Phone Number
+* Judge 5: Name - Email -  Phone Number
+* Tie breaking Judge : Name - Email -  Phone Number
+* Timer 1: Name - Email -  Phone Number
+* Timer 2: Name - Email -  Phone Number
+* Ballots Counter 1: Name - Email -  Phone Number
+* Ballots Counter 2: Name - Email -  Phone Number
+* Zoom Master
 
 ## Guide
 * [Speech Contest Training](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Speech%20Contest/1015%20training_eng.pdf)
