@@ -36,7 +36,7 @@
 * Samsung One Toastmasters Club
   * Name - Email -  Phone Number
 * YeongTong Toastmasters Club
-  * Name - Email -  Phone Number
+  * Jane Kim - Email -  Phone Number
 * Life's Good Toastmasters Club
   * Name - Email -  Phone Number
 * Cheonan Toastmasters Club
@@ -48,7 +48,8 @@
  * Samsung One Toastmasters Club
   * Name - Email -  Phone Number
 * YeongTong Toastmasters Club
-  * Name - Email -  Phone Number
+  * Jane Kim - Email -  Phone Number
+  * Bigeye - Email -  Phone Number
 * Life's Good Toastmasters Club
   * Name - Email -  Phone Number
 * Cheonan Toastmasters Club
