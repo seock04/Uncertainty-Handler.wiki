@@ -1,3 +1,6 @@
+<br> [올스테이 Engineering Culture 만들기](https://medium.com/allstay/%EC%98%AC%EC%8A%A4%ED%85%8C%EC%9D%B4-engineering-culture-%EB%A7%8C%EB%93%A4%EA%B8%B0-60f6aaef3eb2)<2020-10-19>
+> "Hoseock: " 함께 잘하기... 가장 중요한 건데.. 쉽지가 않다.
+
 <br> [직원의 휴가도 리더의 책임](https://blog.naver.com/hs_group/222076244842)
 > "Hoseock: " 나랑 같이 일 하는 사람이 있으면 그들의 행복도 살필줄 알아야 한다. 나의 행복만 생각해 왔다면 그는 리더의 자격이 없다.
 
