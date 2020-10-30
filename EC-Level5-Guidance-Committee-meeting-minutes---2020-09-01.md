@@ -1,5 +1,5 @@
-Participants - Kyungtae, Nare, Sunny
-Details
+### Participants - Kyungtae, Nare, Sunny
+### Details
 * it will be good if you make guide line of each role
   * I will make and share (hoseock)
 * making clear purpose of each session (what action is needed, whether question is recommended, etc)
