@@ -3,8 +3,7 @@
 * Sharing the status & plan (Hoseock)
   * Now "Talk Matters" are in season 3 and it's becoming more and more stable with new host in every week.
   * Since season 3, the host is not fixed but changed every week by members and tried to find out what we should do more to make this as sustainable.
-  * Launch independent organization for Talk Matters, as members are consistently providing feedback to me that they gets benefits from it.
-  * but it will be gradually and slowly proceeded in next step.
+  * Have plan to Launch independent organization for Talk Matters, as members are consistently providing feedback to me that they gets benefits from it but it will be gradually and slowly proceeded in next step.
 
 * Feedback from Guidance Committee
   * There are couple of feedback to add more time for discussion, however, News segment is also very important for knowledge sharing and it's in the purpose of "Talk Matters", So Instead of allocating more time for news segment, it maybe better to do more strict time control to ensure the Featured topic session which is open for the discussion. (Hoseock)
