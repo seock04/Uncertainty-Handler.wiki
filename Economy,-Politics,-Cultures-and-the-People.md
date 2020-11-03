@@ -6,6 +6,12 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
+<br> [Definition of Stock](https://www.investopedia.com/terms/s/stock.asp)
+<br> [Investing vs Trading](https://www.investopedia.com/ask/answers/12/difference-investing-trading.asp)
+<br> [Difference between fundamental and technical analysis](https://www.investopedia.com/ask/answers/difference-between-fundamental-and-technical-analysis/)
+
+
+
 <br> [Tesla, Disruptive Company](https://github.com/seock04/Uncertainty-Handler/wiki/Tesla,-Disruptive-Company)<2020-10-14>
 > "Hoseock: " I wanted to say, there are disruptive movement happening in Car industry as well as others by Tesla, and try to understand the details
 
