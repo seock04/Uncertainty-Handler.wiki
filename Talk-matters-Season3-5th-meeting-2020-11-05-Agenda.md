@@ -10,5 +10,6 @@
 ### World News - Ariel (16 min)
 
 ### Featured Topic - KT (23 min)
+* 10 Trend keywords for 2021
 
 ### Evaluation Session - Sunny (5 min)
