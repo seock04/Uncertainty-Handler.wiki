@@ -6,14 +6,10 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
-<br> [Definition of Stock](https://www.investopedia.com/terms/s/stock.asp)
-<br> [Investing vs Trading](https://www.investopedia.com/ask/answers/12/difference-investing-trading.asp)
-<br> [Difference between fundamental and technical analysis](https://www.investopedia.com/ask/answers/difference-between-fundamental-and-technical-analysis/)
+* [Definition of Stock](https://www.investopedia.com/terms/s/stock.asp)
+* [Investing vs Trading](https://www.investopedia.com/ask/answers/12/difference-investing-trading.asp)
+* [Difference between fundamental and technical analysis](https://www.investopedia.com/ask/answers/difference-between-fundamental-and-technical-analysis/)
 
-
-
-<br> [Tesla, Disruptive Company](https://github.com/seock04/Uncertainty-Handler/wiki/Tesla,-Disruptive-Company)<2020-10-14>
-> "Hoseock: " I wanted to say, there are disruptive movement happening in Car industry as well as others by Tesla, and try to understand the details
 
 <br> [![Did the stock market bottom?](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Economy%20Politics%20Cultures%20and%20The%20People/did%20the%20stock%20market%20bottom.PNG)](https://youtu.be/jW_iwk5e5y4) <2020-04-25>
 > "Hoseock: " it takes several hundred days to reach to the bottom in the crisis, and it will bounce back to up and down a couple of times before the bottom. Don't forget to be patience 
@@ -32,6 +28,10 @@ Why not study to understand them more. Love you all.
 # Technology
 * [How to Make Artificial Intelligence Less Biased](https://www.wsj.com/articles/how-to-make-artificial-intelligence-less-biased-11604415654)
 > "Hoseock: " AI can be biased just like human being... but more important thing is, the impact of AI is getting significantly more important as time goes by, what should we do now?
+
+* [Tesla, Disruptive Company](https://github.com/seock04/Uncertainty-Handler/wiki/Tesla,-Disruptive-Company)<2020-10-14>
+> "Hoseock: " I wanted to say, there are disruptive movement happening in Car industry as well as others by Tesla, and try to understand the details
+
  
 # Politics
 # Cultures
