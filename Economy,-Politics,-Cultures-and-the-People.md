@@ -28,6 +28,10 @@ Why not study to understand them more. Love you all.
 
 * [Study of Investment](https://github.com/seock04/Uncertainty-Handler/wiki/Study-of-Investment)
 > "Hoseock:" footprint of my effort to understand the investment
+
+# Technology
+* [How to Make Artificial Intelligence Less Biased](https://www.wsj.com/articles/how-to-make-artificial-intelligence-less-biased-11604415654)
+> "Hoseock: " AI can be biased just like human being... but more important thing is, the impact of AI is getting significantly more important as time goes by, what should we do now?
  
 # Politics
 # Cultures
