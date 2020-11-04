@@ -3,4 +3,12 @@
 * Questions
 
 * Words
-  
+   * rapid digitization
+   * fast-paced lifestyle changes
+   * norm 
+   * printed publication
+   * 10 fold 
+   * profitability haunts
+   * ceased 
+   * reeling
+   * With these considerations in mind
