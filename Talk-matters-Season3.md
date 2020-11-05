@@ -1,4 +1,5 @@
 ## Agenda
+* [Talk matters Season 3 6th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3-6th-meeting-2020-11-12-Agenda)<2020-11-12>
 * [Talk matters Season 3 5th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3-5th-meeting-2020-11-05-Agenda)<2020-11-05>
 * [Talk matters Season 3 4th meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3-4th-meeting-2020-10-29-Agenda)<2020-10-29>
 * [Talk matters Season 3 3rd meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Talk-matters-Season3-3rd-meeting-2020-10-22-Agenda)<2020-10-22>
