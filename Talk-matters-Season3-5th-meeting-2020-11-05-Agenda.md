@@ -4,6 +4,16 @@
 
 ### Host: Hoseock
 
+### Opening
+The New world has begun, did you know that new president of the country which is the strongest on earth is supposed to be elected today?
+but it seems that it's not easy to say, who is the winner yet, I know some of you may say, it's already the biden who is elected for the next president, but Trump seems that he does not have any intention to hand over the his position yet. Some analyst even say that biden may win the election but Trump will win from the supreme court to become the president again.
+
+Well.. I'm not sure, which one is right yet, but let's wait and see, because we do not have right to vote and it's not our country. But certainly it's more exiting than any other sports because there are so many uncertainty in USA presidential election now.
+
+Hello everyone, we are living in a world of uncertainty and but it's very clear that I'm your host today, I welcome you all to the today's Talk Matters 5th meeting of season 3.
+ 
+
+
 ### News Briefing, Domestic issue - Jinyong (16 min)
 * South Korea to allow people to exchange foreign bills at convenience stores- http://naver.me/Fz9UleLT
 * 7 billion: 'Baby Shark' becomes most-watched video on YouTube - http://naver.me/G6YjxgZO
