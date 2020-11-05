@@ -14,6 +14,6 @@
 * How voters shifted during four years of Trump - https://edition.cnn.com/interactive/2020/11/politics/election-analysis-exit-polls-2016-2020/
 
 ### Featured Topic - KT (23 min)
-* 10 Trend keywords for 2021 - https://github.com/seock04/Uncertainty-Handler/blob/master/Talk matters/Resources/Trend_Keyword_for_2021(20201105_featured_topic).pptx
+* [10 Trend keywords for 2021](https://github.com/seock04/Uncertainty-Handler/blob/master/Talk%20matters/Resources/Trend_Keyword_for_2021_20201105_featured_topic.pptx)
 
 ### Evaluation Session - Sunny (5 min)
