@@ -1,3 +1,6 @@
+* [Self Starter](https://brunch.co.kr/@insight-kmh/51?utm_source=pf_brunch&utm_campaign=weekly)<2020-11-05>
+> "Hoseock: " 말만 많고 움직이지 않는 사람이 있다. 그건 내 업무 영역이 아니라고 하는 사람이 있다. 그것 보단, 그 일을 할 수 있는 사람을 찾고 요청하고, 실행해 가는 사람이 필요한 사람이다.
+
 * [회사에서 말 잘 하는 방법](https://brunch.co.kr/@jinsekil/85)<2020-11-05>
 > "Hoseock: " 대안에 대해서 함께 생각해보고 말하자, "어쩌라고?" 소리 듣지 않게..
 
