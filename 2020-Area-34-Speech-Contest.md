@@ -49,7 +49,6 @@
   * Name - Email -  Phone Number
 * YeongTong Toastmasters Club
   * Jane Kim - Email -  Phone Number
-  * Bigeye - Email -  Phone Number
 * Life's Good Toastmasters Club
   * Name - Email -  Phone Number
 * Cheonan Toastmasters Club
