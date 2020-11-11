@@ -21,7 +21,7 @@
 * Judge 1: Tom Sohn - wangyoung.sohn@gmail.com 010-3215-3719
 * Judge 2: Ariel Kim - ariel79@nate.com, 010-6505-0352
 * Judge 3: Devendra Agarwal - sw.devendra@gmail.com - 010-6601-2900
-* Judge 4: Name - Email -  Phone Number
+* Judge 4: Sun v7pigv@gmail.com - 01034241417
 * Judge 5: Name - Email -  Phone Number
 * Tie breaking Judge : Name - Email -  Phone Number
 * Timer 1: Yongil Lee - lyikorea@gmail.com / 010-7173-2488
