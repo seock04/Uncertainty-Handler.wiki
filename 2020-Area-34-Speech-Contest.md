@@ -2,7 +2,7 @@
 * Hoseock(최호석), Nare(하나래), Paul(김민재), Rebecca(이오성)
 
 ## How many will advance to the Division Speech Contest
-* 2 from Area34
+* 2 from Area 34
 
 ## When
 * Date: 11/21
