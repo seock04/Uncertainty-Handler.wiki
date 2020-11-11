@@ -20,7 +20,7 @@
 * Chief Judge: Min Yang Minhwan69@hotmail.com 010-4253-1392
 * Judge 1: Tom Sohn - wangyoung.sohn@gmail.com 010-3215-3719
 * Judge 2: Ariel Kim - ariel79@nate.com, 010-6505-0352
-* Judge 3: Name - Email -  Phone Number
+* Judge 3: Paul- minjaeg413@gmail.com -  010-9339-0154
 * Judge 4: Name - Email -  Phone Number
 * Judge 5: Name - Email -  Phone Number
 * Tie breaking Judge : Name - Email -  Phone Number
@@ -28,7 +28,7 @@
 * Timer 2: Name - Email -  Phone Number
 * Ballots Counter 1: Yukyung - kimyk7519@naver.com - 010-4184-7519
 * Ballots Counter 2: Sunny Ryu - sunny.ryoo@gmail.com - 010-8581-2510
-* Zoom Master: Paul- minjaeg413@gmail.com -  010-9339-0154
+* Zoom Master: Yongil Lee - lyikorea@gmail.com / 010-7173-2488
 
 
 ## Speech Contest Contestants
