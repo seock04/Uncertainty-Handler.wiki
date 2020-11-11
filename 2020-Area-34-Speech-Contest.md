@@ -24,9 +24,9 @@
 * Judge 4: Name - Email -  Phone Number
 * Judge 5: Name - Email -  Phone Number
 * Tie breaking Judge : Name - Email -  Phone Number
-* Timer 1: Name - Email -  Phone Number
+* Timer 1: Yongil Lee - lyikorea@gmail.com / 010-7173-2488
 * Timer 2: Name - Email -  Phone Number
-* Ballots Counter 1: Yukyung - kimyk7519@naver.com 010-4184-7519
+* Ballots Counter 1: Yukyung - kimyk7519@naver.com - 010-4184-7519
 * Ballots Counter 2: Name - Email -  Phone Number
 * Zoom Master: Paul- minjaeg413@gmail.com -  010-9339-0154
 
