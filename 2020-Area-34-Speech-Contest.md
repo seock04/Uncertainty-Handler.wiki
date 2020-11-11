@@ -20,7 +20,7 @@
 * Chief Judge: Min Yang Minhwan69@hotmail.com 010-4253-1392
 * Judge 1: Tom Sohn - wangyoung.sohn@gmail.com 010-3215-3719
 * Judge 2: Ariel Kim - ariel79@nate.com, 010-6505-0352
-* Judge 3: Devendra Agarwal - Email - 010-6601-2900
+* Judge 3: Devendra Agarwal - sw.devendra@gmail.com - 010-6601-2900
 * Judge 4: Name - Email -  Phone Number
 * Judge 5: Name - Email -  Phone Number
 * Tie breaking Judge : Name - Email -  Phone Number
