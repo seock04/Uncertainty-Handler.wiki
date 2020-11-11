@@ -19,7 +19,7 @@
 * Contest Chair: Hoseock - seock04@gmail.com -  010-5467-8762
 * Chief Judge: Min Yang Minhwan69@hotmail.com 010-4253-1392
 * Judge 1: Tom Sohn - wangyoung.sohn@gmail.com 010-3215-3719
-* Judge 2: Name - Email -  Phone Number
+* Judge 2: Ariel Kim - Email -  Phone Number
 * Judge 3: Name - Email -  Phone Number
 * Judge 4: Name - Email -  Phone Number
 * Judge 5: Name - Email -  Phone Number
