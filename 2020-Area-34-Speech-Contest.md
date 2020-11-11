@@ -17,8 +17,8 @@
 
 ## 2020 Toastmasters Area 34 Speech Contest Committee Members
 * Contest Chair: Hoseock - seock04@gmail.com -  010-5467-8762
-* Chief Judge: Rebecca - fvstar7@hanmail.net -  010-2508-1997
-* Judge 1: Paul- minjaeg413@gmail.com -  010-9339-0154
+* Chief Judge: Min Yang Minhwan69@hotmail.com 010-4253-1392
+* Judge 1: Tom Sohn - wangyoung.sohn@gmail.com 010-3215-3719
 * Judge 2: Name - Email -  Phone Number
 * Judge 3: Name - Email -  Phone Number
 * Judge 4: Name - Email -  Phone Number
@@ -26,19 +26,19 @@
 * Tie breaking Judge : Name - Email -  Phone Number
 * Timer 1: Name - Email -  Phone Number
 * Timer 2: Name - Email -  Phone Number
-* Ballots Counter 1: Name - Email -  Phone Number
+* Ballots Counter 1: Yukyung - kimyk7519@naver.com 010-4184-7519
 * Ballots Counter 2: Name - Email -  Phone Number
-* Zoom Master: Nare- pupu0801@naver.com  -  01062096702
+* Zoom Master: Paul- minjaeg413@gmail.com -  010-9339-0154
 
 
 ## Speech Contest Contestants
 ### English 
 * Samsung One Toastmasters Club
-  * Name - Email -  Phone Number
+  * Nare- pupu0801@naver.com  -  01062096702
 * YeongTong Toastmasters Club
   * Jane Kim - Email -  Phone Number
 * Life's Good Toastmasters Club
-  * Name - Email -  Phone Number
+  * Rebecca Yi - fvstar7@hanmail.net -  010-2508-1997
 * Cheonan Toastmasters Club
   * Name - Email -  Phone Number
 * Mustang Mumbler Toastmasters Club
