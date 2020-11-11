@@ -1,8 +1,19 @@
 * Host: Hoseock
 * News: [Too much time on smartphone poses health threat](http://m.koreaherald.com/view.php?ud=20191118000889)
 * Questions
-  * 
-  * 
+  * when do you usually spend time using smart phone more than 15 min?
+  * Why do you think time used with smart phone is getting longer and longer?
+  * who is responsible for the smart phone related health issue?
+  * do you have insomnia? how is it?
+  * what are the good treatment for insomnia? any idea?
+  * what is the delayed sleep phase syndrome? and why it happen do you think?
+  * have you suffer from the dry eye syndrome before? how do you overcome it?
+  * Is there any way we can reduce the time we use smart phone? why and why not?
+  * If you should live a week without smart phone, how do you want to live and what the life will look like?
+  * Do you think there will be other device which will replace the smart phone?
+  * Do you think there will be any device that can severely influence the people's life?
+  * What will be the solution for these smart phone addiction?
+
 * Words
   * maladies - 심각한 문제, 병폐 
   * wreck - 난파선, 망가뜨리다, 파괴하다
