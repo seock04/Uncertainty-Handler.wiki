@@ -1,5 +1,5 @@
 * [친한 직원들과 멀어져야 성장한다](https://ppss.kr/archives/228124?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+ppss+%28%E3%85%8D%E3%85%8D%E3%85%85%E3%85%85%29)<2020-11-12>
-> "Hoseock: " 성장하고 싶다면 comfort zone에서 벋어나 찾아 나서자!
+> "Hoseock: " 성장하고 싶다면 comfort zone에서 벗어나 찾아 나서자!
 
 
 * [Self Starter](https://brunch.co.kr/@insight-kmh/51?utm_source=pf_brunch&utm_campaign=weekly)<2020-11-05>
