@@ -5,12 +5,16 @@
 ### Host: Kyungtae
 
 ### News Briefing, Domestic issue - Sunny (16 min)
-
+* Medical myths: Vegetarian and vegan diets - https://www.medicalnewstoday.com/articles/medical-myths-vegetarian-and-vegan-diets
+* S. Korea tests unmanned drone taxis in downtown Seoul - https://en.yna.co.kr/view/AEN20201110009151320?section=market/economy
 
 ### World News - Nare (16 min)
+* https://www.bbc.com/news/election-us-2020-54845063
+* http://m.koreaherald.com/view.php?ud=20201106000660
 
 
 ### Featured Topic - Alvina (23 min)
+* https://www.invaluable.com/blog/art-history-timeline/
 
 
 ### Evaluation Session - Hoseock (5 min)
