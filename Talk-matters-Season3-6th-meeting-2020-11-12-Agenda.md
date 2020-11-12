@@ -14,7 +14,7 @@
 
 
 ### Featured Topic - Alvina (23 min)
-* https://www.invaluable.com/blog/art-history-timeline/ - https://www.invaluable.com/blog/art-history-timeline/
+* Art History Timeline: Western Art Movements and Their Impact - https://www.invaluable.com/blog/art-history-timeline/
 
 
 ### Evaluation Session - Hoseock (5 min)
