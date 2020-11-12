@@ -1,3 +1,7 @@
+* [친한 직원들과 멀어져야 성장한다](https://ppss.kr/archives/228124?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+ppss+%28%E3%85%8D%E3%85%8D%E3%85%85%E3%85%85%29)<2020-11-12>
+> "Hoseock: " 성장하고 싶다면 comfort zone에서 벋어나 찾아 나서자!
+
+
 * [Self Starter](https://brunch.co.kr/@insight-kmh/51?utm_source=pf_brunch&utm_campaign=weekly)<2020-11-05>
 > "Hoseock: " 말만 많고 움직이지 않는 사람이 있다. 그건 내 업무 영역이 아니라고 하는 사람이 있다. 그것 보단, 그 일을 할 수 있는 사람을 찾고 요청하고, 실행해 가는 사람이 필요한 사람이다.
 
