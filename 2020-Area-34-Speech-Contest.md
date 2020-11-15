@@ -1,6 +1,9 @@
 ## 2020 Toastmasters Area 34 Speech Contest preparation committee
 * Hoseock(최호석), Nare(하나래), Paul(김민재), Rebecca(이오성)
 
+## Agenda
+* [2020 Area 34 Speech Contest Agenda](https://drive.google.com/file/d/1Pk33kNyDCZ3bEkAeThsrY-1EvpmaFgVX/view?usp=sharing)
+
 ## How many will advance to the Division Speech Contest
 * 2 from Area 34
 
