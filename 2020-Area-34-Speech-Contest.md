@@ -3,7 +3,7 @@
 
 ## Important Documents
 * [Speech Contest Agenda](https://drive.google.com/file/d/1Pk33kNyDCZ3bEkAeThsrY-1EvpmaFgVX/view?usp=sharing)
-* [Template](https://drive.google.com/file/d/1gzsondnX3PkGXYvIqdX0KZhb4tKmmhn3/view?usp=sharing)
+* [Award Template](https://drive.google.com/file/d/1gzsondnX3PkGXYvIqdX0KZhb4tKmmhn3/view?usp=sharing)
 * [Judge Guide and ballot](https://drive.google.com/file/d/1FQ8BtZGCTYemNGxqASOp53zU12bdbqeT/view?usp=sharing)
 * [Time Record Sheet](https://drive.google.com/file/d/1g6FCCiYRcm9IbLNO2h-jSwh585CGWUpr/view?usp=sharing)
 
