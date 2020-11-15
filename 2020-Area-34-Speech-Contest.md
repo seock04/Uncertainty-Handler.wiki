@@ -4,6 +4,9 @@
 ## Agenda
 * [2020 Area 34 Speech Contest Agenda](https://drive.google.com/file/d/1Pk33kNyDCZ3bEkAeThsrY-1EvpmaFgVX/view?usp=sharing)
 
+## Award Template
+* [2020 Area 34 Award Template]()
+
 ## How many will advance to the Division Speech Contest
 * 2 from Area 34
 
