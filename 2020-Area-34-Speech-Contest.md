@@ -51,7 +51,7 @@
 * Cheonan Toastmasters Club
   * Name - Email -  Phone Number
 * Mustang Mumbler Toastmasters Club
-  * Name - Email -  Phone Number
+  * Marvin Lazaro - wiredwg@gmail.com -  010-8380-9047
 
 ### Korean
  * Samsung One Toastmasters Club
