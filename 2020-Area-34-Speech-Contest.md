@@ -45,7 +45,7 @@
 * Samsung One Toastmasters Club
   * Nare- pupu0801@naver.com  -  01062096702
 * YeongTong Toastmasters Club
-  * Jane Kim - Email -  Phone Number
+  * Name - Email -  Phone Number
 * Life's Good Toastmasters Club
   * Rebecca Yi - fvstar7@hanmail.net -  010-2508-1997
 * Cheonan Toastmasters Club
@@ -57,7 +57,7 @@
  * Samsung One Toastmasters Club
   * Name - Email -  Phone Number
 * YeongTong Toastmasters Club
-  * Jane Kim - Email -  Phone Number
+  * Name - Email -  Phone Number
 * Life's Good Toastmasters Club
   * Name - Email -  Phone Number
 * Cheonan Toastmasters Club
