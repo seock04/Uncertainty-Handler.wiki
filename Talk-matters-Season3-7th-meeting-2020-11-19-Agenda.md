@@ -26,3 +26,38 @@
 * annum - 연, 해
 * counterproductive - 비생산적인
 * 84-square-meter unit - 84 제곱 미터 사이즈의 구성 단위
+* tug-of-war - 줄다리기
+* jab - 예방주사
+* pharmaceutical - 약학의, 제약의
+* undergo 겪다
+* anti-vax - 백신 반대 운동
+* inoculated - 접종하다
+* prolong - 연장시키다
+* electoral votes 
+* forbearance - (특히 잘못한 사람에 대한) 관용[관대
+* Eliminating non-compete clauses and no-poaching agreements - 경쟁사에서 인력을 빼가지 못하도록 하는 법
+* reinstate - 복귀시키다
+* Imposing - 인상적인 눈길을 끄는
+* tax havens - 조세 도피처
+* entail - 수반하다
+* arsonist - 방화범
+* fracking - 수압 파쇄법
+* muddled - 혼란스러워 하는
+* endorsed - 세로 띠
+* disproportionate rate - 불균형의 비율
+* outright - 완전한 명백한
+* reparations - 배상금, 배상물
+* Repealing - 폐지
+* discretionary - 자유재량에 의한
+* inclusionary zoning - 다세대 주택 신축이나 대단위 주택 단지 신축시 저소득층이나 중위층 소득층에게 할당할 것을 의무화
+* tenants - 세입자
+
+
+* The COVID-19 crisis
+* Jobs and wages
+* Taxes
+* Climate change
+* Racial inequality
+* Health care
+* Student loans
+* Housing
