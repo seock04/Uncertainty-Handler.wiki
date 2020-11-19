@@ -9,5 +9,7 @@
 * A primer on Joe Biden’s fiscal and economic policies - https://www.marketplace.org/2020/11/07/a-primer-on-joe-bidens-fiscal-and-economic-policies/
 
 ### Featured Topic - Joanne (23 min)
+* [New Normal](https://youtu.be/rD5qZkULSaU)
+
 
 ### Evaluation Session - Alvina (5 min)
