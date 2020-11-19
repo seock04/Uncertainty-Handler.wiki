@@ -51,8 +51,6 @@
 * discretionary - 자유재량에 의한
 * inclusionary zoning - 다세대 주택 신축이나 대단위 주택 단지 신축시 저소득층이나 중위층 소득층에게 할당할 것을 의무화
 * tenants - 세입자
-
-
 * The COVID-19 crisis
 * Jobs and wages
 * Taxes
