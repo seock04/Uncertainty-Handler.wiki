@@ -32,15 +32,12 @@
 * Judge 1: Tom Sohn - wangyoung.sohn@gmail.com 010-3215-3719
 * Judge 2: Ariel Kim - ariel79@nate.com, 010-6505-0352
 * Judge 3: Devendra Agarwal - sw.devendra@gmail.com - 010-6601-2900
-* Judge 4: Sun v7pigv@gmail.com - 01034241417
-* Judge 5: Name - Email -  Phone Number
-* Tie breaking Judge : Name - Email -  Phone Number
+* Judge 4: Sun - v7pigv@gmail.com - 01034241417
 * Timer 1: Yongil Lee - lyikorea@gmail.com / 010-7173-2488
 * Timer 2: Youngman - park.youngman@gmail.com -  010-9977-7347
 * Ballots Counter 1: Yukyung - kimyk7519@naver.com - 010-4184-7519
 * Ballots Counter 2: Sunny Ryu - sunny.ryoo@gmail.com - 010-8581-2510
 * Zoom Master: Paul- minjaeg413@gmail.com -  010-9339-0154
-
 
 ## Speech Contest Contestants
 ### English 
