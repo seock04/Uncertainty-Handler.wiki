@@ -24,7 +24,7 @@
 * Who completed CC 6, or Pathways Lv.1 and Lv2
 
 ## How many Contestant from each Club to Area Level Speech Contest
-* Maximum 1 or 2 or 3(To be decided)
+* Maximum number not needed
 
 ## 2020 Toastmasters Area 34 Speech Contest Committee Members
 * Contest Chair: Hoseock - seock04@gmail.com -  010-5467-8762
@@ -36,7 +36,7 @@
 * Judge 5: Name - Email -  Phone Number
 * Tie breaking Judge : Name - Email -  Phone Number
 * Timer 1: Yongil Lee - lyikorea@gmail.com / 010-7173-2488
-* Timer 2: Name - Email -  Phone Number
+* Timer 2: Youngman - Email -  010-9977-7347
 * Ballots Counter 1: Yukyung - kimyk7519@naver.com - 010-4184-7519
 * Ballots Counter 2: Sunny Ryu - sunny.ryoo@gmail.com - 010-8581-2510
 * Zoom Master: Paul- minjaeg413@gmail.com -  010-9339-0154
