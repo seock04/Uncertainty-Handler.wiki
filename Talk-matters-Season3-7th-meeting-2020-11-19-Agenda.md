@@ -1,4 +1,10 @@
 ### Host - Hoseock
+Opening: Do you know what is the meaning of anti-vax? it's a movement against vaccine jab of covid 19. These people does not want to get a vaccine because of various different reason. Recently, a few pharmaceutical company like 화이자 and 모더나, 아스트라제네카 has announced that their vaccine is more than 90% or 95% effective on people. But strangely, it seems that still there are many people who can not have a faith on those because of the duration of the time that was used to develop and test the effectiveness as well as the side effect of them.
+
+But anyway, world is in different phase now I guess, and in this kind of season, things are changed. so we should be watching the flow of the changes to catch the chances for our life. 
+
+Hello everyone, welcome to the talk matters season 3, and I'm your host, Hoseock. 
+
 
 ### News Briefing, Domestic issue - Jinyong (16 min)
 * [News Focus] Korea 6th highest in household debt in OECD - http://naver.me/xc7eHIlU
