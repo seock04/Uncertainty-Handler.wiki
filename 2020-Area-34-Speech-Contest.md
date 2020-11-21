@@ -1,6 +1,19 @@
 ## 2020 Toastmasters Area 34 Speech Contest preparation committee
 * Hoseock(최호석), Nare(하나래), Paul(김민재), Rebecca(이오성)
 
+
+## Contest Result of Area 34
+* English
+  * 1st - Marvin Lazaro - wiredwg@gmail.com -  010-8380-9047 
+  * 2nd - Nare- pupu0801@naver.com  -  01062096702
+  * 3rd - Rebecca Yi - fvstar7@hanmail.net -  010-2508-1997
+
+## Contest Result of Area 33
+* English 
+  * 1st - Yonggeun Seo - 010 5636 7207
+* Korean
+  * 1st - 서용근 - 010 5636 7207
+
 ## Important Documents
 * [Speech Contest Agenda](https://drive.google.com/file/d/1Pk33kNyDCZ3bEkAeThsrY-1EvpmaFgVX/view?usp=sharing)
   * [Agenda in sheet](https://docs.google.com/spreadsheets/d/1Pk33kNyDCZ3bEkAeThsrY-1EvpmaFgVX/edit#gid=1557927050)
