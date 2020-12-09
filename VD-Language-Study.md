@@ -2,7 +2,8 @@ Members: 박수인, 김소연, 김영일, 최호석
 Period: 2020.10 ~ 12
 
 Agenda
-* [8th English2 VD Language Study](https://github.com/seock04/Uncertainty-Handler/wiki/VD-Language-Study-7th-2020-12-02-Agenda)<2020-12-02>
+* [9th English2 VD Language Study](https://github.com/seock04/Uncertainty-Handler/wiki/VD-Language-Study-9th-2020-12-09-Agenda)<2020-12-09>
+* [8th English2 VD Language Study](https://github.com/seock04/Uncertainty-Handler/wiki/VD-Language-Study-8th-2020-12-02-Agenda)<2020-12-02>
 * [7th English2 VD Language Study](https://github.com/seock04/Uncertainty-Handler/wiki/VD-Language-Study-7th-2020-11-25-Agenda)<2020-11-25>
 * [6th English2 VD Language Study](https://github.com/seock04/Uncertainty-Handler/wiki/VD-Language-Study-6th-2020-11-18-Agenda)<2020-11-18>
 * [5th English2 VD Language Study](https://github.com/seock04/Uncertainty-Handler/wiki/VD-Language-Study-5th-2020-11-11-Agenda)<2020-11-11>
