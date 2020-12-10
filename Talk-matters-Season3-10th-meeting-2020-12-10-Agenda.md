@@ -7,7 +7,7 @@
 ### World News - KT (16 min)
 Current vaccine status & Future vaccine technology
 * Coronavirus Vaccine Tracker - https://www.nytimes.com/interactive/2020/science/coronavirus-vaccine-tracker.html
-* https://scitechdaily.com/major-scientific-advance-deepmind-ai-alphafold-solves-50-year-old-grand-challenge-of-protein-structure-prediction/
+* Major Scientific Advance: DeepMind AI AlphaFold Solves 50-Year-Old Grand Challenge of Protein Structure Prediction - https://scitechdaily.com/major-scientific-advance-deepmind-ai-alphafold-solves-50-year-old-grand-challenge-of-protein-structure-prediction/
 
 ### Featured Topic - Sunny (23 min)
 * Work at home 
