@@ -9,6 +9,7 @@
 ### Goal
 * Sustainable and Predictable Schedule management
   * All the host will have responsibility to
+    * participate the "Talk Matter" like "officers in Toastmasters" to make decision for the future.
     * participate the retrospective meeting for the future improvement.(maybe every 10 weeks when new season start)
     * assign themselves to the date in schedule of the Talk matters where they want to run the show periodically.
     * collect the news and featured topics or any materials that will be used in the show
