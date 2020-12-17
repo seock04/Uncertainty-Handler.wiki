@@ -1,7 +1,10 @@
 ### Abstraction - Sustainable and Expandable Education Platform for all Leaders 
 <br> This time we have candidates of Host from the previous Season who tried Host at least one time.
-<br> Candidate: Nare, Yongil, Alvina, Sunny, Hoseock, Kyungtae
+<br><b> Candidate: Nare, Yongil, Alvina, Sunny, Hoseock, Kyungtae
 <br> With these brilliant talent, we will start the new season which will be more sustainable, predictable and accountable from the guest and participants
+
+### Final Host for this season and order for the Talk Matters
+* TBD
 
 ### Goal
 * Sustainable and Predictable Schedule management
