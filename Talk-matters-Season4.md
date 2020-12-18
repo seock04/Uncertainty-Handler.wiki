@@ -7,7 +7,7 @@
 * Yongil, Sunny, Hoseock, BigEye
 
 ### Meeting Agenda
-* [Season4 Preparation Meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Season4-Preparation-Meeting-1-2020-12-17)<2020-12-17>
+* [Season4 Preparation Meeting 1](https://github.com/seock04/Uncertainty-Handler/wiki/Season4-Preparation-Meeting-1-2020-12-17)<2020-12-17>
 
 ### Goal
 * Sustainable and Predictable Schedule management
