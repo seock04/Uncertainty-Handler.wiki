@@ -1,9 +1,10 @@
 # Everything related to Code Review
 
 ## [For the better Code Review](https://github.com/seock04/Uncertainty-Handler/wiki/Best-Reviewer-Training)
+* Clean Code
+* Clean Architecture
 * Communication & Culture
 * Concept of Agile
-* Clean Code
 * Test Driven Development 
 * Refactoring
 * Secured Coding
