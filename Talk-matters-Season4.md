@@ -4,7 +4,7 @@
 <br> With these brilliant talent, we will start the new season which will be more sustainable, predictable and accountable from the guest and participants
 
 ### Final Host for this season and order for the Talk Matters
-* TBD
+* Yongil, Sunny, Hoseock, BigEye
 
 ### Goal
 * Sustainable and Predictable Schedule management
