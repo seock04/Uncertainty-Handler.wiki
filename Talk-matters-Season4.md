@@ -6,6 +6,9 @@
 ### Final Host for this season and order for the Talk Matters
 * Yongil, Sunny, Hoseock, BigEye
 
+### Meeting Agenda
+* [Season4 Preparation Meeting](https://github.com/seock04/Uncertainty-Handler/wiki/Season4-Preparation-Meeting-1-2020-12-17)<2020-12-17>
+
 ### Goal
 * Sustainable and Predictable Schedule management
   * All the host will have responsibility to
@@ -24,6 +27,7 @@
 * Expandable platform for more people 
   * By using "somoim" - 수원 스테디 영어스터디, we will have continuous source of Guests to participate Talk matters 
   * We will post online meeting agenda at least 8 hours before the meeting to somoim to join SOTM open kakao chat group for the further notice of the meeting.
+
 
   
 
