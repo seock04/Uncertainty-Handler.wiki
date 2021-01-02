@@ -1,6 +1,6 @@
 ## SW Engineer 
 * [Work experiences](https://github.com/seock04/Uncertainty-Handler/wiki/Work-Experiences)
-* [SW Certification](https://github.com/seock04/Uncertainty-Handler/wiki/Samsung-Software-Certification)
+* [Algorithm Challenge](https://github.com/seock04/Uncertainty-Handler/blob/master/Data%20Structure%20and%20Algorithm/README.md)
 * [System Design](https://github.com/seock04/Uncertainty-Handler/wiki/System-Design)
 * [Security](https://github.com/seock04/Uncertainty-Handler/wiki/Security)
 
@@ -23,5 +23,5 @@
 ## Beyond
 * [Economy, Politics, Cultures and The People](https://github.com/seock04/Uncertainty-Handler/wiki/Economy,-Politics,-Cultures-and-the-People)
 
-## Me
+# Me
 * [Hoseock Choi](https://github.com/seock04/Uncertainty-Handler/wiki/Hoseock-Choi)
