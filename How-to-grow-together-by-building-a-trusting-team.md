@@ -1,3 +1,7 @@
+* [IDEO’s Culture of Helping](https://hbr.org/2014/01/ideos-culture-of-helping)
+* [‘마이크로매니징’을 피하면서 직원들을 돕는 방법](https://www.hbrkorea.com/article/view/atype/ma/category_id/2_1/article_no/1661/page/1)
+> Amazing Article for the leader!
+
 * [사장님, 직원들 욕하기 전에 이 질문 해보셨어요?](https://brunch.co.kr/@kkw119/207)<2020-07-14>
 > "Hoseock: " 나와 함께 하는 사람들이 있다면 이렇게 질문해보자 "당신이 인정받고 싶은 단 한가지는 무엇인가요" 그리고, 그렇게 해주자, 소중한 사람일 수록, 꼭 한번은 이렇게 해주자. 그럼 인생이 바뀔 것 같다.
 
