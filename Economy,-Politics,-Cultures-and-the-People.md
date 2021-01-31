@@ -6,6 +6,9 @@ Why not study to understand them more. Love you all.
 
 
 # Economy
+<br> [Game Stop(GME), battle between retail invester vs Hedge Funds](https://github.com/seock04/Uncertainty-Handler/blob/master/Talk%20matters/Game%20Stop%20-%20Battle%20between%20Retail%20Investor%20vs%20Hedge%20Fund%20Company.md)
+> This was a topic that I used for Talk Matters in 2021 02 04.
+
 * [Definition of Stock](https://www.investopedia.com/terms/s/stock.asp)
 * [Investing vs Trading](https://www.investopedia.com/ask/answers/12/difference-investing-trading.asp)
 * [Difference between fundamental and technical analysis](https://www.investopedia.com/ask/answers/difference-between-fundamental-and-technical-analysis/)
