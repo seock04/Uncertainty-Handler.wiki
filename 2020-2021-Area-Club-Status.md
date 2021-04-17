@@ -44,4 +44,4 @@
   * President: Heekyu 단톡방 참여중
   * VPE: Marvin(WireDWG) 단톡방 참여중
   * Visiting Plan: September 5th, October 3rd, November 7th, December 5th
-  * Visited At: [August 1st](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2020-08-01)
+  * Visited At: [August 1st](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2020-08-01), [21 April 17](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2021-04-17)
