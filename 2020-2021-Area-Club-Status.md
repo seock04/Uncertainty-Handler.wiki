@@ -12,7 +12,7 @@
   * President: 이오성 Rebecca 단톡방 참여중
   * VPE: 이예형 Rebecca 단톡방 참여중
   * Visiting Plan:  August 18th, September 15th, October 20th, November 17th, December 15th
-  * Visited at: [July 28th](https://github.com/seock04/Uncertainty-Handler/wiki/2020-July-28th-Osan-Toastmasters-meeting)
+  * Visited at: [20Y July 28th](https://github.com/seock04/Uncertainty-Handler/wiki/2020-July-28th-Osan-Toastmasters-meeting), [21Y April 20th](https://github.com/seock04/Uncertainty-Handler/wiki/2021-April-20th-Life's-Good-Toastmasters-meeting)
 
 * [Mustang Mumblers](https://www.toastmasters.org/Find-a-Club/02600429-mustang-mumblers)
   * They stop gathering since social distancing level become 2nd since 2020 8 20
@@ -44,4 +44,4 @@
   * President: Heekyu 단톡방 참여중
   * VPE: Marvin(WireDWG) 단톡방 참여중
   * Visiting Plan: September 5th, October 3rd, November 7th, December 5th
-  * Visited At: [August 1st](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2020-08-01), [21 April 17](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2021-04-17)
+  * Visited At: [20Y August 1st](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2020-08-01), [21Y April 17](https://github.com/seock04/Uncertainty-Handler/wiki/Visit-to-Cheonan-Toastmasters-at-2021-04-17)
