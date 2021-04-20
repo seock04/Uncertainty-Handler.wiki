@@ -10,13 +10,16 @@
 * Peter (김민섭)
 * Lowell
 * Rebecca 2  
-
-*Jewel
+* Jewel
 * Gracelyn
-  
 * Rebecca Yi
 * Hoseock 
 * goldy
+
+### Atmosphere
+* Everyone looks comfortable and every one participated the meeting well
+* warm welcome to the visitors 
+* had 2~3 min of break time during the meeting and they had small chat, it was nice to talk to each other 👍   
 
 
 
