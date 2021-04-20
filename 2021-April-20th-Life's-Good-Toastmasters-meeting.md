@@ -16,6 +16,9 @@
 * Hoseock 
 * goldy
 
+### Role Taking
+* decide Toastmaster of next week 
+* decide the speaker of next week  
 ### Atmosphere
 * Everyone looks comfortable and every one participated the meeting well
 * warm welcome to the visitors 
