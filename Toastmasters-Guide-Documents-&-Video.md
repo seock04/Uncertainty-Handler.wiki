@@ -13,5 +13,8 @@
 * [Speechcrafter Overview for Coordinator](https://www.youtube.com/watch?v=MGSqlByohMA)
 * [Getting Started on Base Camp as Speechcraft Coordinator](https://www.youtube.com/watch?v=0z3qD3UkGDc)
 
+## Online Meeting Guide
+* [Toastmasters Online Meeting Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Toastmasters-Online-Meetings)
+
 ## Dirstrict Leadership
 * [TBD]
