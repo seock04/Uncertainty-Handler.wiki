@@ -10,7 +10,7 @@
 
 ## Speech Craft Coordination
 * [Speechcraft Website](https://speechcraft.toastmasters.org/)
-* [Speechcrafter Overview for Coordinator] https://www.youtube.com/watch?v=MGSqlByohMA
+* [Speechcrafter Overview for Coordinator](https://www.youtube.com/watch?v=MGSqlByohMA)
 * [Getting Started on Base Camp as Speechcraft Coordinator](https://www.youtube.com/watch?v=0z3qD3UkGDc)
 
 ## Dirstrict Leadership
