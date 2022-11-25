@@ -1,1 +1,0 @@
-[Club Proxy Assignment](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/How to assign your club proxy.pdf)
