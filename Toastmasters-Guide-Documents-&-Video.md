@@ -14,4 +14,4 @@
 * [Getting Started on Base Camp as Speechcraft Coordinator](https://www.youtube.com/watch?v=0z3qD3UkGDc)
 
 ## Dirstrict Leadership
-* [Club Proxy Assignment](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/How to assign your club proxy.pdf)
+* [Club Proxy Assignment] - https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/How to assign your club proxy.pdf
