@@ -36,3 +36,7 @@
 ![image](https://user-images.githubusercontent.com/25078884/224517989-b5b8c6c2-a6a6-4f00-9b05-a3102bcc4710.png)
 ![image](https://user-images.githubusercontent.com/25078884/224518003-d62b4695-bda6-4b7e-a2b2-ab6ed7032dfc.png)
 
+#FAQ
+* 
+![image](https://user-images.githubusercontent.com/25078884/224518028-552af913-c279-4ebb-a9d8-fa333f20401b.png)
+
