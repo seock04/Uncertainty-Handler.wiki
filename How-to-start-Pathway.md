@@ -1,3 +1,5 @@
+* [Pathways Introduction](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
+
 ### Choose a Path
 ![image](https://user-images.githubusercontent.com/25078884/224517312-35a61397-c8c2-4868-8cd3-5dbfa02bd914.png)
 ### Select Your Preferences
@@ -31,4 +33,4 @@
 ### Pathways DTM Journey
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/12.%20Pathway%20DTM%20Journey.PNG)
 
-### [Member Completing Projects](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits)
+* [How to get credit for your level completion](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits)
