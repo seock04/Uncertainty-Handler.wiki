@@ -30,3 +30,5 @@
 
 ### Pathways DTM Journey
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/12.%20Pathway%20DTM%20Journey.PNG)
+
+### [Member Completing Projects](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits)
