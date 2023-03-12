@@ -7,7 +7,7 @@
 ### Checkout? from 2nd Pathway
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/02-1.%20checkout.PNG)
 ### Go to Base Camp
-![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/03.%20go%20to%20base%20camp.PNG)
+![image](https://user-images.githubusercontent.com/25078884/224517286-ba7c1830-7cd1-46e5-84cd-91f54da8bee4.png)
 ### Path and Learning
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/04.%20path%20and%20learning.PNG)
 ### See curriculum progress and launch your project
