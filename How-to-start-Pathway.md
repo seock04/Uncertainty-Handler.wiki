@@ -4,6 +4,15 @@
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/01.%20select%20your%20preferences.PNG)
 ### Compare and make your selection
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/02.%20compare%20and%20make%20your%20selection.PNG)
+### Paths and Structure
+#### How many projects in one path?
+![image](https://user-images.githubusercontent.com/25078884/224517387-fbc369e7-b817-4020-8bfe-0e10360299cd.png)
+![image](https://user-images.githubusercontent.com/25078884/224517392-bf71dec9-e5d6-458f-a731-4cda6f51e92f.png)
+![image](https://user-images.githubusercontent.com/25078884/224517396-07da4b33-7b70-450d-9369-b235621bd4a4.png)
+#### Path by Focus
+![image](https://user-images.githubusercontent.com/25078884/224517408-dde358e1-88a0-46fc-a26b-33b9e80919c5.png)
+![image](https://user-images.githubusercontent.com/25078884/224517421-ff0986a4-e11d-4216-91fb-6732722b3b09.png)
+
 ### Checkout? from 2nd Pathway
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/02-1.%20checkout.PNG)
 ### Go to Base Camp
