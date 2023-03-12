@@ -1,5 +1,5 @@
 ### Choose a Path
-![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/00.%20choose%20a%20path.PNG)
+![image](https://user-images.githubusercontent.com/25078884/224517312-35a61397-c8c2-4868-8cd3-5dbfa02bd914.png)
 ### Select Your Preferences
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/01.%20select%20your%20preferences.PNG)
 ### Compare and make your selection
