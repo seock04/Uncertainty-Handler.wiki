@@ -1,3 +1,6 @@
+* [Introduction](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
+* [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway)
+
 ##  Member Completing Levels
 
 ### Run the “Level Completion” task
@@ -30,3 +33,6 @@
 
 
 ### Badges & Certificates
+![image](https://user-images.githubusercontent.com/25078884/224517989-b5b8c6c2-a6a6-4f00-9b05-a3102bcc4710.png)
+![image](https://user-images.githubusercontent.com/25078884/224518003-d62b4695-bda6-4b7e-a2b2-ab6ed7032dfc.png)
+
