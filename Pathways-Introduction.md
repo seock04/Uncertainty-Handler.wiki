@@ -1,5 +1,3 @@
-* [Pathways Introduction](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
-
 ## Intro page
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/00.%20Intro%20page.PNG)
 
