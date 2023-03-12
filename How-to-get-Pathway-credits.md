@@ -1,12 +1,17 @@
 ##  Member Completing Levels
 
 ### Run the “Level Completion” task
+![image](https://user-images.githubusercontent.com/25078884/224517573-cec1b33b-29c5-4caf-af2e-cceb00368749.png)
+<br>
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/member%20completing%20levels/00.%20run%20level%20completion%20task.PNG)
 
 ### Notify your VPE & Base Camp Managers
 * Talk to your VPE & Base Camp Manager to complete your level completion request
 
 ### Base Camp Manager Approving Levels & Awards
+![image](https://user-images.githubusercontent.com/25078884/224517619-ba57524d-812a-4fb1-b709-7a9c78553090.png)
+
+
 * Base Camp Manager: VPE, Pres or Secretary
   * Log in as Base Camp Manager
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/member%20completing%20levels/01.%20login%20as%20base%20camp%20manager.PNG)
