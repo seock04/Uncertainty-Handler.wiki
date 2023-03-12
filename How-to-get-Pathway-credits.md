@@ -24,4 +24,9 @@
 
 * VPE (or Any Officer)
   * Submit Level award in Club Central
-![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/member%20completing%20levels/04%20submit%20member%20level%20at%20club%20central.PNG)
+![image](https://user-images.githubusercontent.com/25078884/224517671-d52550e8-026c-4e18-9d00-34c0facb1e6d.png)
+![image](https://user-images.githubusercontent.com/25078884/224517682-fd275acb-09d2-449a-92fb-bc87104dc18d.png)
+![image](https://user-images.githubusercontent.com/25078884/224517706-226e86f4-dd85-469a-92e1-489b1e563cb6.png)
+
+
+### Badges & Certificates
