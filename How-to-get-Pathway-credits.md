@@ -44,3 +44,5 @@ Should you decide that it is appropriate for you as a learner, you may complete 
 * Who are the Base Camp manager?
   * VPE mainly, President, Secretary can also do the job
 
+* [Introduction](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
+* [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway)
