@@ -37,6 +37,10 @@
 ![image](https://user-images.githubusercontent.com/25078884/224518003-d62b4695-bda6-4b7e-a2b2-ab6ed7032dfc.png)
 
 #FAQ
-* 
-![image](https://user-images.githubusercontent.com/25078884/224518028-552af913-c279-4ebb-a9d8-fa333f20401b.png)
+* Can I complete projects and levels in any order I choose?
+  * Projects in Pathways build in complexity across levels. The levels in each path are designed to be completed sequentially. For example, you may learn about organizing a small event in Level 4 of your path. At Level 5, you may then work on a developing and implementing a larger event. The sequential order, time to complete projects, and opportunity to apply what you learn throughout your path, is by design.
+Should you decide that it is appropriate for you as a learner, you may complete levels and projects in the order of your choice.
+
+* Who are the Base Camp manager?
+  * VPE mainly, President, Secretary can also do the job
 
