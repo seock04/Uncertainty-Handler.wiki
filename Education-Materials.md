@@ -1,6 +1,6 @@
 ## Pathways 
 * [Official Pathway Guide](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/ENG_Pathway%20Introduction.pptx)
-* [How to become a Toastmasters Member]()
+* [How to become a Toastmasters Member](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-become-a-Toasmaters-club-member-and-Start-Toastmasters-journey)
 * [Introduction of Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
 * [How to start your pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway)
 * [How to get credit for your level completion](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits)
