@@ -28,8 +28,8 @@ Gender (Male/Female/Other):<br>
 Toastmasters 가입비(평생 1회) $20 <br>
 클럽 운영비(월, KRW) 1000원 <br>
 월 회비(월) $7.5 <br>
-Exchange Rate(환율): 1,310 KRW/$ (2023.3)
-Total: 91,150원
+Exchange Rate(환율): 1,310 KRW/$ (2023.3) <br>
+Total: 91,150원 <br>
 #### ----------------------------
 
 * ** SOTM Treasurer  Info: Bank Account: Kakao Bank 3333-11-7678318 이용일 **
