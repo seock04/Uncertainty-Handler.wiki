@@ -1,9 +1,10 @@
-### How to become a Toasmaters club member and Start Toastmasters journey
+### How to become a Toasmaters club member 
+#### and Start Toastmasters journey
 * Toastmasters journey always start by visiting the club meeting, and in order to fully use the toastmasters resources including educational materials, you need to become a member
 
 * Fill out bellow and send it to your Treasurer or Vice President of Membership or 총무님/회장님 of your club after transfer the membership fee as well as the your club operation fee. (please check the amount of the money below)
   * This information will be used to register you as a official member of [Toastmasters International](www.toastmasters.org).
-----------------------------------------------
+<pr> ---------------------------------------------- <pr>
 [New Applicant doc](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/ClubOperation/New_Applicant_Information.md)
 
 Last name/Surname: <br>
@@ -31,7 +32,18 @@ Exchange Rate(환율): 1,310 KRW/$ (2023.3)
 Total: 91,150원
 <pr>-----------------------------------------------<pr>
 
-SOTM Treasurer  Info: Bank Account: Kakao Bank 3333-11-7678318 이용일
+** SOTM Treasurer  Info: Bank Account: Kakao Bank 3333-11-7678318 이용일 **
+
+#### Then.. What's Next?
+
+* 1) Check your email box to see registration success email from Toastmasters International and change your password
+* 2) Change your personal information if you need
+* 3) go to www.toastmasters.org and login
+* 4) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
+* 5) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
+* 6) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
+* 7) Don't forget to get credential!! to get credential see [How to get Pathway credidential](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits) 
+
 
 
 
