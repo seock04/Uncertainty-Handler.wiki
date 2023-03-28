@@ -1,7 +1,8 @@
 ## Pathways 
 * [Official Pathway Guide](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/ENG_Pathway%20Introduction.pptx)
-* [Introduction](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
-* [How to start](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway)
+* [How to become a Toastmasters Member]()
+* [Introduction of Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction)
+* [How to start your pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway)
 * [How to get credit for your level completion](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits)
 * [District 93](https://district93.org)
 
