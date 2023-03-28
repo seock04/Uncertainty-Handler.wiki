@@ -4,10 +4,10 @@
 
 * Fill out bellow and send it to your Treasurer or Vice President of Membership or 총무님/회장님 of your club after transferring the membership fee (including your club operation fee). (please check the amount of the money below)
   * This information will be used to register you as a official member of [Toastmasters International](www.toastmasters.org).
-
+#### ----------------------------
 
 #### [New Applicant doc](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/ClubOperation/New_Applicant_Information.md)<br>
-
+#### ----------------------------
 Last name/Surname: <br>
 First name: <br>
 Middle name:<br>
@@ -23,7 +23,7 @@ Postal code:<br>
 Mobile phone number: <br>
 Email address: <br>
 Gender (Male/Female/Other):<br>
-
+#### ----------------------------
 #### Term 1st: Apr-Sep(6 Month) / 2nd Oct-Mar(6 Month)
 Toastmasters 가입비(평생 1회) $20 <br>
 클럽 운영비(월, KRW) 1000원 <br>
