@@ -4,8 +4,9 @@
 
 * Fill out bellow and send it to your Treasurer or Vice President of Membership or 총무님/회장님 of your club after transfer the membership fee as well as the your club operation fee. (please check the amount of the money below)
   * This information will be used to register you as a official member of [Toastmasters International](www.toastmasters.org).
+
 <pr> ---------------------------------------------- <pr>
-[New Applicant doc](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/ClubOperation/New_Applicant_Information.md)
+[New Applicant doc](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/ClubOperation/New_Applicant_Information.md)<br>
 
 Last name/Surname: <br>
 First name: <br>
@@ -23,26 +24,26 @@ Mobile phone number: <br>
 Email address: <br>
 Gender (Male/Female/Other):<br>
 
-<pr>---------------------------------------------- <pr>
+<pr> ---------------------------------------------- <pr>
 Term 1st: Apr-Sep(6 Month) / 2nd Oct-Mar(6 Month)
 Toastmasters 가입비(평생 1회) $20 <br>
 클럽 운영비(월, KRW) 1000원 <br>
 월 회비(월) $7.5 <br>
 Exchange Rate(환율): 1,310 KRW/$ (2023.3)
 Total: 91,150원
-<pr>-----------------------------------------------<pr>
+<pr> ----------------------------------------------- <pr>
 
-** SOTM Treasurer  Info: Bank Account: Kakao Bank 3333-11-7678318 이용일 **
+* ** SOTM Treasurer  Info: Bank Account: Kakao Bank 3333-11-7678318 이용일 **
 
 #### Then.. What's Next?
 
-* 1) Check your email box to see registration success email from Toastmasters International and change your password
-* 2) Change your personal information if you need
-* 3) go to www.toastmasters.org and login
-* 4) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
-* 5) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
-* 6) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
-* 7) Don't forget to get credential!! to get credential see [How to get Pathway credidential](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits) 
+1) Check your email box to see registration success email from Toastmasters International and change your password
+2) Change your personal information if you need
+3) go to www.toastmasters.org and login
+4) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
+5) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
+6) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
+7) Don't forget to get credential!! to get credential see [How to get Pathway credidential](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits) 
 
 
 
