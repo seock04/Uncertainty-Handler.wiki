@@ -36,13 +36,14 @@ Total: 91,150원 <br>
 
 #### Then.. What's Next?
 
-1) Check your email box to see registration success email from Toastmasters International and change your password
-2) Change your personal information if you need
-3) go to www.toastmasters.org and login
-4) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
-5) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
-6) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
-7) Don't forget to get credential!! to get credential see [How to get Pathway credidential](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits) 
+1) Check your email box to see registration success email from Toastmasters International
+2) then visit [Toastmasters International](www.toastmasters.org) and setup your password
+3) Change your personal information if you need
+4) go to www.toastmasters.org and login
+5) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
+6) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
+7) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
+8) Don't forget to get credential!! to get credential see [How to get Pathway credidential](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits) 
 
 
 
