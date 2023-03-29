@@ -24,14 +24,21 @@ Email address: <br>
 Gender (Male/Female/Other):<br>
 #### ----------------------------
 #### Term 1st: Apr-Sep(6 Month) / 2nd Oct-Mar(6 Month)
+New Member <pr>
 Toastmasters 가입비(평생 1회) $20 <br>
-클럽 운영비(월, KRW) 1000원 <br>
-월 회비(월) $7.5 <br>
-Exchange Rate(환율): 1,310 KRW/$ (2023.3) <br>
-Total: 91,150원 <br>
+클럽 운영비(1000 KRW/월, KRW) 6000원 <br>
+월 회비($7.5/월) $45 <br>
+Total: 92,000원 <br>
+
+Existing Member <pr>
+클럽 운영비(1000 KRW/월, KRW) 6000원 <br>
+월 회비($7.5/월) $45 <br>
+Total: 66,000원 <br>
+
+* SOTM Treasurer Info: Bank Account: Kakao Bank 3333-11-7678318 이용일
 #### ----------------------------
 
-* ** SOTM Treasurer  Info: Bank Account: Kakao Bank 3333-11-7678318 이용일 **
+
 
 #### Then.. What's Next?
 
