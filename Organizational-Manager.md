@@ -1,4 +1,5 @@
 ## Organizational Manager
+* [Software Engineering at Google](https://abseil.io/resources/swe-book/html/toc.html)
 
 * [초짜 매니저 가이드](https://www.andrewahn.co/silicon-valley/first-time-manager-guide/)<2020-06-07>
 > "Hoseock: " 나는 매니저일까? 실무자일까? 이 글을 보면서, 반은 매니저이고 반은 실무자인 나에 대해 궁금해졌다. 과연 나는 어떤 위치에서 일을 하고 있는가?
