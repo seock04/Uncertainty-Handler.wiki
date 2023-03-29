@@ -1,5 +1,6 @@
 ## Organizational Manager 
 * [Software Engineering at Google](https://abseil.io/resources/swe-book/html/toc.html)
+> "Hoseock: " 23년 독서토론에서 다룬 책이다. 구글에서의 SW 개발은 어떤 식으로 진행될 지 많은 것을 이야기 해 주는 책
 
 * [초짜 매니저 가이드](https://www.andrewahn.co/silicon-valley/first-time-manager-guide/)
 > "Hoseock: " 나는 매니저일까? 실무자일까? 이 글을 보면서, 반은 매니저이고 반은 실무자인 나에 대해 궁금해졌다. 과연 나는 어떤 위치에서 일을 하고 있는가?
