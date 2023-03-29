@@ -1,5 +1,4 @@
-### How to become a Toasmaters club member 
-#### and Start Toastmasters journey
+### How to become a club member and start your Toastmasters journey
 * Toastmasters journey always start by visiting the club meeting, and in order to fully use the toastmasters resources including educational materials, you need to become a member
 
 * Fill out bellow and send it to your Treasurer or Vice President of Membership or 총무님/회장님 of your club after transferring the membership fee (including your club operation fee). (please check the amount of the money below)
