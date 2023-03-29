@@ -43,9 +43,9 @@ Total: 66,000원 <br>
 #### Then.. What's Next?
 
 1) Check your email box to see registration success email from Toastmasters International
-2) then visit [Toastmasters International](https://www.toastmasters.org/) and setup your password
+2) Visit [Toastmasters International](https://www.toastmasters.org/) and setup your password
 3) Change your personal information if you need
-4) go to [www.toastmasters.org](https://www.toastmasters.org/) and login
+4) Go to [www.toastmasters.org](https://www.toastmasters.org/) and login
 5) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
 6) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
 7) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
