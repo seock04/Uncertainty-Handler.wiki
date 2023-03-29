@@ -34,7 +34,7 @@ Existing Member <br>
 클럽 운영비(1000 KRW/월, KRW) 6000원 <br>
 월 회비($7.5/월) $45 <br>
 Total: 66,000원 <br>
-
+* Notice: total price can be changed based on the exchange rate 
 * SOTM Treasurer Info: Bank Account: Kakao Bank 3333-11-7678318 이용일
 #### ----------------------------
 
