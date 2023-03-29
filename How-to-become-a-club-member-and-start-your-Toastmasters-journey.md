@@ -24,13 +24,13 @@ Email address: <br>
 Gender (Male/Female/Other):<br>
 #### ----------------------------
 #### Term 1st: Apr-Sep(6 Month) / 2nd Oct-Mar(6 Month)
-New Member <pr>
+New Member <br>
 Toastmasters 가입비(평생 1회) $20 <br>
 클럽 운영비(1000 KRW/월, KRW) 6000원 <br>
 월 회비($7.5/월) $45 <br>
 Total: 92,000원 <br>
-
-Existing Member <pr>
+#### <br>
+Existing Member <br>
 클럽 운영비(1000 KRW/월, KRW) 6000원 <br>
 월 회비($7.5/월) $45 <br>
 Total: 66,000원 <br>
