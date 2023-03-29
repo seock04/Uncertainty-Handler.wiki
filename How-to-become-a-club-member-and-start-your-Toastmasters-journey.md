@@ -48,7 +48,7 @@ Total: 66,000원 <br>
 4) Go to [www.toastmasters.org](https://www.toastmasters.org/) and login
 5) see [Pathway Introduction Guide](https://github.com/seock04/Uncertainty-Handler/wiki/Pathways-Introduction) 
 6) see [How to start Pathway](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-start-Pathway) and choose your educational path
-7) Start your Pathway By visiting "Base Camp" with your club members and enjoy the toastmasters journey!!!!
+7) Start your Pathway By visiting "Base Camp" and enjoy the toastmasters journey with your club members !!!!
 8) Don't forget to get credential!! to get credential see [How to get Pathway credidential](https://github.com/seock04/Uncertainty-Handler/wiki/How-to-get-Pathway-credits) 
 
 
