@@ -4,12 +4,6 @@ In this repo, I would like to share the things that I do as a Software Engineer,
 
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Screenshot_20200413-140757_Samsung%20Internet.jpg)
 
-Welcome to the Uncertainty-Handler 
-
-In this repo, I would like to share the things that I do as a Software Engineer, Leader, Toastmaster.
-
-![](https://github.com/seock04/Uncertainty-Handler/blob/master/Resources/Screenshot_20200413-140757_Samsung%20Internet.jpg)
-
 ## My Core Value
 * [Work experiences](https://github.com/seock04/Uncertainty-Handler/wiki/Work-Experiences)
 * [Coaching](https://github.com/seock04/Uncertainty-Handler/blob/master/Coaching/README.md)
