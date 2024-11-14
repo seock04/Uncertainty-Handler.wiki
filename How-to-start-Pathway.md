@@ -23,13 +23,16 @@
 ![image](https://github.com/user-attachments/assets/5d29e7bf-ab8a-445c-9bf4-08b8d852fb57)
 
 ### See curriculum progress and launch your project
-![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/05.%20see%20curriculum%20progress%20and%20launch%20project%20.PNG)
+![image](https://github.com/user-attachments/assets/2f53df60-e276-4f90-9470-e1f70facb14d)
 ### Begin your project
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/06.%20begin%20your%20project.PNG)
+### Overview
+![image](https://github.com/user-attachments/assets/11cfc168-eac3-4da7-9776-4c874cfc94d0)
+
 ### Find Guide resources for your project and download them and print them if necessary
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/07.%20Guide%20resources%20and%20Evaluations.PNG)
 ### Elective Projects
-![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/08.%20Elective%20Projects.PNG)
+![image](https://github.com/user-attachments/assets/af3a8425-b033-41f1-86f4-e1d0b4e60a88)
 
 ### Pathways DTM Journey
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/introduction/12.%20Pathway%20DTM%20Journey.PNG)
