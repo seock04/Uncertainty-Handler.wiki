@@ -20,7 +20,8 @@
 ### Go to Base Camp
 ![image](https://user-images.githubusercontent.com/25078884/224517286-ba7c1830-7cd1-46e5-84cd-91f54da8bee4.png)
 ### Path and Learning
-![image](https://user-images.githubusercontent.com/25078884/224517836-554aaadf-2e03-446a-825d-f8f8868d031f.png)
+![image](https://github.com/user-attachments/assets/5d29e7bf-ab8a-445c-9bf4-08b8d852fb57)
+
 ### See curriculum progress and launch your project
 ![](https://github.com/seock04/Uncertainty-Handler/blob/master/Toastmasters/Education%20Materials/Resources/05.%20see%20curriculum%20progress%20and%20launch%20project%20.PNG)
 ### Begin your project
